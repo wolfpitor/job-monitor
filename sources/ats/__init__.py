@@ -14,11 +14,13 @@ from __future__ import annotations
 
 from sources.base import Context, Http, Job
 
-from . import (_common, ashby, avature, beiersdorf, greenhouse, jibe, join, lever, oracle, personio, phenom, radancy, recruitee,
-               smartrecruiters, successfactors, teamtailor, workable, workday)
+from . import (_common, ashby, avature, beiersdorf, greenhouse, hibob, homerun, jibe, join, lever, oracle, personio,
+               phenom, pinpoint, radancy, recruitee, rss, smartrecruiters, softgarden, successfactors, teamtailor,
+               umantis, workable, workday)
 
 ADAPTERS = {m.TYPE: m for m in (workday, smartrecruiters, greenhouse, lever, ashby, personio, recruitee, workable,
-                                join, teamtailor, successfactors, avature, radancy, phenom, oracle, jibe, beiersdorf)}
+                                join, teamtailor, successfactors, avature, radancy, phenom, oracle, jibe, beiersdorf,
+                                softgarden, homerun, pinpoint, rss, hibob, umantis)}
 
 
 def company_feeds(company: dict) -> list[dict]:
@@ -68,3 +70,8 @@ def fetch_company(http: Http, company: dict, ctx: Context) -> list[Job]:
             seen.add(j.uid)
             out.append(j)
     return out
+
+# Adapters for single employers' own career sites (added separately to keep the list above easy to merge).
+from . import dm, douglas, henkel  # noqa: E402
+
+ADAPTERS.update({m.TYPE: m for m in (henkel, douglas, dm)})

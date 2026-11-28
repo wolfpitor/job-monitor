@@ -3,6 +3,9 @@
 Fixtures captured live on 2026-11-19: workday (Mondelez), smartrecruiters (Red Bull), greenhouse (DEPT), lever
 (Web Summit), ashby (eGym), successfactors (Heineken), avature (McCann), radancy (Unilever), phenom (P&G), join
 (yfood). Hand-made from the documented formats: personio, recruitee, teamtailor, workable.
+Captured live on 2026-11-28 (trimmed, a few entries edited to non-target locations): softgarden (Paulaner,
+Serviceplan, Bergzeit feed), homerun (Ask Phill), pinpoint (DAZN), personio search.json (Bogner), successfactors
+job tiles (Under Armour), rss (G-Star), hibob (Otrium), umantis (SportScheck).
 """
 from __future__ import annotations
 
@@ -13,8 +16,9 @@ from pathlib import Path
 import pytest
 
 from sources.ats import ADAPTERS, _common as C, fetch_company
-from sources.ats import (ashby, avature, greenhouse, join, lever, personio, phenom, radancy, recruitee,
-                         smartrecruiters, successfactors, teamtailor, workable, workday)
+from sources.ats import (ashby, avature, greenhouse, hibob, homerun, join, lever, personio, phenom, pinpoint, radancy,
+                         recruitee, rss, smartrecruiters, softgarden, successfactors, teamtailor, umantis, workable,
+                         workday)
 from sources.base import Context, Job
 
 FIX = Path(__file__).parent / "fixtures" / "ats"
@@ -89,7 +93,9 @@ def test_seen_store_baseline_then_new():
 
 def test_registry_complete():
     assert set(ADAPTERS) == {"workday", "smartrecruiters", "greenhouse", "lever", "ashby", "personio", "recruitee",
-                             "workable", "join", "teamtailor", "successfactors", "avature", "radancy", "phenom", "oracle", "jibe", "beiersdorf"}
+                             "workable", "join", "teamtailor", "successfactors", "avature", "radancy", "phenom", "oracle",
+                             "jibe", "beiersdorf", "henkel", "softgarden", "homerun", "pinpoint", "rss", "hibob",
+                             "umantis"}
     for t, m in ADAPTERS.items():
         assert m.TYPE == t and callable(m.parse) and callable(m.fetch)
 
@@ -315,3 +321,186 @@ def test_oracle_parse():
     assert j.url.startswith("https://fa-exox-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/")
     full = dict(feed, url="https://fa-exox-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/es/sites/CX_1001/")
     assert oracle._site(full) == ("https://fa-exox-saasfaprod1.fa.ocs.oraclecloud.com", "CX_1001")
+
+
+# ------------------------------------------------------- softgarden / homerun / pinpoint / rss / hibob / umantis
+
+class _FakeHttp:
+    """Answers GETs from {url substring: body | Exception}; records the URLs asked for."""
+
+    def __init__(self, routes: dict):
+        self.routes, self.urls = routes, []
+
+    def get(self, url, **kw):
+        from types import SimpleNamespace
+        self.urls.append(url)
+        for k, v in self.routes.items():
+            if k in url:
+                if isinstance(v, Exception):
+                    raise v
+                body = v if isinstance(v, bytes) else str(v).encode()
+                return SimpleNamespace(content=body, text=body.decode(), json=lambda b=body: json.loads(b))
+        from sources.base import SourceError
+        raise SourceError(f"HTTP 404 for {url}")
+
+
+def _ctx(now=NOW):
+    return Context(config={}, companies=[], now=now, since=now - timedelta(hours=30), log=lambda m: None)
+
+
+def test_softgarden_widget_parse():
+    html = (FIX / "softgarden.html").read_text(encoding="utf-8")
+    f = feed("softgarden", url="https://paulaner.softgarden.io")
+    jobs = softgarden.parse(html, f, NOW)
+    check_common(jobs, "softgarden")
+    assert len(jobs) == 5                                          # the Zürich job is dropped
+    assert not any("Zürich" in j.location for j in jobs)
+    j = next(j for j in jobs if j.source_id == "acme:66842470")
+    assert j.title == "Projektmanager (m/w/d) Engineering" and j.location == "München, Germany"
+    assert j.url == "https://paulaner.softgarden.io/job/66842470/Projektmanager-m-w-d-Engineering?l=de"
+    assert j.posted_precision == "day" and j.posted_at.date().isoformat() == "2026-11-26"
+    assert any(j.location == "Donaueschingen, Germany" for j in jobs)    # unknown town -> default country DE
+    assert any(j.location.startswith("Wien") and C.country_of(j.location) == "AT" for j in jobs)
+    multi = next(j for j in jobs if len(j.extra["all_locations"]) > 1)
+    assert multi.extra["all_locations"][0] == "München"            # trailing commas stripped
+    # a detail page adds the exact time and the description
+    detail = (FIX / "softgarden_detail.html").read_text(encoding="utf-8")
+    jobs = softgarden.parse({"html": html, "details": {"66842470": detail}}, f, NOW)
+    j = next(j for j in jobs if j.source_id == "acme:66842470")
+    assert j.posted_precision == "time" and j.posted_at.hour == 15 and "Projektleitung" in j.description
+
+
+def test_softgarden_feed_json_parse():
+    data = load_json("softgarden_feed.json")
+    jobs = softgarden.parse(data, feed("softgarden", url="https://jobs.bergzeit.de/jobs.feed.json"), NOW)
+    check_common(jobs, "softgarden")
+    assert len(jobs) == 2 and all("Otterfing" in j.location and j.posted_precision == "time" for j in jobs)
+    assert all(j.url.startswith("https://jobs.bergzeit.de/jobs/") and j.description for j in jobs)
+    assert jobs[0].source_id == "acme:" + jobs[0].url.split("/jobs/")[1].split("/")[0]
+
+
+def test_softgarden_fetch_reads_recent_details():
+    html = (FIX / "softgarden.html").read_text(encoding="utf-8")
+    http = _FakeHttp({"/de/widgets/jobs": html, "/job/": (FIX / "softgarden_detail.html").read_text(encoding="utf-8")})
+    now = datetime(2026, 11, 27, 12, 0, tzinfo=timezone.utc)
+    jobs = softgarden.fetch(http, feed("softgarden", url="https://paulaner.softgarden.io/"), _ctx(now))
+    assert http.urls[0] == "https://paulaner.softgarden.io/de/widgets/jobs"
+    assert 1 <= len([u for u in http.urls if "/job/" in u]) <= C.MAX_DETAILS
+    assert any(j.description for j in jobs)
+    http = _FakeHttp({"jobs.feed.json": json.dumps(load_json("softgarden_feed.json"))})
+    assert len(softgarden.fetch(http, feed("softgarden", url="https://jobs.bergzeit.de/jobs.feed.json"), _ctx())) == 2
+
+
+def test_homerun_parse():
+    jobs = homerun.parse((FIX / "homerun.xml").read_bytes(), feed("homerun", slug="ask-phill"), NOW)
+    check_common(jobs, "homerun", dated=False)
+    assert [j.location for j in jobs] == ["Amsterdam, Netherlands", "Rotterdam, Netherlands"]     # London dropped
+    j = jobs[0]
+    assert j.title == "E-commerce Manager" and j.url == "https://jobs.askphill.com/e-commerce-manager"
+    assert j.source_id == "acme:job_lDeDi0rykfv9TzkqpbTg" and j.posted_at is None and j.description
+    assert j.extra["department"] == "Project Management" and j.extra["updated"].startswith("2026-")
+    # an empty <location> uses the configured default
+    xml = (FIX / "homerun.xml").read_text(encoding="utf-8").replace("<name>London</name>", "")
+    jobs = homerun.parse(xml, feed("homerun", slug="ask-phill", location="Amsterdam, Netherlands"), NOW)
+    assert len(jobs) == 3
+
+
+def test_pinpoint_parse():
+    jobs = pinpoint.parse(load_json("pinpoint.json"), feed("pinpoint", url="https://careers.dazn.com"), NOW)
+    check_common(jobs, "pinpoint", dated=False)
+    assert sorted(j.location for j in jobs) == ["Germany - Munich", "Portugal - Lisboa", "Spain - Madrid"]
+    assert all(j.url.startswith("https://careers.dazn.com/en/postings/") and j.description for j in jobs)
+    assert all(j.apply_url == j.url for j in jobs)
+
+
+def test_personio_search_json_fallback():
+    data = load_json("personio_search.json")
+    f = feed("personio", url="https://willybognergmbh.jobs.personio.com")
+    jobs = personio.parse_search_json(data, f, NOW)
+    check_common(jobs, "personio", dated=False)
+    assert len(jobs) == 2 and jobs[0].url == "https://willybognergmbh.jobs.personio.com/job/2724266"
+    assert jobs[0].location == "München, Germany"
+    # fetch: /xml answers 404 -> search.json; /xml with positions -> the XML parser as before
+    http = _FakeHttp({"/search.json": json.dumps(data)})
+    assert len(personio.fetch(http, f, _ctx())) == 2
+    assert any("/xml?" in u for u in http.urls) and any("/search.json" in u for u in http.urls)
+    http = _FakeHttp({"/xml?": (FIX / "personio.xml").read_bytes()})
+    jobs = personio.fetch(http, feed("personio", url="https://acme.jobs.personio.de"), _ctx())
+    assert jobs and all(j.posted_at for j in jobs) and not any("search.json" in u for u in http.urls)
+    http = _FakeHttp({"/xml?": b"<workzag-jobs></workzag-jobs>", "/search.json": json.dumps(data)})
+    assert len(personio.fetch(http, f, _ctx())) == 2              # empty XML -> search.json
+
+
+def test_successfactors_job_tiles():
+    html = (FIX / "successfactors_tiles.html").read_text(encoding="utf-8")
+    rows, total = successfactors._rows(html)
+    assert len(rows) == 3 and total == 3
+    assert rows[0]["href"].startswith("/job/") and rows[0]["location"].endswith("NL, 8242PS")
+    jobs = successfactors.parse([{"html": html, "country": "HU"}],
+                                feed("successfactors", url="https://careers.underarmour.com"), NOW)
+    check_common(jobs, "successfactors", dated=False)
+    assert len(jobs) == 2 and all(C.country_of(j.location) == "NL" for j in jobs)    # Baltimore is not "+N more"
+    assert jobs[0].url.startswith("https://careers.underarmour.com/job/")
+
+
+def test_rss_parse():
+    xml = (FIX / "rss.xml").read_bytes()
+    f = feed("rss", url="https://careers.g-star.com/jobs/feed/")
+    jobs = rss.parse(xml, f, NOW)
+    check_common(jobs, "rss")
+    # no location in the feed: guessed from the title (Almere -> NL; Oostende is Belgium -> dropped)
+    assert [j.location for j in jobs] == ["Wahts Amsterdam, Netherlands"] or \
+        all(C.country_of(j.location) in SIX for j in jobs)
+    assert not any("OOSTENDE" in j.title for j in jobs)
+    assert all(j.posted_precision == "day" and j.url.startswith("https://careers.g-star.com/jobs/") for j in jobs)
+    # a posting page's JSON-LD gives the location
+    items = rss._items(xml)
+    link = next(d["link"] for d in items if "Málaga" in d["title"] or "Retail Operations" in d["title"])
+    detail = (FIX / "rss_detail.html").read_text(encoding="utf-8")
+    jobs2 = rss.parse([{"xml": xml, "details": {link: detail}}], f, NOW)
+    j = next(j for j in jobs2 if j.url == link)
+    assert j.location == "Valencia, Spain"
+    # default location only for items without any location hint
+    jobs3 = rss.parse(xml, dict(f, location="Amsterdam, Netherlands"), NOW)
+    assert len(jobs3) >= len(jobs) and not any("OOSTENDE" in j.title for j in jobs3)
+
+
+def test_rss_fetch_pages_and_details():
+    xml = (FIX / "rss.xml").read_bytes()
+    detail = (FIX / "rss_detail.html").read_text(encoding="utf-8")
+    http = _FakeHttp({"paged=": b"<rss><channel></channel></rss>", "/jobs/feed/": xml, "careers.g-star.com/jobs/": detail})
+    jobs = rss.fetch(http, feed("rss", url="https://careers.g-star.com/jobs/feed/"), _ctx(datetime(2026, 11, 26, tzinfo=timezone.utc)))
+    assert http.urls[0] == "https://careers.g-star.com/jobs/feed/"
+    assert any(j.location == "Valencia, Spain" for j in jobs)        # details read for recent items
+    assert len([u for u in http.urls if "/feed/" not in u]) <= C.MAX_DETAILS
+
+
+def test_hibob_parse():
+    jobs = hibob.parse(load_json("hibob.json"), feed("hibob", company="otrium"), NOW)
+    check_common(jobs, "hibob")
+    assert len(jobs) == 2 and all(j.location == "Amsterdam, Netherlands" for j in jobs)
+    assert jobs[0].url == f"https://otrium.careers.hibob.com/jobs/{jobs[0].source_id.split(':', 1)[1]}"
+    assert jobs[0].posted_precision == "time" and jobs[0].description
+
+
+def test_hibob_fetch_sends_company_header():
+    seen = {}
+
+    class H(_FakeHttp):
+        def get(self, url, **kw):
+            seen.update(kw.get("headers") or {})
+            return super().get(url, **kw)
+    jobs = hibob.fetch(H({"/api/job-ad": json.dumps(load_json("hibob.json"))}), feed("hibob", company="otrium"), _ctx())
+    assert len(jobs) == 2 and seen.get("companyidentifier") == "otrium"
+
+
+def test_umantis_parse():
+    html = (FIX / "umantis.html").read_text(encoding="utf-8")
+    f = feed("umantis", url="https://recruitingapp-5384.de.umantis.com/Jobs/1?lang=ger")
+    jobs = umantis.parse(html, f, NOW)
+    check_common(jobs, "umantis", dated=False)
+    assert len(jobs) == 3 and not any("Zürich" in j.location for j in jobs)
+    j = jobs[0]
+    assert j.title == "Verkäufer (m/w/d)*" and j.location == "Filiale Hamburg Altstadt, Germany"
+    assert j.url == "https://recruitingapp-5384.de.umantis.com/Vacancies/1309/Description/1"
+    assert j.extra["fields"].get("Stellennummer") == "1309"

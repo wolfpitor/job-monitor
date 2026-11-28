@@ -1,0 +1,124 @@
+{
+ "jobs": [
+  {
+   "id": "588-de_DE",
+   "title": "Senior Consultant SAP SuccessFactors (w/m/x)",
+   "jobLink": "D%C3%BCsseldorf-Senior-Consultant-SAP-SuccessFactors-%28wmx%29/1354167955",
+   "url": "https://careers.douglas.group/de/jobs/D%C3%BCsseldorf-Senior-Consultant-SAP-SuccessFactors-%28wmx%29/1354167955/",
+   "apply": "https://career55.sapsf.eu/careers?company=DOUGLAS&lang=DE_DE&career_ns=job_application&career_job_req_id=588",
+   "company": "Douglas Group Technology GmbH & Co. KG",
+   "brand": "DOUGLAS",
+   "location": {
+    "city": "Düsseldorf",
+    "state": "",
+    "country": "DE",
+    "raw": "Düsseldorf, DE"
+   },
+   "multipleLocations": [
+    {
+     "city": "Düsseldorf",
+     "country": "DE"
+    }
+   ],
+   "category": "Headquarter",
+   "jobCategory": "Tech",
+   "language": "DE_DE",
+   "department": "Tech",
+   "careerLevel": "Experienced Professional",
+   "jobtype": "Full Time",
+   "postedAt": "2026-06-02T00:00:00.000Z",
+   "expiresAt": null,
+   "recruiter": "1071449"
+  },
+  {
+   "id": "588-en_US",
+   "title": "Senior Consultant SAP SuccessFactors (f/m/x)",
+   "jobLink": "D%C3%BCsseldorf-Senior-Consultant-SAP-SuccessFactors-%28fmx%29/1354168055",
+   "url": "https://careers.douglas.group/en/jobs/D%C3%BCsseldorf-Senior-Consultant-SAP-SuccessFactors-%28fmx%29/1354168055/",
+   "apply": "https://career55.sapsf.eu/careers?company=DOUGLAS&lang=EN_US&career_ns=job_application&career_job_req_id=588",
+   "company": "Douglas Group Technology GmbH & Co. KG",
+   "brand": "DOUGLAS",
+   "location": {
+    "city": "Düsseldorf",
+    "state": "",
+    "country": "DE",
+    "raw": "Düsseldorf, DE"
+   },
+   "multipleLocations": [
+    {
+     "city": "Düsseldorf",
+     "country": "DE"
+    }
+   ],
+   "category": "Headquarter",
+   "jobCategory": "Tech",
+   "language": "EN_US",
+   "department": "Tech",
+   "careerLevel": "Experienced Professional",
+   "jobtype": "Full Time",
+   "postedAt": "2026-06-02T00:00:00.000Z",
+   "expiresAt": null,
+   "recruiter": "1071449"
+  },
+  {
+   "id": "614-en_GB",
+   "title": "Senior Data Architect (f/m/x)",
+   "jobLink": "D%C3%BCsseldorf-Senior-Data-Architect-%28fmx%29/1354569555",
+   "url": "https://careers.douglas.group/en/jobs/D%C3%BCsseldorf-Senior-Data-Architect-%28fmx%29/1354569555/",
+   "apply": "https://career55.sapsf.eu/careers?company=DOUGLAS&lang=EN_GB&career_ns=job_application&career_job_req_id=614",
+   "company": "Douglas Group Technology GmbH & Co. KG",
+   "brand": "DOUGLAS",
+   "location": {
+    "city": "Düsseldorf",
+    "state": "",
+    "country": "DE",
+    "raw": "Düsseldorf, DE"
+   },
+   "multipleLocations": [
+    {
+     "city": "Düsseldorf",
+     "country": "DE"
+    }
+   ],
+   "category": "Headquarter",
+   "jobCategory": "Tech",
+   "language": "EN_GB",
+   "department": "Tech",
+   "careerLevel": "Experienced Professional",
+   "jobtype": "Full Time",
+   "postedAt": "2026-06-05T00:00:00.000Z",
+   "expiresAt": null,
+   "recruiter": "1071449"
+  },
+  {
+   "id": "613-de_DE",
+   "title": "Data Engineer (w/m/x)",
+   "jobLink": "D%C3%BCsseldorf-Data-Engineer-%28wmx%29/1354570055",
+   "url": "https://careers.douglas.group/de/jobs/D%C3%BCsseldorf-Data-Engineer-%28wmx%29/1354570055/",
+   "apply": "https://career55.sapsf.eu/careers?company=DOUGLAS&lang=DE_DE&career_ns=job_application&career_job_req_id=613",
+   "company": "Douglas Group Technology GmbH & Co. KG",
+   "brand": "DOUGLAS",
+   "location": {
+    "city": "Düsseldorf",
+    "state": "",
+    "country": "DE",
+    "raw": "Düsseldorf, DE"
+   },
+   "multipleLocations": [
+    {
+     "city": "Düsseldorf",
+     "country": "DE"
+    }
+   ],
+   "category": "Headquarter",
+   "jobCategory": "Tech",
+   "language": "DE_DE",
+   "department": "Tech",
+   "careerLevel": "Early Career",
+   "jobtype": "Full Time",
+   "postedAt": "2026-06-05T00:00:00.000Z",
+   "expiresAt": "2027-07-28T21:59:59Z",
+   "recruiter": "1071449"
+  }
+ ]
+}

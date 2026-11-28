@@ -5,12 +5,15 @@ feed: {type: successfactors, url: "https://theheinekencompany-rmk.jobs.hr.cloud.
 
 GET {url}/search/?q=&locationsearch=Hungary&sortColumn=referencedate&sortDirection=desc&startrow=N
 Rows: tr.data-row with a.jobTitle-link, span.jobLocation ("Budapest, HU" / "Sopron, GS, HU, 9400"), span.jobDate.
+Newer RMK themes render li.job-tile instead (a.jobTitle-link, [id$=section-location-value], optional
+[id$=section-date-value]; "Showing 1 to 10 of 31 Jobs" in #tile-search-results-label); both layouts are read.
 The list is sorted by date, so paging stops at results older than ~7 days. "locationsearch" is a text match, so
 results are re-checked locally against the country. Detail pages (span.jobdescription) are read for jobs dated
 today/yesterday only.
 """
 from __future__ import annotations
 
+import re
 from datetime import datetime, timedelta
 from urllib.parse import quote, urljoin
 
@@ -35,8 +38,19 @@ def _rows(html: str):
         out.append({"title": a.get_text(" ", strip=True), "href": a["href"],
                     "location": loc.get_text(" ", strip=True) if loc else "",
                     "date": dt.get_text(" ", strip=True) if dt else ""})
+    if not out:
+        for li in soup.select("li.job-tile"):
+            a = li.select_one("a.jobTitle-link[href]") or li.select_one("a[href]")
+            href = (a.get("href") if a else None) or li.get("data-url")
+            if not href:
+                continue
+            loc = li.select_one("[id$=section-location-value]") or li.select_one(".section-field.location div")
+            dt = li.select_one("[id$=section-date-value]") or li.select_one(".section-field.date div")
+            out.append({"title": a.get_text(" ", strip=True) if a else "", "href": href,
+                        "location": loc.get_text(" ", strip=True) if loc else "",
+                        "date": dt.get_text(" ", strip=True) if dt else ""})
     total = None
-    lab = soup.select_one(".paginationLabel")
+    lab = soup.select_one(".paginationLabel") or soup.select_one("#tile-search-results-label")
     if lab:
         import re
         m = re.search(r"of\s+([\d.,]+)", lab.get_text(" ", strip=True))
@@ -65,7 +79,7 @@ def parse(payload, feed: dict, now: datetime) -> list[Job]:
             iso = C.country_of(r["location"])
             if iso not in countries:
                 hint = page.get("country")
-                if iso is None and hint in countries and "more" in r["location"]:   # "Warszawa, PL+3 more…"
+                if iso is None and hint in countries and re.search(r"\bmore\b", r["location"]):   # "Warszawa, PL+3 more…"
                     iso = hint
                 else:
                     continue

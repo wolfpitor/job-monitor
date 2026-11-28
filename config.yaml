@@ -12,7 +12,9 @@ cities:
     indeed_country: Hungary
     indeed_location: Budapest
     aliases: [budapest, budaörs, budaors, törökbálint, torokbalint, budakeszi, biatorbágy, biatorbagy, vecsés, vecses,
-              dunakeszi, érd, szigetszentmiklós, szigetszentmiklos, gödöllő, godollo, fót, "pest megye", "pest county"]
+              dunakeszi, érd, szigetszentmiklós, szigetszentmiklos, gödöllő, godollo, fót, dunaharaszti, gyál, gyal,
+              alsónémedi, alsonemedi, üllő, ullo, diósd, diosd, budakalász, budakalasz, halásztelek, solymár, solymar,
+              páty, paty, "pest megye", "pest county"]
   - key: munich
     name: Munich
     country: DE

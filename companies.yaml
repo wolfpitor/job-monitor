@@ -37,6 +37,7 @@ companies:
   aliases:
   - henkel
   careers: https://henkel.com/careers
+  feed: {type: henkel}
   linkedin_name: ''
   roles: Trade Marketing Specialist, Junior KAM, Brand
   language: HU/EN
@@ -60,6 +61,7 @@ companies:
   aliases:
   - coca cola hbc
   careers: https://coca-colahellenic.com/careers
+  feed: {type: avature, url: "https://careers.coca-colahellenic.com/en_US/careers"}
   linkedin_name: ''
   roles: Customer Marketing, KAM, Sales Representative
   language: HU/EN
@@ -131,6 +133,7 @@ companies:
   aliases:
   - ferrero
   careers: https://ferrerocareers.com
+  feed: {type: successfactors, url: "https://jobs.ferrero.com"}
   linkedin_name: ''
   roles: Trade Marketing, KAM
   language: HU/EN
@@ -167,6 +170,7 @@ companies:
   - asahi
   - dreher breweries
   careers: ''
+  feed: {type: successfactors, url: "https://careersasahiinternational.jobs.hr.cloud.sap/dreherzrt"}
   linkedin_name: Dreher Sörgyárak
   roles: Trade Marketing, Sales Rep, KAM
   language: HU
@@ -201,6 +205,7 @@ companies:
   aliases:
   - hell energy
   careers: https://hellenergy.com
+  watch: "https://www.hellenergy.com/hu/karrier/"
   linkedin_name: ''
   roles: Marketing, Export KAM
   language: HU/EN
@@ -223,6 +228,7 @@ companies:
   aliases:
   - philip morris
   careers: https://pmi.com/careers
+  feed: {type: phenom, url: "https://join.pmicareers.com/gb/en"}
   linkedin_name: ''
   roles: Trade Marketing, Brand Activation
   language: HU/EN
@@ -234,6 +240,7 @@ companies:
   aliases:
   - bat
   careers: https://careers.bat.com
+  feed: {type: radancy, url: "https://careers.bat.com/en"}
   linkedin_name: ''
   roles: Trade Marketing, Sales
   language: HU/EN
@@ -247,6 +254,7 @@ companies:
   - pick szeged
   - pick szeged bonafarm
   careers: https://bonafarm.hu
+  watch: "https://karrier.bonafarmcsoport.hu/"
   linkedin_name: ''
   roles: Trade, Brand
   language: HU
@@ -281,6 +289,7 @@ companies:
   aliases:
   - douglas
   careers: https://douglas.hu
+  feed: {type: douglas}
   linkedin_name: ''
   roles: Marketing, Brand Partnership, CRM
   language: HU
@@ -292,6 +301,8 @@ companies:
   aliases:
   - dm
   careers: https://dm.hu
+  feed: {country: "hu", type: dm, url: "https://www.dm-jobs.hu"}
+  watch: "https://www.dm-jobs.hu/allasajanlatok/dialogicum/beszerzes-marketing-pr/"
   linkedin_name: ''
   roles: Marketing, Category Management
   language: HU
@@ -303,6 +314,7 @@ companies:
   aliases:
   - rossmann
   careers: https://rossmann.hu
+  watch: "https://www.rossmann.hu/karrier/allasajanlataink"
   linkedin_name: ''
   roles: Marketing, Category Assistant
   language: HU
@@ -325,6 +337,7 @@ companies:
   aliases:
   - spar
   careers: https://spar.hu
+  watch: "https://spar.karrierportal.hu/allasok"
   linkedin_name: ''
   roles: Marketing, Category
   language: HU
@@ -370,6 +383,7 @@ companies:
   aliases:
   - mito
   careers: https://mito.hu
+  watch: "https://mito.agency/careers"
   linkedin_name: ''
   roles: Account Executive, Junior Account Manager, Social
   language: HU/EN
@@ -381,6 +395,7 @@ companies:
   aliases:
   - café communications
   careers: https://cafecommunications.hu
+  watch: "https://cafecommunications.hu/hu/karrier/"
   linkedin_name: ''
   roles: Junior Account, Social, Strategy
   language: HU
@@ -392,6 +407,7 @@ companies:
   aliases:
   - hello agency
   careers: ''
+  watch: "https://helloagency.hu/allas"
   linkedin_name: Hello Agency
   roles: Event Coordinator, Junior Account
   language: HU
@@ -403,6 +419,7 @@ companies:
   aliases:
   - dog and pony marketing agency
   careers: ''
+  watch: "https://dogandpony.hu/allasok/"
   linkedin_name: Dog and Pony
   roles: Junior Account, Social Media
   language: HU/EN
@@ -502,6 +519,7 @@ companies:
   aliases:
   - kirowski
   careers: ''
+  feed: {type: workday, url: "https://dentsuaegis.wd3.myworkdayjobs.com/DAN_GLOBAL"}
   linkedin_name: Kirowski
   roles: Junior Account, Social
   language: HU
@@ -543,6 +561,7 @@ companies:
   aliases:
   - publicis
   careers: ''
+  feed: {type: jibe, url: "https://careers.publicisgroupe.com"}
   linkedin_name: Publicis Groupe Hungary
   roles: Account Executive
   language: HU/EN
@@ -567,6 +586,7 @@ companies:
   - initiative
   - ipg mediabrands
   careers: ''
+  feed: {type: greenhouse, token: "mediabrandssandbox87"}
   linkedin_name: IPG Mediabrands Hungary
   roles: Media Planner, Account
   language: HU/EN
@@ -578,6 +598,7 @@ companies:
   aliases:
   - visual
   careers: ''
+  watch: "https://visualeurope.com/hu/karrier/"
   linkedin_name: Visual Europe Group
   roles: Event Project Coordinator, Account
   language: HU
@@ -601,6 +622,7 @@ companies:
   aliases:
   - hungaroring sport
   careers: https://hungaroring.hu
+  watch: "https://hungaroring.hu/site/hu/informacio/karrier-magyar"
   linkedin_name: ''
   roles: Marketing, Event, Partnerships
   language: HU/EN
@@ -657,6 +679,7 @@ companies:
   aliases:
   - hervis
   careers: https://hervis.hu
+  watch: "https://jobs.hervis.com/jobs/joblist/"
   linkedin_name: ''
   roles: Marketing, Sales
   language: HU
@@ -1280,6 +1303,7 @@ companies:
   aliases:
   - douglas
   careers: https://douglas.es
+  feed: {type: douglas}
   linkedin_name: ''
   roles: Marketing, Brand Partnership, CRM
   language: EN (Spanish a plus)
@@ -2661,6 +2685,7 @@ companies:
   aliases:
   - "notino"
   careers: "https://www.notino.hu"
+  watch: "https://career.notino.hu/free-positions"
   linkedin_name: ''
   roles: "Marketing, Category, Brand Partnerships"
   language: HU/EN
@@ -2674,6 +2699,7 @@ companies:
   - "avon"
   - "avon cosmetics"
   careers: "https://www.avon.hu"
+  feed: {type: workday, url: "https://avon.wd5.myworkdayjobs.com/AvonCareers"}
   linkedin_name: ''
   roles: "Brand, Marketing"
   language: HU/EN
@@ -2704,6 +2730,7 @@ companies:
   - "borsodi sörgyár"
   - "molson coors"
   careers: "https://www.borsodi.hu"
+  feed: {type: successfactors, url: "https://jobs.molsoncoors.com/BorsodiSorgyar"}
   linkedin_name: ''
   roles: "Trade Marketing, KAM, Brand"
   language: HU/EN
@@ -2718,6 +2745,7 @@ companies:
   - "szentkirályi"
   - "szentkiralyi magyarorszag"
   careers: "https://www.szentkiralyi.hu"
+  watch: "https://szentkiralyi.hrfelho.hu/"
   linkedin_name: ''
   roles: "Trade Marketing, Sales, Brand"
   language: HU/EN
@@ -2746,6 +2774,7 @@ companies:
   - "bacardi"
   - "bacardi martini"
   careers: "https://careers.bacardi.com"
+  feed: {type: workday, url: "https://bacardi.wd3.myworkdayjobs.com/Jobs_Bacardi"}
   linkedin_name: ''
   roles: "Brand, Trade Marketing"
   language: HU/EN
@@ -2760,6 +2789,7 @@ companies:
   - "japan tobacco international"
   - "japan tobacco"
   careers: "https://www.jti.com/careers"
+  feed: {type: successfactors, url: "https://jobs.jti.com"}
   linkedin_name: ''
   roles: "Trade Marketing, Sales"
   language: HU/EN
@@ -2775,6 +2805,7 @@ companies:
   - "omnicom media group"
   - "omd"
   careers: "https://www.omnicommediagroup.com"
+  watch: "https://omnicommediagroup.karrierportal.hu"
   linkedin_name: ''
   roles: "Media / Account Executive"
   language: HU/EN
@@ -2815,6 +2846,7 @@ companies:
   - "havas budapest"
   - "havas media"
   careers: "https://www.havas.com"
+  feed: {type: workday, url: "https://wd3.myworkdaysite.com/recruiting/havas/GroupExternalCareerSite"}
   linkedin_name: ''
   roles: "Account Executive"
   language: HU/EN
@@ -2828,6 +2860,7 @@ companies:
   - "grey"
   - "grey budapest"
   careers: "https://www.grey.com"
+  feed: {type: greenhouse, token: "grey"}
   linkedin_name: ''
   roles: "Account Executive"
   language: HU/EN
@@ -2923,6 +2956,7 @@ companies:
   - "lounge group"
   - "lounge design"
   careers: "https://www.lounge.hu"
+  watch: "https://lounge.hu/karrier"
   linkedin_name: ''
   roles: "Event Coordinator, Account"
   language: HU/EN
@@ -2974,6 +3008,7 @@ companies:
   aliases:
   - "hungexpo"
   careers: "https://hungexpo.hu"
+  watch: "https://hungexpo.hu/karrier/"
   linkedin_name: ''
   roles: "Event Project Coordinator"
   language: HU/EN
@@ -2986,6 +3021,7 @@ companies:
   aliases:
   - "wolt"
   careers: "https://careers.wolt.com"
+  feed: {type: greenhouse, token: "wolt"}
   linkedin_name: ''
   roles: "Marketing, Partnerships"
   language: HU/EN
@@ -3026,6 +3062,7 @@ companies:
   aliases:
   - "henkel"
   careers: "https://www.henkel.com/careers"
+  feed: {type: henkel}
   linkedin_name: ''
   roles: "Trade Marketing, Brand, KAM"
   language: DE/EN
@@ -3038,6 +3075,7 @@ companies:
   aliases:
   - "bipa"
   careers: "https://www.rewe-group.at/karriere"
+  watch: "https://rewe-group.jobs/de/jobs"
   linkedin_name: ''
   roles: "Marketing, Category"
   language: DE/EN
@@ -3051,6 +3089,8 @@ companies:
   - "dm"
   - "dm drogerie markt"
   careers: "https://www.dm.at/karriere"
+  feed: {country: "at", type: dm, url: "https://www.dm-jobs.at"}
+  watch: "https://www.dm-jobs.at/job-listing/"
   linkedin_name: ''
   roles: "Marketing, Category"
   language: DE/EN
@@ -3063,6 +3103,7 @@ companies:
   aliases:
   - "douglas"
   careers: "https://www.douglas.at"
+  feed: {type: douglas}
   linkedin_name: ''
   roles: "Marketing, Brand Partnership, CRM"
   language: DE/EN
@@ -3101,6 +3142,7 @@ companies:
   - "coca cola hbc"
   - "coca cola hellenic"
   careers: "https://www.coca-colahellenic.com/careers"
+  feed: {type: avature, url: "https://careers.coca-colahellenic.com/en_US/careers"}
   linkedin_name: ''
   roles: "Customer Marketing, KAM"
   language: DE/EN
@@ -3113,6 +3155,7 @@ companies:
   aliases:
   - "julius meinl"
   careers: "https://www.juliusmeinl.com"
+  watch: "https://www.juliusmeinl.com/about-julius-meinl/career"
   linkedin_name: ''
   roles: "Marketing, Trade, Brand"
   language: DE/EN
@@ -3126,6 +3169,7 @@ companies:
   - "manner"
   - "josef manner"
   careers: "https://www.manner.com/karriere"
+  watch: "https://manner.csod.com/ux/ats/careersite/5/home?c=manner"
   linkedin_name: ''
   roles: "Brand, Trade Marketing"
   language: DE/EN
@@ -3138,6 +3182,7 @@ companies:
   aliases:
   - "ottakringer"
   careers: "https://www.ottakringer.at"
+  watch: "https://jobs.ottakringerkonzern.com/Jobs"
   linkedin_name: ''
   roles: "Brand, Event, Trade"
   language: DE/EN
@@ -3150,6 +3195,7 @@ companies:
   aliases:
   - "almdudler"
   careers: "https://www.almdudler.com"
+  watch: "https://jobs.almdudler.com/stellenangebote.html"
   linkedin_name: ''
   roles: "Brand, Trade Marketing"
   language: DE/EN
@@ -3162,6 +3208,7 @@ companies:
   aliases:
   - "schlumberger"
   careers: "https://www.schlumberger.at"
+  watch: "https://gruppe.schlumberger.at/offene-stellen"
   linkedin_name: ''
   roles: "Brand, Trade"
   language: DE/EN
@@ -3241,6 +3288,7 @@ companies:
   aliases:
   - "swarovski"
   careers: "https://www.swarovski.com/careers"
+  feed: {type: workday, url: "https://swarovski.wd3.myworkdayjobs.com/Swarovski"}
   linkedin_name: ''
   roles: "Marketing, Retail Marketing, CRM"
   language: DE/EN
@@ -3253,6 +3301,7 @@ companies:
   aliases:
   - "palmers"
   careers: "https://www.palmers.at"
+  watch: "https://candidate.hr-manager.net/vacancies/list.aspx?customer=change&mediaid=4635&deparmentid=18986&uiculture=de"
   linkedin_name: ''
   roles: "Marketing, Brand"
   language: DE/EN
@@ -3268,6 +3317,7 @@ companies:
   - "kastner and ohler"
   - "steffl"
   careers: "https://www.kastner-oehler.at"
+  watch: "https://www.kastner-oehler.at/job-karriere/offene-stellen/"
   linkedin_name: ''
   roles: "Marketing, Event"
   language: DE/EN
@@ -3281,6 +3331,7 @@ companies:
   - "peek and cloppenburg"
   - "peek cloppenburg"
   careers: "https://www.peek-cloppenburg.at"
+  watch: "https://karriere.peek-cloppenburg.at/jobs"
   linkedin_name: ''
   roles: "Marketing"
   language: DE/EN
@@ -3295,6 +3346,7 @@ companies:
   - "rewe international"
   - "billa"
   careers: "https://www.rewe-group.at/karriere"
+  watch: "https://rewe-group.jobs/de/jobs"
   linkedin_name: ''
   roles: "Category, Marketing"
   language: DE/EN
@@ -3308,6 +3360,7 @@ companies:
   - "spar"
   - "spar osterreich"
   careers: "https://www.spar.at"
+  watch: "https://jobs.spar.at/de_DE/SparCareers/home"
   linkedin_name: ''
   roles: "Marketing, Category"
   language: DE/EN
@@ -3336,6 +3389,7 @@ companies:
   - "sk rapid"
   - "sk rapid wien"
   careers: "https://www.skrapid.at"
+  watch: "https://www.skrapid.at/jobs/"
   linkedin_name: ''
   roles: "Marketing, Partnerships, CRM"
   language: DE/EN
@@ -3350,6 +3404,7 @@ companies:
   - "fk austria wien"
   - "fk austria"
   careers: "https://www.fk-austria.at"
+  watch: "https://fk-austria.at/klub/jobs/austria-wien"
   linkedin_name: ''
   roles: "Marketing, Partnerships"
   language: DE/EN
@@ -3363,6 +3418,7 @@ companies:
   - "vienna city marathon"
   - "vcm"
   careers: "https://www.vienna-marathon.com"
+  watch: "https://www.vienna-marathon.com/?go=jobs"
   linkedin_name: ''
   roles: "Event, Marketing, Sponsorship"
   language: DE/EN
@@ -3377,6 +3433,7 @@ companies:
   - "reed exhibitions"
   - "messe wien"
   careers: "https://www.rxglobal.com"
+  feed: {type: workday, url: "https://relx.wd3.myworkdayjobs.com/ReedExhibitions"}
   linkedin_name: ''
   roles: "Event Project Management, Marketing"
   language: DE/EN
@@ -3389,6 +3446,7 @@ companies:
   aliases:
   - "barracuda music"
   careers: "https://www.barracudamusic.at"
+  watch: "https://www.barracudamusic.at/jobs/"
   linkedin_name: ''
   roles: "Event Marketing, Partnerships"
   language: DE/EN
@@ -3402,6 +3460,7 @@ companies:
   - "wiener stadthalle"
   - "stadthalle"
   careers: "https://www.stadthalle.com"
+  watch: "https://www.stadthalle.com/de/information/karriere/aktuelle-stellenangebote"
   linkedin_name: ''
   roles: "Event, Marketing"
   language: DE/EN
@@ -3415,6 +3474,7 @@ companies:
   - "jung von matt"
   - "jung von matt donau"
   careers: "https://www.jvm.com"
+  feed: {type: personio, url: "https://jungvonmatt.jobs.personio.de"}
   linkedin_name: ''
   roles: "Junior Kundenberater, Account"
   language: DE/EN
@@ -3467,6 +3527,7 @@ companies:
   - "ddb"
   - "ddb wien"
   careers: "https://www.ddb.at"
+  watch: "https://www.ddb.at/wanted"
   linkedin_name: ''
   roles: "Account"
   language: DE/EN
@@ -3480,6 +3541,7 @@ companies:
   - "ogilvy"
   - "ogilvy wien"
   careers: "https://www.ogilvy.com"
+  feed: {type: greenhouse, token: "ogilvy"}
   linkedin_name: ''
   roles: "Account"
   language: DE/EN
@@ -3519,6 +3581,7 @@ companies:
   - "wilde and partner"
   - "wilde partner"
   careers: "https://www.wilde.at"
+  watch: "https://www.wilde.de/karriere/"
   linkedin_name: ''
   roles: "Junior Communications Manager"
   language: DE/EN
@@ -3531,6 +3594,7 @@ companies:
   aliases:
   - "currycom"
   careers: "https://www.currycom.com"
+  watch: "https://www.currycom.com/karriere/"
   linkedin_name: ''
   roles: "Junior Consultant"
   language: DE/EN
@@ -3568,6 +3632,7 @@ companies:
   aliases:
   - "grayling"
   careers: "https://www.grayling.com"
+  feed: {type: greenhouse, token: "accordiencegroup"}
   linkedin_name: ''
   roles: "Junior Consultant"
   language: DE/EN
@@ -3580,6 +3645,7 @@ companies:
   aliases:
   - "refurbed"
   careers: "https://www.refurbed.com/jobs"
+  feed: {type: greenhouse, token: "refurbed"}
   linkedin_name: ''
   roles: "Marketing, Partnerships"
   language: DE/EN
@@ -3593,6 +3659,7 @@ companies:
   - "gurkerl"
   - "rohlik"
   careers: "https://www.gurkerl.at"
+  feed: {type: ashby, org: "rohlik"}
   linkedin_name: ''
   roles: "Marketing, Category"
   language: DE/EN

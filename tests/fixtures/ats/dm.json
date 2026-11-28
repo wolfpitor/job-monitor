@@ -1,0 +1,103 @@
+{
+ "count": 17,
+ "skip": 0,
+ "top": 100,
+ "jobs": [
+  {
+   "jobId": "274724",
+   "title": "Eladó-pénztáros - Salgótarján (heti 25 órában)",
+   "slug": "elado-penztaros-salgotarjan-heti-25-oraban",
+   "category": "Üzlet",
+   "brand": "Hungary",
+   "workPlaceType": "munkavégzés helyben",
+   "workPlaceTypeCode": "custWorkplaceType_OnSite",
+   "workHours": "Részmunkaidő",
+   "jobType": "Határozatlan idejű szerződés",
+   "altAddress": "3100 Salgótarján, Rákóczi út 15.",
+   "addresses": [
+    {
+     "altCity": "Salgótarján",
+     "city": "Salgótarján"
+    }
+   ],
+   "jobInviteUrl": "https://www.dm-jobs.hu/job/elado-penztaros-salgotarjan-heti-25-oraban/274724/",
+   "custSalaryBruttoNetto": "bruttó",
+   "custSalaryCurrency": "Ft (HUF)",
+   "custSalaryOf": "384000",
+   "custSalaryType": "Havi bér",
+   "custSalaryUpTo": "417000"
+  },
+  {
+   "jobId": "274704",
+   "title": "Takarító munkatárs - Budapest, 20. ker. (heti 20 órában)",
+   "slug": "takarito-munkatars-budapest-20-ker-heti-20-oraban",
+   "category": "Üzlet",
+   "brand": "Hungary",
+   "workPlaceType": "munkavégzés helyben",
+   "workPlaceTypeCode": "custWorkplaceType_OnSite",
+   "workHours": "Részmunkaidő",
+   "jobType": "Határozatlan idejű szerződés",
+   "altAddress": "1201 Budapest, Széchenyi út 1/a.",
+   "addresses": [
+    {
+     "altCity": "Budapest",
+     "city": "Budapest"
+    }
+   ],
+   "jobInviteUrl": "https://www.dm-jobs.hu/job/takarito-munkatars-budapest-20-ker-heti-20-oraban/274704/",
+   "custSalaryBruttoNetto": "bruttó",
+   "custSalaryCurrency": "Ft (HUF)",
+   "custSalaryOf": "216000",
+   "custSalaryType": "Havi bér",
+   "custSalaryUpTo": "255000"
+  },
+  {
+   "jobId": "274699",
+   "title": "Árufeltöltő munkatárs - Budapest, 8. ker. (heti 10 órában)",
+   "slug": "arufeltoelto-munkatars-budapest-8-ker-heti-10-oraban",
+   "category": "Üzlet",
+   "brand": "Hungary",
+   "workPlaceType": "munkavégzés helyben",
+   "workPlaceTypeCode": "custWorkplaceType_OnSite",
+   "workHours": "Részmunkaidő",
+   "jobType": "Határozatlan idejű szerződés",
+   "altAddress": "1082 Budapest, Kisfaludy utca 32-38.",
+   "addresses": [
+    {
+     "altCity": "Budapest",
+     "city": "Budapest"
+    }
+   ],
+   "jobInviteUrl": "https://www.dm-jobs.hu/job/arufeltoelto-munkatars-budapest-8-ker-heti-10-oraban/274699/",
+   "custSalaryBruttoNetto": "bruttó",
+   "custSalaryCurrency": "Ft (HUF)",
+   "custSalaryOf": "119000",
+   "custSalaryType": "Havi bér",
+   "custSalaryUpTo": "140000"
+  },
+  {
+   "jobId": "274577",
+   "title": "Eladó-pénztáros Budapest, 14. ker. (heti 15 órában)",
+   "slug": "elado-penztaros-budapest-14-ker-heti-15-oraban",
+   "category": "Üzlet",
+   "brand": "Hungary",
+   "workPlaceType": "munkavégzés helyben",
+   "workPlaceTypeCode": "custWorkplaceType_OnSite",
+   "workHours": "Részmunkaidő",
+   "jobType": "Határozatlan idejű szerződés",
+   "altAddress": "1146 Budapest, Szabó József utca 6.",
+   "addresses": [
+    {
+     "altCity": "Budapest",
+     "city": "Budapest"
+    }
+   ],
+   "jobInviteUrl": "https://www.dm-jobs.hu/job/elado-penztaros-budapest-14-ker-heti-15-oraban/274577/",
+   "custSalaryBruttoNetto": "bruttó",
+   "custSalaryCurrency": "Ft (HUF)",
+   "custSalaryOf": "230000",
+   "custSalaryType": "Havi bér",
+   "custSalaryUpTo": "250000"
+  }
+ ]
+}

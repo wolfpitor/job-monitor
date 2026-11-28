@@ -1,0 +1,254 @@
+{
+ "data": [
+  {
+   "id": "398966",
+   "benefits": null,
+   "benefits_header": "Job Benefits",
+   "compensation": null,
+   "compensation_minimum": null,
+   "compensation_maximum": null,
+   "compensation_currency": null,
+   "compensation_frequency": null,
+   "compensation_visible": false,
+   "deadline_at": null,
+   "description": "<div><!--block-->DAZN Customer Service is growing, and we’re strengthening our operational capability with the addition of a Planning Manager. This senior role will provide expert leadership across workforce planning, capacity modelling, real-time performance control, and operational alignment.<br>T",
+   "employment_type": "permanent_full_time",
+   "employment_type_text": "Permanent - Full Time",
+   "key_responsibilities": "<div><!--block--><strong>Workforce Management Leadership</strong></div><ul><li><!--block-->Own the end-to-end Workforce Management (WFM) cycle, including forecasting, capacity planning, scheduling, real-time management, and reporting.</li><li><!--block-->Lead and develop the WFM team, ensuring they ",
+   "key_responsibilities_header": "Key Responsibilities",
+   "reporting_to": "Aidan Harrison",
+   "skills_knowledge_expertise": "<div><!--block--><strong>Essential</strong></div><ul><li><!--block-->Proven experience in Workforce Management or capacity planning for a large, multi-site customer service organisation.</li><li><!--block-->Strong stakeholder engagement skills, with experience influencing operations, HR/people teams",
+   "skills_knowledge_expertise_header": "Skills, Knowledge & Expertise",
+   "title": "Planning Manager",
+   "url": "https://careers.dazn.com/en/postings/3efe0643-558f-4a78-a8db-bfb58c74ba49",
+   "path": "/en/postings/3efe0643-558f-4a78-a8db-bfb58c74ba49",
+   "workplace_type": "onsite",
+   "workplace_type_text": "Onsite",
+   "job": {
+    "id": "410449",
+    "requisition_id": "10781 - 20250901",
+    "department": {
+     "id": "65398",
+     "name": "88-432 - Customer Services"
+    },
+    "division": {
+     "id": "11796",
+     "name": "DAZN"
+    },
+    "structure_custom_group_one": {
+     "id": "7291",
+     "name": "Customer Services",
+     "title": "Function"
+    }
+   },
+   "location": {
+    "id": "40590",
+    "city": "Hyderabad Knowledge city, ",
+    "name": "India - Hyderabad",
+    "postal_code": "India-500081",
+    "province": " TSIIC, Raidurg,",
+    "street_address": "Office #1701,17th floor, Aurobindo Galaxy,"
+   }
+  },
+  {
+   "id": "568669",
+   "benefits": "<div><!--block-->Benefits include access to DAZN, 30 days’ annual leave, pension contributions up to 3%, a family friendly community, learning and development resources, opportunity for mobile working and access to our internal speaker series and events.</div>",
+   "benefits_header": "Benefits",
+   "compensation": null,
+   "compensation_minimum": null,
+   "compensation_maximum": null,
+   "compensation_currency": null,
+   "compensation_frequency": null,
+   "compensation_visible": false,
+   "deadline_at": null,
+   "description": "<div><!--block--><strong>Warum DAZN?</strong></div><div><!--block--><br>DAZN verändert die Art und Weise, wie Menschen Sport erleben, und bringt Live- und On-Demand-Sport zu Millionen von Fans weltweit. Unser Product-Team spielt dabei eine zentrale Rolle: Wir entwickeln intuitive, innovative und dat",
+   "employment_type": "permanent_full_time",
+   "employment_type_text": "Permanent - Full Time",
+   "key_responsibilities": "<ul><li><!--block-->Du entwickelst gemeinsam mit unseren globalen Product-, Design- und Engineering-Teams die <strong>DAZN Mobile Experience</strong> weiter und trägst dazu bei, DAZN zum Home of Sports für unsere Nutzer:innen zu machen</li><li><!--block-->Du arbeitest an <strong>E-Commerce Features ",
+   "key_responsibilities_header": "What You’ll Be Doing: ",
+   "reporting_to": "Marcus Parwell",
+   "skills_knowledge_expertise": "<ul><li><!--block-->Du hast bereits Erfahrung im Product Management oder in einer vergleichbaren Rolle rund um digitale Produkte – idealerweise in den Bereichen Streaming, Consumer Technology, Medien oder E-Commerce</li><li><!--block-->Du hast an der Entwicklung und Umsetzung digitaler Produkte oder",
+   "skills_knowledge_expertise_header": "What You’ll Bring:",
+   "title": "Product Manager M/F/D",
+   "url": "https://careers.dazn.com/en/postings/43292f56-4683-4401-9f81-38ae03dfe1cb",
+   "path": "/en/postings/43292f56-4683-4401-9f81-38ae03dfe1cb",
+   "workplace_type": "hybrid",
+   "workplace_type_text": "Hybrid",
+   "job": {
+    "id": "571116",
+    "requisition_id": "1789 - 20260819",
+    "department": {
+     "id": "46761",
+     "name": "61-415 - Product - Growth"
+    },
+    "division": {
+     "id": "11796",
+     "name": "DAZN"
+    },
+    "structure_custom_group_one": {
+     "id": "7285",
+     "name": "Product",
+     "title": "Function"
+    }
+   },
+   "location": {
+    "id": "40587",
+    "city": "München",
+    "name": "Germany - Munich",
+    "postal_code": "D-81671 ",
+    "province": "Germany",
+    "street_address": "Friedenstraße 6a"
+   }
+  },
+  {
+   "id": "550155",
+   "benefits": "<div><!--block-->Benefits include access to DAZN, medical insurance fully funded by the company provided by Cigna (including access to a medical chart, premium hospitals and a reimbursement policy), Cobee flexible compensation policy: 180€ every month to be used on a range of social benefits, refer ",
+   "benefits_header": "Benefits",
+   "compensation": null,
+   "compensation_minimum": null,
+   "compensation_maximum": null,
+   "compensation_currency": null,
+   "compensation_frequency": null,
+   "compensation_visible": false,
+   "deadline_at": null,
+   "description": "<div><!--block--><strong>Why Join DAZN?</strong>&nbsp;<br>Joining DAZN in Madrid means becoming part of one of the fastest-growing sports streaming services globally. You’ll gain hands-on experience in a dynamic, innovative environment alongside passionate professionals who are shaping the future of",
+   "employment_type": "fixed_term_contract",
+   "employment_type_text": "Fixed Term Contract",
+   "key_responsibilities": "<ul><li><!--block-->Support the extraction, transformation, analysis, and visualization of large datasets related to customer acquisition, retention, engagement, content performance, and commercial outcomes. &nbsp;</li><li><!--block-->Develop and maintain dashboards, automated reporting solutions, a",
+   "key_responsibilities_header": "What You'll Be Doing:",
+   "reporting_to": "",
+   "skills_knowledge_expertise": "<ul><li><!--block-->Currently pursuing a degree in Data Science, Statistics, Mathematics, Computer Science, Engineering, Economics, or a related quantitative discipline. &nbsp;</li><li><!--block-->Strong analytical mindset with a passion for solving business problems through data. &nbsp;</li><li><!-",
+   "skills_knowledge_expertise_header": "What You'll Bring:",
+   "title": " Digital Analytics & Data Science Intern",
+   "url": "https://careers.dazn.com/en/postings/4202a535-816a-4b16-ba0d-8ba1781eee56",
+   "path": "/en/postings/4202a535-816a-4b16-ba0d-8ba1781eee56",
+   "workplace_type": "hybrid",
+   "workplace_type_text": "Hybrid",
+   "job": {
+    "id": "553575",
+    "requisition_id": "20033 - 20260619",
+    "department": {
+     "id": "79746",
+     "name": " 90-392 - Subscription - Brand"
+    },
+    "division": {
+     "id": "11796",
+     "name": "DAZN"
+    },
+    "structure_custom_group_one": {
+     "id": "7276",
+     "name": "Subscription",
+     "title": "Function"
+    }
+   },
+   "location": {
+    "id": "40595",
+    "city": "Portal D, 2ª planta,",
+    "name": "Spain - Madrid",
+    "postal_code": "28020 Madrid",
+    "province": "Madrid",
+    "street_address": "Avenida General Perón 40,"
+   }
+  },
+  {
+   "id": "622153",
+   "benefits": "<div><!--block-->Benefits include access to DAZN, medical insurance, daily meal allowance paid through a meal card, refer a friend scheme, learning and development resources, opportunity for hybrid working and access to our internal speaker series and events.&nbsp;</div>",
+   "benefits_header": "Benefits",
+   "compensation": null,
+   "compensation_minimum": null,
+   "compensation_maximum": null,
+   "compensation_currency": null,
+   "compensation_frequency": null,
+   "compensation_visible": false,
+   "deadline_at": null,
+   "description": "<div><!--block-->As Growth Marketing Manager, you will support the planning and execution of integrated marketing campaigns that drive subscriber growth, fan engagement and brand impact across the Portuguese market. You will help bring DAZN’s proposition to life locally across key sporting moments, ",
+   "employment_type": "permanent_full_time",
+   "employment_type_text": "Permanent - Full Time",
+   "key_responsibilities": "<ul><li><!--block--><strong>Subscriber growth - </strong>Plan and execute multi-channel campaigns — paid media, affiliates, social, CRM, and platform — that hit acquisition targets and maximise customer lifetime value.</li><li><!--block--><strong>Local relevance - </strong>Shape market-specific stra",
+   "key_responsibilities_header": "What You'll Be Doing:",
+   "reporting_to": "Joao D.Ferreria",
+   "skills_knowledge_expertise": "<ul><li><!--block-->Proven marketing experience within a sports, entertainment, media, digital or subscription led business, ideally in a senior or growth focused marketing role.</li><li><!--block-->Demonstrated experience delivering integrated multi channel campaigns across acquisition, paid media ",
+   "skills_knowledge_expertise_header": "What You'll Bring:",
+   "title": "Growth Marketing Manager",
+   "url": "https://careers.dazn.com/en/postings/d6ebfbbf-788d-47fa-b3aa-bb63a0c624a9",
+   "path": "/en/postings/d6ebfbbf-788d-47fa-b3aa-bb63a0c624a9",
+   "workplace_type": "hybrid",
+   "workplace_type_text": "Hybrid",
+   "job": {
+    "id": "619816",
+    "requisition_id": "",
+    "department": {
+     "id": "68761",
+     "name": " 10-895 - Marketing - Marketing"
+    },
+    "division": {
+     "id": "11796",
+     "name": "DAZN"
+    },
+    "structure_custom_group_one": {
+     "id": "8448",
+     "name": "Marketing",
+     "title": "Function"
+    }
+   },
+   "location": {
+    "id": "44013",
+    "city": "Lisboa",
+    "name": "Portugal - Lisboa",
+    "postal_code": "1600-604",
+    "province": "Portugal",
+    "street_address": "Rua Cesina Adães Bermudes, 3, "
+   }
+  },
+  {
+   "id": "537938",
+   "benefits": "<div><!--block-->Benefits include access to DAZN, 25 days’ annual leave (increasing by 3 days after 3 years), private medical insurance, life assurance, pension contributions up to 5%, family friendly community including enhanced parental leave, electric vehicle benefit option, learning and developm",
+   "benefits_header": "Benefits",
+   "compensation": null,
+   "compensation_minimum": null,
+   "compensation_maximum": null,
+   "compensation_currency": null,
+   "compensation_frequency": null,
+   "compensation_visible": false,
+   "deadline_at": null,
+   "description": "<div><!--block--><strong>Why Join DAZN?</strong>&nbsp;<br><br></div><div><!--block-->Are you ready to kick-start your career in sports marketing? Do you love getting creative, telling great stories, and digging into data to understand what makes fans tick?&nbsp;<br><br></div><div><!--block-->Joining",
+   "employment_type": "permanent_full_time",
+   "employment_type_text": "Permanent - Full Time",
+   "key_responsibilities": "<ul><li><!--block-->Build and deliver exciting campaigns that connect fans with the biggest moments in global fight sports and football.&nbsp;</li><li><!--block-->Write clear, compelling communications - emails, in-app messages, push notifications, SMS; that bring fans closer to the action.&nbsp;</l",
+   "key_responsibilities_header": "What You'll Be Doing:",
+   "reporting_to": "Ria George Chin-You",
+   "skills_knowledge_expertise": "<ul><li><!--block-->A way with words—you can spot typos, write clearly, and communicate with energy and impact.&nbsp;</li><li><!--block-->Curiosity about how audiences behave and an interest in using data to guide decisions.&nbsp;</li><li><!--block-->A passion for sport (especially fight sports or f",
+   "skills_knowledge_expertise_header": "What You'll Bring:",
+   "title": "CRM Executive",
+   "url": "https://careers.dazn.com/en/postings/99c7a5df-fbb3-4975-9c7e-c7825fb5aae1",
+   "path": "/en/postings/99c7a5df-fbb3-4975-9c7e-c7825fb5aae1",
+   "workplace_type": "hybrid",
+   "workplace_type_text": "Hybrid",
+   "job": {
+    "id": "542495",
+    "requisition_id": "6135 - 20260505",
+    "department": {
+     "id": "46833",
+     "name": "87-395 - Subscription - Retention"
+    },
+    "division": {
+     "id": "11796",
+     "name": "DAZN"
+    },
+    "structure_custom_group_one": {
+     "id": "7276",
+     "name": "Subscription",
+     "title": "Function"
+    }
+   },
+   "location": {
+    "id": "36308",
+    "city": "London",
+    "name": "UK - London",
+    "postal_code": "W6 7AP",
+    "province": "London",
+    "street_address": "12 Hammersmith Grove"
+   }
+  }
+ ]
+}
