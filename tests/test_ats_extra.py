@@ -28,3 +28,22 @@ def test_beiersdorf_parse():
     assert len(jobs) >= 5
     assert all(j.title and "Germany" in j.location and re.match(r"https://www\.beiersdorf\.(com|de)/(career|karriere)/jobs/", j.url)
                for j in jobs)
+
+
+def test_douglas_parse():
+    from sources.ats import douglas
+    jobs = douglas.parse(json.loads((FIX / "douglas.json").read_text(encoding="utf-8")), feed(type="douglas"), NOW)
+    assert len(jobs) == 4 and all(j.title and j.posted_at and j.url for j in jobs)
+
+
+def test_dm_parse():
+    from sources.ats import dm
+    jobs = dm.parse(json.loads((FIX / "dm.json").read_text(encoding="utf-8")),
+                    feed(type="dm", url="https://www.dm-jobs.hu", country="hu"), NOW)
+    assert len(jobs) == 4 and all("Hungary" in j.location and j.url.startswith("https://www.dm-jobs.hu/") for j in jobs)
+
+
+def test_henkel_parse():
+    from sources.ats import henkel
+    jobs = henkel.parse(json.loads((FIX / "henkel.json").read_text(encoding="utf-8")), feed(type="henkel"), NOW)
+    assert jobs and all(j.url.startswith("https://www.henkel.com/careers/") and j.location for j in jobs)

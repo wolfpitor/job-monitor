@@ -33,7 +33,7 @@ Not used, and why:
 - Jooble, Glassdoor, Google Jobs: block automated access / no free access that works from a server
 - jobinfo.hu, jobs.hu (Budapest): search runs in the browser; they mostly re-list profession.hu, LinkedIn and Indeed jobs, which are read directly
 
-## Companies (443, 91 with their own job feed)
+## Companies (443, 134 with their own job feed)
 
 Priority A companies are starred in the email. Every company is also matched by name on LinkedIn,
 Indeed and the job boards; "own feed" means its career site is read directly as well.
@@ -48,8 +48,8 @@ Indeed and the job boards; "own feed" means its career site is read directly as 
 | BO agency | Agency (events / sport) | A |  |
 | Budapest Sportiroda (BSI) | Sport | A |  |
 | Café Communications | Agency (creative / media) | A |  |
-| Coca-Cola HBC Hungary | FMCG | A |  |
-| Coty Hungary | Beauty | A |  |
+| Coca-Cola HBC Hungary | FMCG | A | Avature |
+| Coty Hungary | Beauty | A | SuccessFactors |
 | Deep Creative Collective (THE DEEP CC) | Agency (creative / media) | A |  |
 | Diageo Budapest (marketing hub) | FMCG | A | Workday |
 | Florence Lifestyle Agency | Agency (PR) | A |  |
@@ -68,9 +68,9 @@ Indeed and the job boards; "own feed" means its career site is read directly as 
 | The Coca-Cola Company (CEE hub) | FMCG | A | Workday |
 | Akció Rendezvényügynökség | Agency (events / sport) | B |  |
 | AllYouCanMove (AYCM) | Startup | B |  |
-| Avon Hungary | Beauty | B |  |
-| Bacardi Hungary | FMCG | B |  |
-| Borsodi Sörgyár (Molson Coors) | FMCG | B |  |
+| Avon Hungary | Beauty | B | Workday |
+| Bacardi Hungary | FMCG | B | Workday |
+| Borsodi Sörgyár (Molson Coors) | FMCG | B | SuccessFactors |
 | DDB Budapest | Agency (creative / media) | B |  |
 | Decathlon Hungary | Sport | B |  |
 | Dentsu Hungary | Agency (creative / media) | B | Workday |
@@ -78,10 +78,10 @@ Indeed and the job boards; "own feed" means its career site is read directly as 
 | Dog and Pony marketing agency | Agency (creative / media) | B |  |
 | Domino | Agency (creative / media) | B |  |
 | Douglas Hungary | Retail | B |  |
-| Dreher Breweries (Asahi) | FMCG | B |  |
+| Dreher Breweries (Asahi) | FMCG | B | SuccessFactors |
 | feat. | Agency (creative / media) | B |  |
 | Ferencvárosi TC | Sport | B |  |
-| Ferrero Hungary | FMCG | B |  |
+| Ferrero Hungary | FMCG | B | SuccessFactors |
 | Haleon Hungary | FMCG | B |  |
 | Heineken Hungary | FMCG | B | SuccessFactors |
 | Helia-D (Pharmaforte) | Beauty | B |  |
@@ -92,7 +92,7 @@ Indeed and the job boards; "own feed" means its career site is read directly as 
 | Hungaroring Sport | Sport | B |  |
 | Hype&Hyper | Agency (creative / media) | B |  |
 | Jacsomedia | Agency (creative / media) | B |  |
-| Kirowski | Agency (creative / media) | B |  |
+| Kirowski | Agency (creative / media) | B | Workday |
 | Live Nation Hungary | Agency (events / sport) | B |  |
 | Lounge Group | Agency (events / sport) | B |  |
 | Mars Hungary | FMCG | B | Workday |
@@ -120,26 +120,26 @@ Indeed and the job boards; "own feed" means its career site is read directly as 
 | White Rabbit | Agency (creative / media) | B |  |
 | WPP Hungary (Ogilvy, Wavemaker, EssenceMediacom) | Agency (creative / media) | B | Greenhouse |
 | Zwack Unicum | FMCG | B |  |
-| BAT Hungary | FMCG | C |  |
+| BAT Hungary | FMCG | C | Radancy |
 | Brightly | Agency (creative / media) | C |  |
 | Budapest Honvéd FC | Sport | C |  |
 | Danone Hungary | FMCG | C |  |
 | GoodTimes | Agency (events / sport) | C |  |
-| Grey Budapest | Agency (creative / media) | C |  |
-| Havas Budapest | Agency (creative / media) | C |  |
+| Grey Budapest | Agency (creative / media) | C | Greenhouse |
+| Havas Budapest | Agency (creative / media) | C | Workday |
 | Hervis Hungary | Sport | C |  |
 | Hungarian Olympic Committee | Sport | C |  |
 | Hungexpo | Agency (events / sport) | C |  |
 | Hybrid Agency | Agency (events / sport) | C |  |
 | Insignia | Agency (events / sport) | C |  |
-| IPG Mediabrands Hungary (Initiative, UM) | Agency (creative / media) | C |  |
-| JTI Hungary | FMCG | C |  |
+| IPG Mediabrands Hungary (Initiative, UM) | Agency (creative / media) | C | Greenhouse |
+| JTI Hungary | FMCG | C | SuccessFactors |
 | Lidl Hungary | Retail | C |  |
 | Madison Communications | Agency (PR) | C |  |
 | MONDOM Communications | Agency (PR) | C |  |
 | MTK Budapest | Sport | C |  |
 | Oriflame Hungary | Beauty | C |  |
-| Philip Morris Hungary | FMCG | C |  |
+| Philip Morris Hungary | FMCG | C | Phenom |
 | Pick Szeged / Bonafarm | FMCG | C |  |
 | Polar | Agency (creative / media) | C |  |
 | PRBK Communications | Agency (PR) | C |  |
@@ -152,7 +152,7 @@ Indeed and the job boards; "own feed" means its career site is read directly as 
 | TRAFIK | Agency (creative / media) | C |  |
 | Törley (Henkell Freixenet) | FMCG | C |  |
 | WanderRoads | Sport | C |  |
-| Wolt Hungary | Startup | C |  |
+| Wolt Hungary | Startup | C | Greenhouse |
 | Yamuna | Beauty | C |  |
 | Zempléni Communications | Agency (PR) | C |  |
 | ZLATÁR PR | Agency (PR) | C |  |
@@ -166,7 +166,7 @@ Indeed and the job boards; "own feed" means its career site is read directly as 
 | ALPR | Agency (PR) | A |  |
 | Avantgarde | Agency (events / sport) | A | Personio |
 | Bears with Benefits | Startup | A | Personio |
-| Bogner | Luxury & fashion | A |  |
+| Bogner | Luxury & fashion | A | Personio |
 | Boutique Blonde | Agency (PR) | A |  |
 | EAST END | Agency (events / sport) | A |  |
 | Escada | Luxury & fashion | A |  |
@@ -391,7 +391,7 @@ Indeed and the job boards; "own feed" means its career site is read directly as 
 | Suitsupply | Luxury & fashion | A |  |
 | The Magnum Ice Cream Company | FMCG | A |  |
 | Tony's Chocolonely | Startup | A | Recruitee |
-| Under Armour EMEA | Sport | A |  |
+| Under Armour EMEA | Sport | A | SuccessFactors |
 | Wieden+Kennedy Amsterdam | Agency (creative / media) | A | Greenhouse |
 | 72andSunny Amsterdam | Agency (creative / media) | B |  |
 | Ace & Tate | Startup | B | SmartRecruiters |
@@ -454,7 +454,7 @@ Indeed and the job boards; "own feed" means its career site is read directly as 
 | Barracuda Music | Agency (events / sport) | B |  |
 | Brau Union Österreich (Heineken) | FMCG | B | SuccessFactors |
 | Broox Media | Agency (creative / media) | B |  |
-| Coca-Cola HBC Austria | FMCG | B |  |
+| Coca-Cola HBC Austria | FMCG | B | Avature |
 | currycom | Agency (PR) | B |  |
 | Demner, Merlicek & Bergmann | Agency (creative / media) | B |  |
 | dm drogerie markt Österreich | Retail | B |  |
@@ -467,7 +467,7 @@ Indeed and the job boards; "own feed" means its career site is read directly as 
 | FK Austria Wien | Sport | B |  |
 | Himmelhoch | Agency (PR) | B |  |
 | Julius Meinl | FMCG | B |  |
-| Jung von Matt/DONAU | Agency (creative / media) | B |  |
+| Jung von Matt/DONAU | Agency (creative / media) | B | Personio |
 | Kotányi | FMCG | B |  |
 | LAOLA1 | Sport | B |  |
 | LOEBELL NORDBERG | Agency (PR) | B |  |
@@ -476,9 +476,9 @@ Indeed and the job boards; "own feed" means its career site is read directly as 
 | Mondelez Austria | FMCG | B | Workday |
 | Nestlé Österreich | FMCG | B | SuccessFactors |
 | Ottakringer Brauerei | FMCG | B |  |
-| RX Austria (Messe Wien) | Agency (events / sport) | B |  |
+| RX Austria (Messe Wien) | Agency (events / sport) | B | Workday |
 | SK Rapid Wien | Sport | B |  |
-| Swarovski | Luxury & fashion | B |  |
+| Swarovski | Luxury & fashion | B | Workday |
 | Unilever Austria | FMCG | B | Radancy |
 | Wien Nord | Agency (creative / media) | B |  |
 | Wilde & Partner Wien | Agency (PR) | B |  |
@@ -487,8 +487,8 @@ Indeed and the job boards; "own feed" means its career site is read directly as 
 | Österreichische Fußball-Bundesliga | Sport | B |  |
 | CAT Communications | Agency (PR) | C |  |
 | DDB Wien | Agency (creative / media) | C |  |
-| Grayling Austria | Agency (PR) | C |  |
-| Gurkerl (Rohlik) | Startup | C |  |
+| Grayling Austria | Agency (PR) | C | Greenhouse |
+| Gurkerl (Rohlik) | Startup | C | Ashby |
 | Headevent | Agency (events / sport) | C |  |
 | Heimat Wien | Agency (creative / media) | C |  |
 | Hotel Sacher Wien | Luxury & fashion | C |  |
@@ -497,12 +497,12 @@ Indeed and the job boards; "own feed" means its career site is read directly as 
 | John Harris Fitness | Sport | C |  |
 | Kastner & Öhler / Steffl | Retail | C |  |
 | NÖM | FMCG | C |  |
-| Ogilvy Wien | Agency (creative / media) | C |  |
+| Ogilvy Wien | Agency (creative / media) | C | Greenhouse |
 | Palmers | Luxury & fashion | C |  |
 | Peek & Cloppenburg Austria | Luxury & fashion | C |  |
 | Pernod Ricard Austria | FMCG | C | Workday |
 | Putz & Stingl | Agency (PR) | C |  |
-| refurbed | Startup | C |  |
+| refurbed | Startup | C | Greenhouse |
 | REWE International | Retail | C |  |
 | Schlumberger | FMCG | C |  |
 | SPAR Österreich | Retail | C |  |

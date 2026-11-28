@@ -1,0 +1,83 @@
+[
+ {
+  "id": 2724266,
+  "name": "Procurement & Supply Chain Manager (m/w/d)",
+  "employment_type": "Festanstellung",
+  "seniority": "Berufserfahren",
+  "keywords": "",
+  "description": "",
+  "office": "München",
+  "offices": [
+   "München"
+  ],
+  "schedule": "Vollzeit",
+  "category": "Festangestellte",
+  "department": "MD, Procurement & Supply Chain Management",
+  "subcompany": "Willy Bogner GmbH"
+ },
+ {
+  "id": 2724297,
+  "name": "Initiativbewerbung (m/w/d)",
+  "employment_type": "Festanstellung",
+  "seniority": "Berufseinstieg",
+  "keywords": "",
+  "description": "",
+  "office": "München,Store Baden Baden,Store Düsseldorf,Store Frankfurt,Store Garmisch,Grünwald,Store Hamburg,Heimstetten,Hong Kong,Store Innsbruck,Store Kitzbühel,Store Köln,Store Konstanz,Outlet Landquart,Moskau,Outlet Berlin,Outlet Bernau,Outlet Heimstetten,Outlet Ingolstadt,Outlet Metzingen,Outlet Wertheim,Outlet Zweibrücken,Outlet Parndorf,Salzburg,Outlet Schönenwerd,Store St. Moritz,Store Sylt,New York,Store Zermatt,Zürich,Store Zürich,Mailand,Store München,Store Berlin",
+  "offices": [
+   "München",
+   "Store Baden Baden",
+   "Store Düsseldorf",
+   "Store Frankfurt",
+   "Store Garmisch",
+   "Grünwald",
+   "Store Hamburg",
+   "Heimstetten",
+   "Hong Kong",
+   "Store Innsbruck",
+   "Store Kitzbühel",
+   "Store Köln",
+   "Store Konstanz",
+   "Outlet Landquart",
+   "Moskau",
+   "Outlet Berlin",
+   "Outlet Bernau",
+   "Outlet Heimstetten",
+   "Outlet Ingolstadt",
+   "Outlet Metzingen",
+   "Outlet Wertheim",
+   "Outlet Zweibrücken",
+   "Outlet Parndorf",
+   "Salzburg",
+   "Outlet Schönenwerd",
+   "Store St. Moritz",
+   "Store Sylt",
+   "New York",
+   "Store Zermatt",
+   "Zürich",
+   "Store Zürich",
+   "Mailand",
+   "Store München",
+   "Store Berlin"
+  ],
+  "schedule": "Voll- oder Teilzeit",
+  "category": "Talentpool",
+  "department": "",
+  "subcompany": ""
+ },
+ {
+  "id": 999,
+  "name": "Store Manager Zürich",
+  "employment_type": "Festanstellung",
+  "seniority": "Berufserfahren",
+  "keywords": "",
+  "description": "",
+  "office": "Zürich",
+  "offices": [
+   "Zürich"
+  ],
+  "schedule": "Voll- oder Teilzeit",
+  "category": "Retail",
+  "department": "Retail",
+  "subcompany": "Bogner Vertriebsgesellschaft m.b.H."
+ }
+]

@@ -17,12 +17,12 @@ from urllib.parse import quote, urljoin
 
 from bs4 import BeautifulSoup
 
-from sources.base import Context, Http, Job, clean_text
+from sources.base import TZ, Context, Http, Job, clean_text
 
 from . import _common as C
 
 TYPE = "avature"
-ID_RE = re.compile(r"/JobDetail/(?:[^/?#]*/)?(\d+)")
+ID_RE = re.compile(r"/(?:JobDetail|ProjectDetail)/(?:[^/?#]*/)?(\d+)")
 
 
 def _card_of(a):
@@ -40,7 +40,7 @@ def _card_of(a):
 def parse_list(html: str, base: str) -> tuple[list[dict], int | None]:
     soup = BeautifulSoup(html, "lxml")
     out, seen = [], set()
-    for a in soup.select('a[href*="JobDetail"]'):
+    for a in soup.select('a[href*="JobDetail"], a[href*="ProjectDetail"]'):
         m = ID_RE.search(a["href"])
         if not m or m.group(1) in seen:
             continue
@@ -55,8 +55,18 @@ def parse_list(html: str, base: str) -> tuple[list[dict], int | None]:
         location = loc_el.get_text(" ", strip=True) if loc_el else ""
         location = re.sub(r"\s+", " ", location.split("•")[-1]).strip()
         teaser = card.select_one('[class*="description"]') if card else None
+        posted = None                                   # some portals print "Date posted: 27-Nov-2026" on the card
+        date_el = card.select_one('[class*="postedDate" i], [class*="posted-date" i]') if card else None
+        if date_el is not None:
+            text = re.sub(r"(?i)^.*?posted:?\s*", "", date_el.get_text(" ", strip=True))
+            posted = C.parse_date_text(text)
+            if posted is None:
+                try:
+                    posted = datetime.strptime(text.strip(), "%d-%b-%Y").replace(tzinfo=TZ)
+                except ValueError:
+                    posted = None
         out.append({"id": m.group(1), "title": title, "url": urljoin(base + "/", a["href"]), "location": location,
-                    "teaser": teaser.get_text(" ", strip=True) if teaser else ""})
+                    "teaser": teaser.get_text(" ", strip=True) if teaser else "", "posted": posted})
     total = None
     m = re.search(r"(\d+)\s+(?:results|jobs|offers|vacantes|ofertas)", soup.get_text(" ", strip=True), re.I)
     if m:
@@ -95,7 +105,7 @@ def parse(payload, feed: dict, now: datetime) -> list[Job]:
             iso = C.country_of(c["location"])
             if iso not in countries:
                 continue
-            posted, prec = dates.get(c["id"]), "day"
+            posted, prec = dates.get(c["id"]) or c.get("posted"), "day"
             if posted is None and first_seen.get(c["id"]):
                 posted = datetime.fromisoformat(first_seen[c["id"]])
             if posted is None:
@@ -123,7 +133,10 @@ def fetch(http: Http, feed: dict, ctx: Context) -> list[Job]:
     pages, ids, offset = [], [], 0
     extra = "&search=" + quote(feed["search"]) if feed.get("search") else ""
     while len(ids) < C.MAX_POSTINGS:
-        html = http.get(f"{base}/SearchJobs/?jobOffset={offset}{extra}").text
+        # "job" portals page with jobOffset, "project" portals (e.g. Coca-Cola HBC) with projectOffset; Avature
+        # ignores the parameters it does not use, so both are sent.
+        html = http.get(f"{base}/SearchJobs/?jobRecordsPerPage=50&jobOffset={offset}"
+                        f"&projectRecordsPerPage=50&projectOffset={offset}{extra}").text
         cards, _ = parse_list(html, base)
         new = [c for c in cards if c["id"] not in ids]
         if not new:

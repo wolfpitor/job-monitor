@@ -1,0 +1,125 @@
+{
+ "meta": {
+  "llms": "https://jobs.bergzeit.de/llms.txt",
+  "source": "https://jobs.bergzeit.de/",
+  "schema": "https://schema.org/JobPosting"
+ },
+ "@context": "https://schema.org",
+ "@type": "DataFeed",
+ "name": "Active job ads",
+ "dateModified": "2026-11-28T20:55:32.117Z",
+ "numberOfItems": 18,
+ "dataFeedElement": [
+  {
+   "@type": "DataFeedItem",
+   "dateModified": "2026-11-28T04:44:56.000Z",
+   "item": {
+    "@type": "JobPosting",
+    "title": "Lagermitarbeiter (m/w/d) in der Frühschicht",
+    "url": "https://jobs.bergzeit.de/jobs/63073459/Lagermitarbeiter-m-w-d-in-der-Fr%C3%BChschicht/",
+    "datePosted": "2026-10-28T15:13:13.468+01:00",
+    "identifier": {
+     "name": "Bergzeit GmbH",
+     "@type": "PropertyValue",
+     "value": 63073459
+    },
+    "description": "<p>Wir suchen Dich als Lagermitarbeiter am Standort in Otterfing (nur 10 Min. von der S-Bahn-Station Otterfing entfernt).</p><p>&nbsp;</p><p><strong>Das erwartet Dich bei Bergzeit:</strong></p><ul><li>überdurchschnittliche Vergütung mit <strong>min. 17€/Std.</strong></li><li>jährliche Gehaltserhöhung</li><li>Zuschuss zum<strong> Deutschlandticket 50%</strong></li><li><strong>Bezahlte Überstunden <",
+    "employmentType": "FULL_TIME",
+    "hiringOrganization": {
+     "@id": "https://jobs.bergzeit.de",
+     "url": "https://jobs.bergzeit.de",
+     "logo": "https://pcw-cdn.softgarden.de/uploads/bergzeit/de/widget/header/design/image_bzwwb3hkwgd07cc?timestamp=1637929620022",
+     "name": "Bergzeit GmbH",
+     "@type": "Organization",
+     "sameAs": "https://jobs.bergzeit.de",
+     "industry": "E-Commerce"
+    },
+    "jobLocation": {
+     "@type": "Place",
+     "address": {
+      "@type": "PostalAddress",
+      "postalCode": "83624",
+      "addressRegion": "Bayern",
+      "streetAddress": "-",
+      "addressCountry": "Deutschland",
+      "addressLocality": "Otterfing"
+     }
+    }
+   }
+  },
+  {
+   "@type": "DataFeedItem",
+   "dateModified": "2026-11-28T04:44:56.000Z",
+   "item": {
+    "@type": "JobPosting",
+    "title": "Lagermitarbeiter (m/w/d) in der Spätschicht",
+    "url": "https://jobs.bergzeit.de/jobs/65071023/Lagermitarbeiter-m-w-d-in-der-Sp%C3%A4tschicht/",
+    "datePosted": "2026-11-04T15:09:24.429+01:00",
+    "identifier": {
+     "name": "Bergzeit GmbH",
+     "@type": "PropertyValue",
+     "value": 65071023
+    },
+    "description": "<p>Wir suchen Dich als Lagermitarbeiter am Standort in Otterfing (nur 10 Min. von der S-Bahn-Station Otterfing entfernt).</p><p>&nbsp;</p><p><strong>Das erwartet Dich bei Bergzeit:</strong></p><ul><li>überdurchschnittliche Vergütung mit <strong>min. 17€/Std.</strong></li><li>jährliche Gehaltserhöhung</li><li>Zuschuss zum<strong> Deutschlandticket 50%</strong></li><li><strong>Bezahlte Überstunden <",
+    "employmentType": "FULL_TIME",
+    "hiringOrganization": {
+     "@id": "https://jobs.bergzeit.de",
+     "url": "https://jobs.bergzeit.de",
+     "logo": "https://pcw-cdn.softgarden.de/uploads/bergzeit/de/widget/header/design/image_bzwwb3hkwgd07cc?timestamp=1637929620022",
+     "name": "Bergzeit GmbH",
+     "@type": "Organization",
+     "sameAs": "https://jobs.bergzeit.de",
+     "industry": "E-Commerce"
+    },
+    "jobLocation": {
+     "@type": "Place",
+     "address": {
+      "@type": "PostalAddress",
+      "postalCode": "83624",
+      "addressRegion": "Bayern",
+      "streetAddress": "-",
+      "addressCountry": "Deutschland",
+      "addressLocality": "Otterfing"
+     }
+    }
+   }
+  },
+  {
+   "@type": "DataFeedItem",
+   "dateModified": "2026-11-28T04:44:56.000Z",
+   "item": {
+    "@type": "JobPosting",
+    "title": "Teamlead Customer Acquisition & Performance (m/w/d)",
+    "url": "https://jobs.bergzeit.de/jobs/65414636/Teamlead-Customer-Acquisition-Performance-m-w-d-/",
+    "datePosted": "2026-11-22T15:06:36.772+01:00",
+    "identifier": {
+     "name": "Bergzeit GmbH",
+     "@type": "PropertyValue",
+     "value": 65414636
+    },
+    "description": "<p>Als Teamlead Performance Marketing verantwortest Du die strategische und operative Steuerung unserer Neukundengewinnung über alle Paid-Marketing-Kanäle und Märkte hinweg. Dabei denkst du Customer Acquisition ganzheitlich – nicht in einzelnen Kanälen, sondern entlang der gesamten Customer Journey von der ersten Ad Impression bis zum Warenkorb.</p><p>Gemeinsam mit deinem Team entwickelst du daten",
+    "employmentType": "FULL_TIME",
+    "hiringOrganization": {
+     "@id": "https://jobs.bergzeit.de",
+     "url": "https://jobs.bergzeit.de",
+     "logo": "https://pcw-cdn.softgarden.de/uploads/bergzeit/de/widget/header/design/image_bzwwb3hkwgd07cc?timestamp=1637929620022",
+     "name": "Bergzeit GmbH",
+     "@type": "Organization",
+     "sameAs": "https://jobs.bergzeit.de",
+     "industry": "Marketing and Advertisement"
+    },
+    "jobLocation": {
+     "@type": "Place",
+     "address": {
+      "@type": "PostalAddress",
+      "postalCode": "83624",
+      "addressRegion": "Zürich",
+      "streetAddress": "-",
+      "addressCountry": "Schweiz",
+      "addressLocality": "Zürich"
+     }
+    }
+   }
+  }
+ ]
+}
