@@ -39,9 +39,10 @@ For every posting return an object with:
       luxury, fashion or beauty company, or a consumer startup
   2 = a target role at another consumer-facing company (media, entertainment, hospitality, travel, consumer apps),
       or a close adjacent marketing / communications role in the preferred industries
-  1 = a target-like title but in B2B / industrial / IT / software / pharma / medical / finance / insurance /
-      real estate / logistics; or customer service, call centre, shop-floor sales, admin, health & safety, HR,
-      content moderation, data or performance-marketing roles
+  1 = a target-like title but in B2B / industrial / IT / software / SaaS / crypto / fintech / banking / insurance /
+      pharma / medical / real estate / logistics / security or public-safety tech / market research & data
+      companies; or customer service, call centre, shop-floor sales, admin, health & safety, HR, content
+      moderation, affiliate, data or performance-marketing roles
   0 = not a marketing / sales / communications / events role at all
 - reason: when relevance is 0 or 1, max 8 words on why (e.g. "B2B forklift sales", "call-centre role");
   otherwise ""
