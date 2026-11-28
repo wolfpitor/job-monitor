@@ -46,11 +46,11 @@ worum es in dieser rolle wirklich geht | das wird dein job | das ist dein job | 
 ihr aufgabenbereich | aufgabenbereich | was erwartet dich | was erwartet sie
 feladatok | főbb feladatok | fő feladatok | feladataid | feladatai | feladatod | a feladataid | munkaköri feladatok
 főbb feladataid | főbb feladatai | a munka | a munkakör | feladataid lesznek | milyen feladataid lesznek
-mit fogsz csinálni | mi lesz a feladatod | a pozíció feladatai | feladat | feladatleírás
+mit fogsz csinálni | miben számítunk rád | mik lesznek a feladataid | mivel foglalkozol | mi lesz a dolgod | mi lesz a feladatod | a pozíció feladatai | feladat | feladatleírás
 funciones | tus funciones | funciones principales | principales funciones | responsabilidades
 tus responsabilidades | principales responsabilidades | qué harás | lo que harás | tu día a día | tu misión
 cuál será tu misión | cómo nos ayudarás | tareas | tus tareas | qué vas a hacer | que vas a hacer
-tarefas | funções | principais funções | as tuas funções | as suas funções | o que vais fazer | o que vai fazer
+misión | tarefas | funções | principais funções | as tuas funções | as suas funções | o que vais fazer | o que vai fazer
 o que irás fazer | o que fará | principais responsabilidades | as tuas responsabilidades | atividades
 principais atividades | o teu dia a dia | o seu dia a dia | missão | a tua missão | competências e responsabilidades
 wat ga je doen | wat ga jij doen | wat je gaat doen | dit ga je doen | taken | jouw taken | je taken | werkzaamheden
@@ -58,7 +58,7 @@ jouw werkzaamheden | je werkzaamheden | je werkzaamheden bestaan onder andere ui
 jouw rol | verantwoordelijkheden | jouw verantwoordelijkheden | wat houdt de functie in | wat ga je doen als
 missions | vos missions | tes missions | missions principales | vos principales missions | votre mission
 vos responsabilités | responsabilités | principales responsabilités | votre rôle | ton rôle | ce que vous ferez
-ce que tu feras | vos tâches | tâches | tes tâches
+ce que tu feras | vos responsabilités incluent | vos tâches | tâches | tes tâches
 """
 
 ROLE_WEAK = """
@@ -94,6 +94,7 @@ education | languages | language | technical skills | technical and functional s
 ihr profil | dein profil | profil | anforderungen | anforderungsprofil | ihre anforderungen | unsere anforderungen
 was du mitbringst | was sie mitbringen | das bringst du mit | das bringen sie mit | was du mitbringen solltest
 was sie mitbringen sollten | das solltest du mitbringen | das sollten sie mitbringen | damit überzeugst du
+damit punktest du | damit punktest du bei uns | damit punkten sie |
 damit überzeugen sie | damit überzeugst du uns | damit überzeugen sie uns | qualifikation | qualifikationen
 ihre qualifikationen | deine qualifikationen | ihre qualifikation | deine qualifikation | du bietest | sie bieten
 was wir erwarten | was wir von dir erwarten | was wir von ihnen erwarten | dein skillset | deine skills
@@ -101,7 +102,7 @@ das zeichnet dich aus | das zeichnet sie aus | was dich auszeichnet | was sie au
 du bringst mit | sie bringen mit | damit passt du zu uns | das passt zu dir | du passt zu uns | das bringst du idealerweise mit | voraussetzungen | deine voraussetzungen | ihre voraussetzungen | dein background
 deine erfahrung | ihre erfahrung | das bringst du idealerweise mit | wen wir suchen | wer du bist
 elvárások | elvárásaink | amit kérünk | amit elvárunk | követelmények | elvárások, követelmények
-amire szükséged lesz | amit hozol | amit tőled várunk | kit keresünk | akit keresünk | elvárt kompetenciák
+amire szükséged lesz | téged keresünk ha | téged keresünk | amit kérünk tőled | ha te | amit hozol | amit tőled várunk | kit keresünk | akit keresünk | elvárt kompetenciák
 elvárt képességek | szükséges képességek | szükséges tapasztalat | munkavégzéshez szükséges
 requisitos | requisitos mínimos | requisitos imprescindibles | perfil | perfil requerido | perfil buscado | tu perfil
 lo que buscamos | qué buscamos | buscamos | qué necesitas | lo que necesitas | qué necesitamos | requerimientos
@@ -115,7 +116,8 @@ functie-eisen | functieeisen | wie ben jij | wie ben je | wie zoeken wij | wie z
 wat breng jij mee | dit breng je mee | verder breng je mee | wat neem je mee | wat heb je nodig | vereisten
 jij hebt | jij bent | over jou | dit ben jij | competenties | daarnaast beschik je over | wat vragen wij van jou
 wat verwachten wij | wat we van je verwachten | jouw achtergrond | eisen
-profil recherché | votre profil | ton profil | profil | compétences | compétences requises | prérequis
+profil recherché | le profil recherché | les qualités attendues | qualités attendues | vous êtes fait pour ce poste si
+votre profil | ton profil | profil | compétences | compétences requises | prérequis
 ce que nous recherchons | ce que l'on recherche | vous êtes | qui êtes-vous | requis | qualifications requises
 expérience
 """
@@ -152,7 +154,7 @@ wat bieden wij | wat bieden wij jou | wij bieden | wat wij bieden | wat bieden w
 dit bieden we nog meer | dit krijg je | dit krijg je van ons | ons aanbod | arbeidsvoorwaarden | solliciteer
 solliciteren | sollicitatieprocedure | enthousiast | enthousiast geworden | daarnaast kun je rekenen op | pluspunten
 ce que nous offrons | nous offrons | ce que nous proposons | nous proposons | avantages | pourquoi nous rejoindre
-rémunération | le process | processus de recrutement | les plus | un plus
+rémunération | notre offre | ce serait fantastique si | ce serait un plus | le processus de recrutement | le process | processus de recrutement | les plus | un plus
 """
 
 META = """
@@ -163,7 +165,7 @@ ubicación | localização | localização do trabalho | werklocatie | lieu | ci
 
 COMPANY = """
 about us | about the company | about the client | about our client | the company | our company | company description
-company overview | who we are | who are we | about the organisation | about the organization | our story | our mission
+company overview | who you'll work for | who you will work for | who you'll be working for | who we are | who are we | about the organisation | about the organization | our story | our mission
 what is | where you'll work | where you will work
 über uns | wir über uns | über das unternehmen | unternehmensbeschreibung | das unternehmen | unternehmen
 unternehmensprofil | wer wir sind | wer sind wir | unser profil | unser unternehmen | über die firma
@@ -188,6 +190,7 @@ CONNECTORS = {
 META_LINE = re.compile(
     r"^(?:job\s*location|location|locations?|standort|arbeitsort|ubicaci[oó]n|localiza[cç][aã]o(?: do trabalho)?|"
     r"werklocatie|lieu|munkav[eé]gz[eé]s helye|salary|gehalt|salario|sal[aá]rio|pagamento|job\s*title|job\s*id|"
+    r"job\s*ref(?:erence)?(?:\s*id)?|req(?:uisition)?\s*id|"
     r"job\s*type|job\s*category|art der stelle|tipo de oferta|type|city|country/region|posted|schedule|"
     r"worker type|contrato|jornada|employment type|work location|kontaktperson|company|empresa|reference|ref)"
     r"\s*:?",
@@ -207,7 +210,9 @@ BOILERPLATE = re.compile(
     r"jetzt bewerben|bewirb dich|bewerben sie sich|jelentkezz|jelentkezés|jelentkezését|envía tu cv|"
     r"inscríbete|candidata-te|candidate-se|envia o teu cv|solliciteer|postulez|postule[rz]?\b|"
     r"send (?:us )?your (?:cv|resume|application)|submit your (?:cv|resume|application)|"
-    r"\bclick\b|cookie|work-life|growth opportunities|career development|weiterbildungsmöglichkeit|"
+    r"entwicklungsmöglichkeit|\bbietet\b|flexible arbeitszeit|home-?office|unbefristet|gleitzeit|firmenwagen|"
+    r"dienstwagen|firmenauto|essenszuschuss|\bwe offer\b|\bwir bieten\b|\bwij bieden\b|\bofrecemos\b|"
+    r"\boferecemos\b|\bnous offrons\b|kínálunk|\bclick\b|cookie|work-life|growth opportunities|career development|weiterbildungsmöglichkeit|"
     r"^(?:möglichkeit|die möglichkeit|opportunit|the opportunity|possibilidade|posibilidad|mogelijkheid|"
     r"lehetőség|la possibilité)\b|privacy|datenschutz|\bgdpr\b|find jobs in|#li-|arbeitnow",
     re.I,
@@ -215,7 +220,7 @@ BOILERPLATE = re.compile(
 
 NICE_TO_HAVE = re.compile(
     r"nice[ -]to[ -]have|\ba plus\b|is a plus|an advantage|is an asset|\bbonus\b|\bpreferred\b|von vorteil|"
-    r"wünschenswert|wäre (?:ein|von) |\bein plus\b|előny|se valorará|valorable|\bdeseable|valorizad|mais-valia|"
+    r"wünschenswert|vorteilhaft|wäre (?:ein|von) |\bein plus\b|előny|se valorará|valorable|\bdeseable|valorizad|mais-valia|"
     r"pluspunt|een pré|desirable|\bdesired\b|wenselijk|is een plus|\bun plus\b|un atout|serait un plus|not required|nicht erforderlich|"
     r"keine voraussetzung|nem feltétel",
     re.I,
@@ -245,7 +250,7 @@ REQ_CUE = re.compile(
     r"experience (?:in|with|of|as|working|within|across|using|on|leading|managing|building|selling|from)\b|experienced|(?:prior|proven|relevant|professional|work|previous|hands-on|demonstrable|solid|strong|significant|extensive|practical|commercial|industry|sales|marketing|some|first|\d\+?|years of|yrs of|minimum of|no) (?:\w+ ){0,2}experience|erfahrung|tapasztalat|experiencia (?:en|como|previa|mínima|demostrable|demostrada|profesional|de al menos)|años de experiencia|experiência (?:em|como|prévia|mínima|profissional|comprovada|de pelo menos)|anos de experiência|\bervaring\b|werkervaring|expérience (?:en|dans|de|significative|professionnelle|réussie|confirmée|similaire|d'au moins|d’au moins)|ans d'expérience|ans d’expérience|\d\s*\+?\s*(?:years?|yrs|jahre?n?|év|años|anos|jaar|ans)\b|years of|\bdegree\b|certific|zertifi|bachelor|master'?s?\b|\bmba\b|\bphd\b|fluen|proficien|"
     r"\benglish\b|\bgerman\b|\bfrench\b|\bspanish\b|\bdutch\b|\bhungarian\b|\bportuguese\b|knowledge of|"
     r"\bskills?\b|\bqualif|\brequired\b|\bmust\b|\bstrong\b.*\b(?:understanding|background|communication)|"
-    r"erfahrung|studium|abschluss|ausbildung|kenntnisse|deutsch|englisch|voraussetzung|"
+    r"erfahrung|studium|abschluss|ausbildung|kenntnisse|\bdeutsch(?:e|en|kenntnisse)?\b|englisch|voraussetzung|"
     r"tapasztalat|végzettség|diploma|\bangol|\bnémet|nyelvtudás|ismeret|"
     r"titulación|\bgrado\b|licenciatura|inglés|alemán|conocimientos|imprescindible|"
     r"inglês|alemão|formação|domínio|"
@@ -284,7 +289,7 @@ COMPANY_CUE = re.compile(
 )
 
 COMPANY_SENTENCE = re.compile(
-    r"^(?:[A-Z0-9][\w&®.'’\- ]{0,50}?\s(?i:is|are|ist|sind|es|é|est|is een)\s(?i:a|an|the|one of|ein|eine|der|die|"
+    r"^(?:[A-Z0-9][\w&®.'’\- ]{0,50}?\s(?i:is|ist|es|é|est|is een)\s(?i:a|an|the|one of|ein|eine|der|die|"
     r"das|un|una|el|la|um|uma|o|een|de|het|le|l'|l’)\b"
     r"|(?i:we(?:'|’)re|we are)\s+[A-Z]"
     r"|(?i:wir sind)\s+(?i:ein|eine|der|die|das)\b"
@@ -321,8 +326,17 @@ def _base(c: str) -> str:
     return base if len(base) == 1 else lc
 
 
+_FOLD_TABLE: dict = {}
+
+
 def _fold(s: str) -> str:
-    return "".join(_base(c) for c in s)
+    """Lower-case, accent-free copy of s with exactly the same length (indexes stay valid)."""
+    if s.isascii():
+        return s.lower()
+    for c in set(s):
+        if ord(c) not in _FOLD_TABLE:
+            _FOLD_TABLE[ord(c)] = _base(c)
+    return s.translate(_FOLD_TABLE)
 
 
 def _tokens(s: str) -> tuple:
@@ -388,14 +402,17 @@ def _clean_text(text: str) -> str:
     t = t.rstrip()
     if t and re.search(r"[A-Za-zÀ-ÿőű0-9,]$", t):
         last_line = t[t.rfind("\n") + 1:]
-        if len(last_line) > 40:
+        if len(last_line.split()) >= 6 and not BULLET.match(last_line):
             k = max(last_line.rfind(". "), last_line.rfind("; "), last_line.rfind("! "), last_line.rfind("? "))
             if k > 20 and len(last_line) - k < 150:
                 t = t[: len(t) - len(last_line) + k + 1]
             else:
                 t = re.sub(r"[,\s]*\S+$", "", t) + "…"
+    # P&G career site: "Job LocationMADRID OFFICEJob DescriptionWe are …"
+    t = re.sub(r"^\s*Job Location(.{0,80}?)Job Description", r"Job Location: \1\n", t)
     # "… as seguintes Funções: – Elaborar …; – Efectuar …" -> a list on its own lines
     t = re.sub(r":\s+(?=[–—•]\s+[A-ZÀ-ÞŐŰ])", ":\n", t)
+    t = re.sub(r"(?<=[a-zà-ÿ]):(?=[A-ZÀ-Þ][a-zà-ÿ])", ": ", t)
     # glued sentences: "website.As an Account" -> "website. As an Account"
     t = re.sub(r"([a-zà-ÿőű)]{2}[.!?])([A-ZÀ-ÞŐŰ][a-zà-ÿőű])", r"\1 \2", t)
     return t
@@ -429,7 +446,7 @@ def _mark_inline_headings(t: str) -> str:
             prev == "\n"
             or prev in ".!?)]»\"”"
             or (prev == " " and (prev2 in ".!?:;)]\n»\"”" or unicodedata.category(prev2).startswith("S")))
-            or (glued and prev.isalpha())
+            or (glued and (prev.isalpha() or prev == " "))
         )
         run_on = False
         if (not before_ok and prev == " " and prev2.isalpha() and re.match(r" [A-ZÀ-ÞŐŰ][a-zà-ÿőű]", rest)
@@ -437,7 +454,7 @@ def _mark_inline_headings(t: str) -> str:
             # run-on lists without bullets: "… ongoing training Requirements Fluent English …"
             word_before = t[:s].split()[-1] if t[:s].split() else ""
             cat = _ENTRIES.get(_tokens(orig), ("", ""))[0]
-            run_on = (cat in ("role", "req", "stop") and not _RUN_ON_KEEP.match(word_before)
+            run_on = (cat in ("role", "req", "stop", "company") and not _RUN_ON_KEEP.match(word_before)
                       and (len(orig.split()) >= 2 or "/" in orig or len(orig) >= 8))
         if not before_ok and not run_on:
             continue
@@ -525,17 +542,19 @@ def _classify_heading(line: str, underlined: bool = False):
 _GUESS_REQ = re.compile(
     r"\b(?:profil\w*|profile|perfil|profiel|qualif\w*|requirements?|anforderung\w*|mitbring\w*|bring|bringst|"
     r"need|looking for|skills|experience|erfahrung|elvárás\w*|requisit\w*|vereist\w*|passt du|ideal candidate|"
-    r"who you are|you have|you are|kompetenc\w*|competenc\w*|compétences|voraussetzung\w*)\b", re.I)
+    r"who you are|you have|you are|kompetenc\w*|competenc\w*|competences|voraussetzung\w*|formacao|formacion)\b", re.I)
 _GUESS_ROLE = re.compile(
     r"\b(?:job|role|rolle|aufgabe\w*|tasks?|duties|responsibilit\w*|tätigkeit\w*|feladat\w*|funç\w*|"
-    r"funcion\w*|tarefa\w*|taken|werkzaamheden|missions?|day to day|you'?ll do|you will do)\b", re.I)
+    r"funcion\w*|tarefa\w*|taken|werkzaamheden|missions?|day to day|you'?ll do|you will do|atividades|actividades|"
+    r"activites|teendők)\b", re.I)
 _GUESS_STOP = re.compile(
     r"\b(?:offer\w*|benefits?|perks|bieten|angebot|vorteile|ofrecemos|oferecemos|bieden|kínál\w*|avantages|"
-    r"apply|bewerb\w*|salary|gehalt|nice|sollicit\w*|procedure|process|prozess|proceso|processo|recruit\w*|"
+    r"apply|bewerb\w*|salary|gehalt|nice|offre|oferta|aanbod|ajánlat\w*|recrutement|fantastique|sollicit\w*|procedure|process|prozess|proceso|processo|recruit\w*|"
     r"jelentkez\w*|contact|kontakt)\b", re.I)
 
 
 def _guess_unknown(s: str) -> str:
+    s = s + " " + _fold(s)
     if _GUESS_STOP.search(s):
         return "stop_guess"
     if _GUESS_REQ.search(s):
@@ -611,8 +630,13 @@ def _clean_item(s: str, title: str = "") -> str:
     s = s.strip("\"“”'")
     if s.endswith("...") or s.endswith("…"):
         s = s.rstrip(".… ").strip()
-    if title and _fold(s) == _fold(title.strip()):
-        return ""
+    if title:
+        tt = set(_tokens(title)) | {"m", "f", "w", "d", "x", "div", "all", "genders", "speaking", "remote", "hybrid"}
+        st = _tokens(s)
+        if st and sum(1 for t in st if t in tt) >= 0.7 * len(st):
+            return ""
+    if s[:1].islower():
+        s = s[0].upper() + s[1:]
     return _truncate(s)
 
 
@@ -627,9 +651,21 @@ def _good_item(s: str, kind: str) -> bool:
         return False
     if META_LINE.match(s) and ":" in s[:40]:
         return False
+    if s.count(",") >= 4 and len(s.split()) <= 2.5 * (s.count(",") + 1):  # keyword tag list
+        return False
     if _classify_heading(s) and len(s.split()) <= 4:
         return False
     return True
+
+
+def _subheading_like(raw: str) -> bool:
+    """A sub-heading inside a list ("• Technical & Administrative Management")."""
+    s = BULLET.sub("", raw.strip(), count=1).strip()
+    words = s.split()
+    if not 3 <= len(words) <= 5 or re.search(r"[\d.,;:!?]", s) or any(_LANG_WORD.match(w) for w in words):
+        return False
+    small = ("&", "and", "und", "y", "e", "et", "en", "és", "of", "de", "der", "-", "–", "/")
+    return all(w[:1].isupper() or w.lower() in small for w in words)
 
 
 # ---------------------------------------------------------------- section parsing
@@ -709,7 +745,8 @@ def _parse(text: str, title: str):
                 continue
             norm = {"role_weak": "role", "role_guess": "role", "req_guess": "req", "stop_guess": "stop"}.get(cat, cat)
             strength = 1 if cat in ("role_weak", "role_guess", "req_guess") else 2
-            if cur.cat == norm:
+            if cur.cat == norm and (prefix_rest is not None or not cur.lines):
+                # "Experience: …" label lines inside a list stay in that list
                 cur.strength = max(cur.strength, strength)
             else:
                 cur = _Section(norm, strength, len(sections))
@@ -759,11 +796,44 @@ def _section_items(sec: _Section, title: str):
                     continue
                 if sent.count("; ") >= 2:
                     items.extend(p for p in sent.split("; ") if p.strip())
+                elif len(sent) > 40 and _glued_split(sent):
+                    # bullets glued together: "…operational levelProcess customer orders…"
+                    items.extend(_glued_split(sent))
                 elif len(sent) > 250 and not re.search(r"[.!?;]\s", sent):
                     items.extend(_split_run_on(sent))
                 else:
                     items.append(sent)
     return items, has_bullets
+
+
+_GLUED = re.compile(r"(?<=[a-zà-ÿőű)])(?=[A-ZÀ-ÞŐŰ][a-zà-ÿőű]{2,}\s)")
+
+_CAMEL_OK = {
+    "powerpoint", "hubspot", "youtube", "wordpress", "javascript", "typescript", "github", "gitlab", "sharepoint",
+    "onedrive", "playstation", "mcdonald", "salesforce", "linkedin", "tiktok", "pagerduty", "paypal", "openai",
+    "devops", "fintech", "bigquery", "postgresql", "mysql", "mongodb", "dynamodb", "netsuite", "suitescript",
+    "photoshop", "indesign", "aftereffects", "premierepro", "smartrecruiters", "doubleclick", "mailchimp",
+}
+
+
+def _glued_split(sent: str) -> list:
+    cuts = []
+    for m in _GLUED.finditer(sent):
+        k = m.start()
+        a = re.search(r"[\w'’-]+$", sent[:k])
+        b = re.match(r"[\w'’-]+", sent[k:])
+        word = ((a.group(0) if a else "") + (b.group(0) if b else "")).lower()
+        if word in _CAMEL_OK or len(a.group(0) if a else "") < 3:
+            continue
+        cuts.append(k)
+    if not cuts:
+        return []
+    parts, last = [], 0
+    for k in cuts:
+        parts.append(sent[last:k])
+        last = k
+    parts.append(sent[last:])
+    return [p.strip() for p in parts if p.strip()]
 
 
 _RUN_ON_KEEP = re.compile(
@@ -804,6 +874,8 @@ def _pick(items, kind, title, limit=MAX_ITEMS, seen=None):
     out = []
     seen = set() if seen is None else seen
     for raw in items:
+        if _subheading_like(raw):
+            continue
         c = _clean_item(raw, title)
         if not _good_item(c, kind):
             continue
@@ -823,13 +895,19 @@ def _best_section(sections, cat, title, kind):
         if s.cat != cat:
             continue
         items, has_b = _section_items(s, title)
+        if not has_b:
+            # prose under a heading: keep the sentences that actually say what the heading promises
+            if kind == "req":
+                items = [it for it in items if REQ_CUE.search(it) and not _is_company_sentence(it)]
+            else:
+                items = [it for it in items if not _is_company_sentence(it) and not REQ_STRONG.search(it)]
         picked = _pick(items, kind, title)
         if picked:
-            cands.append((has_b, s.strength, -s.index, picked))
+            cands.append((has_b, min(len(picked), 2), s.strength, -s.index, picked))
     if not cands:
         return []
-    cands.sort(key=lambda c: (c[0], c[1], c[2]), reverse=True)
-    return cands[0][3]
+    cands.sort(key=lambda c: c[:4], reverse=True)
+    return cands[0][4]
 
 
 # ---------------------------------------------------------------- fallbacks
@@ -858,6 +936,8 @@ def _fallback_role(sections, title, skip=("company", "stop", "req")):
             continue
         if re.fullmatch(r"[\w\- ,#/]+", st) and st.count(",") >= 4:  # keyword tag lists
             continue
+        if not _good_item(_clean_item(st, title), "role"):
+            continue
         good.append((idx, st))
     if not good:
         return []
@@ -884,8 +964,12 @@ def _fallback_role(sections, title, skip=("company", "stop", "req")):
     scored = [(score(st), idx, st) for idx, st in good]
     best = [x for x in scored if x[0] >= 2]
     short_text = sum(len(st) for _i, st in good) < 600
-    if short_text and scored[0][0] >= 0:
-        picks = [x[2] for x in scored if x[0] >= 0][:2]
+    plain = [x[2] for x in scored if x[0] >= 0]
+    if short_text and plain:
+        # teaser-length texts: the first plain sentences are the best summary there is
+        picks = plain[:2]
+    elif short_text and not best:
+        picks = [x[2] for x in scored if not _is_company_sentence(x[2]) and not REQ_STRONG.search(x[2])][:2]
     elif best:
         first = min(best, key=lambda x: x[1])
         picks = [first[2]]
@@ -958,7 +1042,8 @@ def _company_info(sections, text):
             # "X is a leading …" / "We're Fever, the world's leading …" among the first sentences
             for sent in first[:3]:
                 if (COMPANY_SENTENCE.match(sent) and len(sent.split()) >= 5 and not ROLE_CUE.search(sent)
-                        and not sent.rstrip().endswith("?") and _named_subject(sent)):
+                        and not sent.rstrip().endswith("?") and _named_subject(sent)
+                        and not BOILERPLATE.search(sent) and not NICE_TO_HAVE.search(sent)):
                     return _short_company(sent)
         elif s.cat == "company":
             for ln in s.lines[:3]:
