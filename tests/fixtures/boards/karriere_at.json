@@ -1,0 +1,684 @@
+{
+ "data": {
+  "jobsSearchform": {
+   "keywords": "marketing",
+   "locations": "wien"
+  },
+  "jobsSearchList": {
+   "jobsListHeader": {
+    "count": "847",
+    "jobLabel": "Jobs",
+    "location": {
+     "slug": "wien",
+     "label": "Wien",
+     "term": "wien",
+     "state-id": 2430,
+     "state": "Wien",
+     "country-id": 2420,
+     "country": "Österreich",
+     "link": true
+    },
+    "keyword": {
+     "slug": "marketing",
+     "label": "Marketing",
+     "term": "marketing",
+     "link": true
+    },
+    "pagination": false,
+    "number": 1,
+    "active": true
+   },
+   "loadMoreJobsButton": {
+    "active": true,
+    "number": 1,
+    "next": 2,
+    "showLoadingDots": false
+   },
+   "activeItems": {
+    "items": [
+     {
+      "jobsItem": {
+       "id": "10036574",
+       "companyId": "50943",
+       "link": "https://www.karriere.at/jobs/10036574",
+       "title": "Quereinsteiger (m/w/d) Vertriebsaußendienst Online-Marketing",
+       "company": {
+        "slug": "internet-online-media",
+        "name": "Internet Online Media GmbH",
+        "employees": "501 - 2500",
+        "isChiffre": false,
+        "companyEmpty": false,
+        "isLinkable": true,
+        "link": "https://www.karriere.at/f/internet-online-media",
+        "isBrandingSolution": false,
+        "hasBranding": true,
+        "mainLocation": "Wien"
+       },
+       "locations": [
+        {
+         "name": "Wien",
+         "slug": "wien",
+         "link": "https://www.karriere.at/jobs/wien",
+         "isLandingpage": true,
+         "canonical": {
+          "keyword": "",
+          "location": "wien"
+         }
+        },
+        {
+         "name": "Niederösterreich",
+         "slug": "nieder%C3%B6sterreich",
+         "link": "https://www.karriere.at/jobs/nieder%C3%B6sterreich",
+         "isLandingpage": true,
+         "canonical": {
+          "keyword": "",
+          "location": "nieder%C3%B6sterreich"
+         }
+        },
+        {
+         "name": "Burgenland",
+         "slug": "burgenland",
+         "link": "https://www.karriere.at/jobs/burgenland",
+         "isLandingpage": true,
+         "canonical": {
+          "keyword": "",
+          "location": "burgenland"
+         }
+        }
+       ],
+       "headlineTag": "h2",
+       "noPadding": false,
+       "isSplitView": true,
+       "disabled": false,
+       "showMemoButton": false,
+       "trackPage": "jobs",
+       "hideDate": false,
+       "hideWatchlistLoginInfo": true,
+       "showDislikeButton": false,
+       "showWatchListButton": true,
+       "isWatchlist": false,
+       "isSimilarJob": false,
+       "isActive": true,
+       "isSmartApplyJob": true,
+       "summary": "Neukundenakquise im KMU-Bereich, Kundenbetreuung und Vertrieb von Internet Media Produkten. Führerschein B erforderlich. Dienstwagen zur privaten Nutzung und Homeoffice werden geboten.",
+       "hasBadges": true,
+       "isHomeOffice": true,
+       "employmentTypes": "Vollzeit",
+       "salary": "ab 5.000 € monatlich",
+       "showNewBadge": false,
+       "date": "vor 7 Tagen veröffentlicht",
+       "pushedJob": true,
+       "pushedJobEvent": "pushed-job",
+       "snippet": ""
+      }
+     },
+     {
+      "jobsItem": {
+       "id": "7898389",
+       "companyId": "2408",
+       "link": "https://www.karriere.at/jobs/7898389",
+       "title": "Culture Marketing Manager",
+       "company": {
+        "slug": "red-bull",
+        "name": "Red Bull",
+        "employees": "501+",
+        "isChiffre": false,
+        "companyEmpty": false,
+        "isLinkable": true,
+        "link": "https://www.karriere.at/f/red-bull",
+        "isBrandingSolution": false,
+        "hasBranding": true,
+        "mainLocation": "Fuschl am See"
+       },
+       "locations": [
+        {
+         "name": "Wien",
+         "slug": "wien",
+         "link": "https://www.karriere.at/jobs/wien",
+         "isLandingpage": true,
+         "canonical": {
+          "keyword": "",
+          "location": "wien"
+         }
+        }
+       ],
+       "headlineTag": "h2",
+       "noPadding": false,
+       "isSplitView": true,
+       "disabled": false,
+       "showMemoButton": false,
+       "trackPage": "jobs",
+       "hideDate": false,
+       "hideWatchlistLoginInfo": true,
+       "showDislikeButton": false,
+       "showWatchListButton": true,
+       "isWatchlist": false,
+       "isSimilarJob": false,
+       "isActive": true,
+       "isSmartApplyJob": false,
+       "summary": "Konzeption und Umsetzung von Culture Events, Projektteams und Dienstleister:innen führen. 5 Jahre Berufserfahrung im Projektmanagement von Kreativ- & Musikprojekten. Bestehendes Netzwerk in der österreichischen Kreativ- & Musikszene.",
+       "hasBadges": true,
+       "isHomeOffice": true,
+       "employmentTypes": "Vollzeit",
+       "salary": "ab 2.760 € monatlich",
+       "showNewBadge": false,
+       "date": "vor 6 Tagen veröffentlicht",
+       "pushedJob": true,
+       "pushedJobEvent": "pushed-job",
+       "snippet": "Ihre Aufgaben: In denen etwas bewegt werden kann: Culture Events Konzeption und Umsetzung von Culture Events in Abstimmung und Kooperation mit allen internen wie externen Stakeholdern. In diesem Kontext ist..."
+      }
+     },
+     {
+      "jobsItem": {
+       "id": "10037567",
+       "companyId": "52778",
+       "link": "https://www.karriere.at/jobs/10037567",
+       "title": "Marketing Manager Medizintechnik (m/w/d)",
+       "company": {
+        "slug": "erbe-elektromedizin",
+        "name": "ERBE Elektromedizin Ges.m.b.H.",
+        "employees": "501+",
+        "isChiffre": false,
+        "companyEmpty": false,
+        "isLinkable": true,
+        "link": "https://www.karriere.at/f/erbe-elektromedizin",
+        "isBrandingSolution": false,
+        "hasBranding": false,
+        "mainLocation": "Wien"
+       },
+       "locations": [
+        {
+         "name": "Wien",
+         "slug": "wien",
+         "link": "https://www.karriere.at/jobs/wien",
+         "isLandingpage": true,
+         "canonical": {
+          "keyword": "",
+          "location": "wien"
+         }
+        }
+       ],
+       "headlineTag": "h2",
+       "noPadding": false,
+       "isSplitView": true,
+       "disabled": false,
+       "showMemoButton": false,
+       "trackPage": "jobs",
+       "hideDate": false,
+       "hideWatchlistLoginInfo": true,
+       "showDislikeButton": false,
+       "showWatchListButton": true,
+       "isWatchlist": false,
+       "isSimilarJob": false,
+       "isActive": true,
+       "isSmartApplyJob": true,
+       "summary": "Entwicklung von Marketingstrategien und Go-to-Market-Konzepten für Imaging-Produkte. Erfahrung im Marketing/Produktmanagement Medizintechnik oder Healthcare erforderlich. Möglichkeit, innovative Lösungen aktiv zu positionieren.",
+       "hasBadges": true,
+       "isHomeOffice": true,
+       "employmentTypes": "Vollzeit",
+       "salary": "ab 40.306 € jährlich",
+       "showNewBadge": false,
+       "date": "vor 5 Tagen veröffentlicht",
+       "pushedJob": true,
+       "pushedJobEvent": "pushed-job",
+       "snippet": ""
+      }
+     },
+     {
+      "jobsItem": {
+       "id": "10036712",
+       "companyId": "185110",
+       "link": "https://www.karriere.at/jobs/10036712",
+       "title": "Senior Go-to-Market Sales Director",
+       "company": {
+        "slug": "ableneo-slovensko",
+        "name": "Ableneo Slovensko",
+        "employees": "51 - 100",
+        "isChiffre": false,
+        "companyEmpty": false,
+        "isLinkable": true,
+        "link": "https://www.karriere.at/f/ableneo-slovensko",
+        "isBrandingSolution": false,
+        "hasBranding": false,
+        "mainLocation": "Bratislava"
+       },
+       "locations": [
+        {
+         "name": "Wien",
+         "slug": "wien",
+         "link": "https://www.karriere.at/jobs/wien",
+         "isLandingpage": true,
+         "canonical": {
+          "keyword": "",
+          "location": "wien"
+         }
+        },
+        {
+         "name": "Deutschland",
+         "slug": "deutschland",
+         "link": "https://www.karriere.at/jobs/deutschland",
+         "isLandingpage": true,
+         "canonical": {
+          "keyword": "",
+          "location": "deutschland"
+         }
+        },
+        {
+         "name": "Schweiz",
+         "slug": "schweiz",
+         "link": "https://www.karriere.at/jobs/schweiz",
+         "isLandingpage": true,
+         "canonical": {
+          "keyword": "",
+          "location": "schweiz"
+         }
+        }
+       ],
+       "headlineTag": "h2",
+       "noPadding": false,
+       "isSplitView": true,
+       "disabled": false,
+       "showMemoButton": false,
+       "trackPage": "jobs",
+       "hideDate": false,
+       "hideWatchlistLoginInfo": true,
+       "showDislikeButton": false,
+       "showWatchListButton": true,
+       "isWatchlist": false,
+       "isSimilarJob": false,
+       "isActive": true,
+       "isSmartApplyJob": false,
+       "summary": "Vertrieb von KI-Lösungen, Softwareentwicklung und Beratung. Mindestens 7 Jahre B2B-Vertriebserfahrung im Technologieumfeld. Eigenes Netzwerk in regulierten Branchen ist Voraussetzung. Individuelle Lernprogramme und Homeoffice-Möglichkeit.",
+       "hasBadges": false,
+       "isHomeOffice": true,
+       "employmentTypes": "Vollzeit",
+       "salary": "ab 120.000 € jährlich",
+       "showNewBadge": false,
+       "date": "11.11.2026",
+       "pushedJob": false,
+       "snippet": ""
+      }
+     },
+     {
+      "jobsItem": {
+       "id": "10035472",
+       "companyId": "158234",
+       "link": "https://www.karriere.at/jobs/10035472",
+       "title": "Marketingleiter(in) (m/w/x)",
+       "company": {
+        "slug": "tamburi-holding",
+        "name": "Tamburi Holding GmbH",
+        "employees": "11 - 30",
+        "isChiffre": false,
+        "companyEmpty": false,
+        "isLinkable": true,
+        "link": "https://www.karriere.at/f/tamburi-holding",
+        "isBrandingSolution": false,
+        "hasBranding": true,
+        "mainLocation": "Wien"
+       },
+       "locations": [
+        {
+         "name": "Wien",
+         "slug": "wien",
+         "link": "https://www.karriere.at/jobs/wien",
+         "isLandingpage": true,
+         "canonical": {
+          "keyword": "",
+          "location": "wien"
+         }
+        }
+       ],
+       "headlineTag": "h2",
+       "noPadding": false,
+       "isSplitView": true,
+       "disabled": false,
+       "showMemoButton": false,
+       "trackPage": "jobs",
+       "hideDate": false,
+       "hideWatchlistLoginInfo": true,
+       "showDislikeButton": false,
+       "showWatchListButton": true,
+       "isWatchlist": false,
+       "isSimilarJob": false,
+       "isActive": true,
+       "isSmartApplyJob": true,
+       "summary": "Entwicklung und Umsetzung der Marketingstrategie für Österreich, Deutschland und weitere Länder. Verantwortung für Marke, Markenauftritt und Kommunikation. Planung, Steuerung und Erfolgskontrolle von Online- und Offline-Kampagnen. Fundierte Kenntnisse im Online-Marketing (SEO/SEA, Social Media, Analytics). Gestaltungsspielraum und Verantwortung für den Markenauftritt eines wachsenden Unternehmens.",
+       "hasBadges": true,
+       "isHomeOffice": false,
+       "employmentTypes": "Vollzeit",
+       "salary": "70.000 € jährlich",
+       "showNewBadge": false,
+       "date": "10.11.2026",
+       "pushedJob": false,
+       "snippet": ""
+      }
+     },
+     {
+      "alarmDisruptor": {
+       "active": true
+      }
+     },
+     {
+      "jobsItem": {
+       "id": "7899844",
+       "companyId": "1932",
+       "link": "https://www.karriere.at/jobs/7899844",
+       "title": "Teamassistenz (m/w/d) mit Marketing-Agenden",
+       "company": {
+        "slug": "lbg-%C3%B6sterreich",
+        "name": "LBG Österreich GmbH Wirtschaftsprüfung & Steuerberatung",
+        "employees": "501 - 2500",
+        "isChiffre": false,
+        "companyEmpty": false,
+        "isLinkable": true,
+        "link": "https://www.karriere.at/f/lbg-%C3%B6sterreich",
+        "isBrandingSolution": false,
+        "hasBranding": true,
+        "mainLocation": "Wien"
+       },
+       "locations": [
+        {
+         "name": "Wien 3. Bezirk (Landstraße)",
+         "slug": "wien-3.-bezirk-landstra%C3%9Fe",
+         "link": "aHR0cHM6Ly93d3cua2FycmllcmUuYXQvam9icz9sb2NhdGlvbnM9d2llbi0zLi1iZXppcmstbGFuZHN0cmElQzMlOUZl",
+         "isLandingpage": false,
+         "canonical": ""
+        }
+       ],
+       "headlineTag": "h2",
+       "noPadding": false,
+       "isSplitView": true,
+       "disabled": false,
+       "showMemoButton": false,
+       "trackPage": "jobs",
+       "hideDate": false,
+       "hideWatchlistLoginInfo": true,
+       "showDislikeButton": false,
+       "showWatchListButton": true,
+       "isWatchlist": false,
+       "isSimilarJob": false,
+       "isActive": true,
+       "isSmartApplyJob": false,
+       "summary": "Unterstützung bei organisatorischen und administrativen Aufgaben, Erstellung von Newslettern, Flyern, Social-Media-Beiträgen und Homepage-Pflege. Kaufmännische Matura und gute MS Office-Kenntnisse sind erforderlich. Weiterentwicklungsmöglichkeiten im Marketing.",
+       "hasBadges": true,
+       "isHomeOffice": false,
+       "employmentTypes": "Vollzeit, Teilzeit",
+       "salary": "ab 2.510 € monatlich",
+       "showNewBadge": false,
+       "date": "11.11.2026",
+       "pushedJob": false,
+       "snippet": "Ihr Aufgabenbereich: Sie unterstützen unser Team bei vielfältigen organisatorischen und administrativen Aufgaben und übernehmen nach einer Einarbeitungszeit schrittweise eigenständige Verantwortungsbereiche..."
+      }
+     },
+     {
+      "jobsItem": {
+       "id": "7896478",
+       "companyId": "54168",
+       "link": "https://www.karriere.at/jobs/7896478",
+       "title": "Marketing Assistant (m/w/d)",
+       "company": {
+        "slug": "experts-consulting-center",
+        "name": "eXperts consulting center",
+        "employees": "101 - 500",
+        "isChiffre": false,
+        "companyEmpty": false,
+        "isLinkable": true,
+        "link": "https://www.karriere.at/f/experts-consulting-center",
+        "isBrandingSolution": false,
+        "hasBranding": false,
+        "mainLocation": "St. Florian"
+       },
+       "locations": [
+        {
+         "name": "Wien 16. Bezirk (Ottakring)",
+         "slug": "wien-16.-bezirk-ottakring",
+         "link": "aHR0cHM6Ly93d3cua2FycmllcmUuYXQvam9icz9sb2NhdGlvbnM9d2llbi0xNi4tYmV6aXJrLW90dGFrcmluZw==",
+         "isLandingpage": false,
+         "canonical": ""
+        }
+       ],
+       "headlineTag": "h2",
+       "noPadding": false,
+       "isSplitView": true,
+       "disabled": false,
+       "showMemoButton": false,
+       "trackPage": "jobs",
+       "hideDate": false,
+       "hideWatchlistLoginInfo": true,
+       "showDislikeButton": false,
+       "showWatchListButton": true,
+       "isWatchlist": false,
+       "isSimilarJob": false,
+       "isActive": true,
+       "isSmartApplyJob": false,
+       "summary": "Unterstützung bei Marketing- und Kommunikationsaktivitäten, Organisation von Veranstaltungen, Projektmanagement. Sehr gute MS Office Kenntnisse erforderlich. Karriere- und Weiterbildungsmöglichkeiten werden geboten.",
+       "hasBadges": false,
+       "isHomeOffice": false,
+       "employmentTypes": "Vollzeit",
+       "salary": "ab 3.000 € monatlich",
+       "showNewBadge": false,
+       "date": "8.11.2026",
+       "pushedJob": false,
+       "snippet": "Die besten Jobs für Fach- und Führungskräfte. Marketing Assistant (m/w/d) Für unseren Kunden, suchen wir am Standort Wien nach Verstärkung. Das sind wir! Das..."
+      }
+     },
+     {
+      "jobsItem": {
+       "id": "7881208",
+       "companyId": "51072",
+       "link": "https://www.karriere.at/jobs/7881208",
+       "title": "Technischer Projektleiter (m/w/d) Train-to-Ground Communication",
+       "company": {
+        "slug": "ferchau-austria",
+        "name": "FERCHAU Austria GmbH",
+        "employees": "101 - 500",
+        "isChiffre": false,
+        "companyEmpty": false,
+        "isLinkable": true,
+        "link": "https://www.karriere.at/f/ferchau-austria",
+        "isBrandingSolution": false,
+        "hasBranding": false,
+        "mainLocation": "Linz"
+       },
+       "locations": [
+        {
+         "name": "Wien",
+         "slug": "wien",
+         "link": "https://www.karriere.at/jobs/wien",
+         "isLandingpage": true,
+         "canonical": {
+          "keyword": "",
+          "location": "wien"
+         }
+        }
+       ],
+       "headlineTag": "h2",
+       "noPadding": false,
+       "isSplitView": true,
+       "disabled": false,
+       "showMemoButton": false,
+       "trackPage": "jobs",
+       "hideDate": false,
+       "hideWatchlistLoginInfo": true,
+       "showDislikeButton": false,
+       "showWatchListButton": true,
+       "isWatchlist": false,
+       "isSimilarJob": false,
+       "isActive": true,
+       "isSmartApplyJob": false,
+       "summary": "Technische Auslegung von Train-to-Ground-Kommunikationssystemen. Erstellung von Systemarchitekturen für drahtlose Kommunikationslösungen. Mehrjährige Erfahrung in Kommunikations-, Netzwerk- oder Informationstechnikprojekten. Fundierte Kenntnisse zu Netzwerkarchitekturen. Sehr gute Deutschkenntnisse.",
+       "hasBadges": false,
+       "isHomeOffice": true,
+       "employmentTypes": "Vollzeit",
+       "salary": "60.200 € – 85.000 € jährlich",
+       "showNewBadge": false,
+       "date": "11.11.2026",
+       "pushedJob": false,
+       "snippet": "Dein Aufgabengebiet: Verantwortung für die technische Auslegung und Weiterentwicklung von Train-to-Ground-Kommunikationssystemen über den gesamten Projektlebenszyklus, Erstellung und Optimierung von Systemarchitekturen..."
+      }
+     },
+     {
+      "jobsItem": {
+       "id": "10039738",
+       "companyId": "186002",
+       "link": "https://www.karriere.at/jobs/10039738",
+       "title": "Digital Marketing Manager:in",
+       "company": {
+        "slug": "trinkreif-premium-vintage-wine-handelsgmbh",
+        "name": "trinkreif Premium Vintage Wine HandelsgmbH",
+        "employees": "1 - 10",
+        "isChiffre": false,
+        "companyEmpty": false,
+        "isLinkable": true,
+        "link": "https://www.karriere.at/f/trinkreif-premium-vintage-wine-handelsgmbh",
+        "isBrandingSolution": false,
+        "hasBranding": false,
+        "mainLocation": "Wien"
+       },
+       "locations": [
+        {
+         "name": "Wien 6. Bezirk (Mariahilf)",
+         "slug": "wien-6.-bezirk-mariahilf",
+         "link": "aHR0cHM6Ly93d3cua2FycmllcmUuYXQvam9icz9sb2NhdGlvbnM9d2llbi02Li1iZXppcmstbWFyaWFoaWxm",
+         "isLandingpage": false,
+         "canonical": ""
+        }
+       ],
+       "headlineTag": "h2",
+       "noPadding": false,
+       "isSplitView": true,
+       "disabled": false,
+       "showMemoButton": false,
+       "trackPage": "jobs",
+       "hideDate": false,
+       "hideWatchlistLoginInfo": true,
+       "showDislikeButton": false,
+       "showWatchListButton": true,
+       "isWatchlist": false,
+       "isSimilarJob": false,
+       "isActive": true,
+       "isSmartApplyJob": true,
+       "summary": "Verantwortlich für Webshop-Vermarktung, Social Media und Newsletter-Marketing. Erfordert Erfahrung im digitalen Marketing und die Fähigkeit, eigenständig zu arbeiten. Bietet Gestaltungsspielraum und die Möglichkeit, die digitale Zukunft mitzugestalten.",
+       "hasBadges": true,
+       "isHomeOffice": true,
+       "employmentTypes": "Vollzeit",
+       "salary": "ab 2.500 € monatlich",
+       "showNewBadge": false,
+       "date": "Heute veröffentlicht",
+       "pushedJob": false,
+       "snippet": ""
+      }
+     },
+     {
+      "jobsItem": {
+       "id": "10037604",
+       "companyId": "112472",
+       "link": "https://www.karriere.at/jobs/10037604",
+       "title": "Senior Digital Marketing Manager:in Paid Social, AI & E-Commerce (m/w/d)",
+       "company": {
+        "slug": "andmetics",
+        "name": "A.N.D. beauty / andmetics GmbH",
+        "employees": "11 - 30",
+        "isChiffre": false,
+        "companyEmpty": false,
+        "isLinkable": true,
+        "link": "https://www.karriere.at/f/andmetics",
+        "isBrandingSolution": false,
+        "hasBranding": true,
+        "mainLocation": "Wels"
+       },
+       "locations": [
+        {
+         "name": "Wien",
+         "slug": "wien",
+         "link": "https://www.karriere.at/jobs/wien",
+         "isLandingpage": true,
+         "canonical": {
+          "keyword": "",
+          "location": "wien"
+         }
+        }
+       ],
+       "headlineTag": "h2",
+       "noPadding": false,
+       "isSplitView": true,
+       "disabled": false,
+       "showMemoButton": false,
+       "trackPage": "jobs",
+       "hideDate": false,
+       "hideWatchlistLoginInfo": true,
+       "showDislikeButton": false,
+       "showWatchListButton": true,
+       "isWatchlist": false,
+       "isSimilarJob": false,
+       "isActive": true,
+       "isSmartApplyJob": true,
+       "summary": "Meta Ads Kampagnen aufsetzen, steuern und optimieren. Entwicklung von Paid Assets und Einsatz von KI-Tools wie Claude. Erfahrung mit Meta Ads und E-Commerce ist erforderlich. Direkte Zusammenarbeit mit der Geschäftsführung und Gestaltungsspielraum.",
+       "hasBadges": true,
+       "isHomeOffice": false,
+       "employmentTypes": "Vollzeit",
+       "salary": "ab 3.000 € monatlich",
+       "showNewBadge": false,
+       "date": "Heute veröffentlicht",
+       "pushedJob": false,
+       "snippet": ""
+      }
+     },
+     {
+      "jobsItem": {
+       "id": "10036816",
+       "companyId": "78974",
+       "link": "https://www.karriere.at/jobs/10036816",
+       "title": "Senior Performance Marketing Manager (m/w/d) – Paid Media für 10 europäische Märkte",
+       "company": {
+        "slug": "express-travel-international",
+        "name": "Express Travel International GmbH",
+        "employees": "1 - 10",
+        "isChiffre": false,
+        "companyEmpty": false,
+        "isLinkable": true,
+        "link": "https://www.karriere.at/f/express-travel-international",
+        "isBrandingSolution": false,
+        "hasBranding": false,
+        "mainLocation": "Wien"
+       },
+       "locations": [
+        {
+         "name": "Wien 1. Bezirk (Innere Stadt)",
+         "slug": "wien-1.-bezirk-innere-stadt",
+         "link": "aHR0cHM6Ly93d3cua2FycmllcmUuYXQvam9icz9sb2NhdGlvbnM9d2llbi0xLi1iZXppcmstaW5uZXJlLXN0YWR0",
+         "isLandingpage": false,
+         "canonical": ""
+        }
+       ],
+       "headlineTag": "h2",
+       "noPadding": false,
+       "isSplitView": true,
+       "disabled": false,
+       "showMemoButton": false,
+       "trackPage": "jobs",
+       "hideDate": false,
+       "hideWatchlistLoginInfo": true,
+       "showDislikeButton": false,
+       "showWatchListButton": true,
+       "isWatchlist": false,
+       "isSimilarJob": false,
+       "isActive": true,
+       "isSmartApplyJob": true,
+       "summary": "Verantwortung für Google Ads (Search, Performance Max, Demand Gen, YouTube) und Meta-Kampagnen. Mindestens vier Jahre Erfahrung im Performance Marketing, davon zwei Jahre mit Budgetverantwortung ab 250.000 €. Erfahrung in der Steuerung internationaler Kampagnen. Eigenständige Budgetsteuerung.",
+       "hasBadges": true,
+       "isHomeOffice": true,
+       "employmentTypes": "Vollzeit",
+       "salary": "44.000 € – 62.000 € jährlich",
+       "showNewBadge": false,
+       "date": "Heute veröffentlicht",
+       "pushedJob": false,
+       "snippet": ""
+      }
+     }
+    ]
+   }
+  }
+ }
+}

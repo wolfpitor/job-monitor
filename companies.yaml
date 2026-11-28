@@ -1,0 +1,3536 @@
+# Companies watched by the job monitor. Edit on GitHub and commit.
+# city: budapest | munich | madrid | lisbon | amsterdam | vienna   priority: A (top) | B | C
+# category: beauty | fmcg | luxury | retail | sport | startup | agency | agency_pr | agency_events
+# aliases: names the company appears under on job boards (lower case, without Kft/GmbH/...)
+# feed: the company's own job feed (see README, 'Company feeds'); watch: a careers page compared daily
+companies:
+- id: budapest-l-oreal
+  name: L'Oréal Hungary
+  city: budapest
+  category: beauty
+  priority: A
+  aliases:
+  - l'oréal
+  careers: https://careers.loreal.com
+  feed: {type: radancy, url: "https://careers.loreal.com/en"}
+  linkedin_name: ''
+  roles: Junior Brand Manager, Trade Marketing, KAM, E-commerce
+  language: HU/EN
+- id: budapest-beiersdorf
+  name: Beiersdorf (NIVEA) Hungary
+  city: budapest
+  category: beauty
+  priority: A
+  aliases:
+  - beiersdorf
+  - nivea
+  careers: https://beiersdorf.com/career
+  linkedin_name: ''
+  roles: Trade Marketing, Brand, Junior KAM
+  language: HU/EN
+- id: budapest-henkel
+  name: Henkel Hungary (Consumer Brands)
+  city: budapest
+  category: beauty
+  priority: A
+  aliases:
+  - henkel
+  careers: https://henkel.com/careers
+  linkedin_name: ''
+  roles: Trade Marketing Specialist, Junior KAM, Brand
+  language: HU/EN
+- id: budapest-procter-and-gamble
+  name: Procter & Gamble Budapest
+  city: budapest
+  category: fmcg
+  priority: A
+  aliases:
+  - procter and gamble
+  careers: https://pgcareers.com
+  feed: {type: phenom, url: "https://www.pgcareers.com/global/en"}
+  linkedin_name: ''
+  roles: Assistant Brand Manager, Sales/Customer Team, Shopper
+  language: HU/EN
+- id: budapest-coca-cola-hbc
+  name: Coca-Cola HBC Hungary
+  city: budapest
+  category: fmcg
+  priority: A
+  aliases:
+  - coca cola hbc
+  careers: https://coca-colahellenic.com/careers
+  linkedin_name: ''
+  roles: Customer Marketing, KAM, Sales Representative
+  language: HU/EN
+- id: budapest-red-bull
+  name: Red Bull Hungary
+  city: budapest
+  category: fmcg
+  priority: A
+  aliases:
+  - red bull
+  careers: https://jobs.redbull.com
+  feed: {type: smartrecruiters, id: RedBull}
+  linkedin_name: ''
+  roles: Marketing, Event, Key Account, Field Marketing
+  language: HU/EN
+- id: budapest-unilever
+  name: Unilever Hungary
+  city: budapest
+  category: fmcg
+  priority: B
+  aliases:
+  - unilever
+  careers: https://careers.unilever.com
+  feed: {type: radancy, url: "https://careers.unilever.com/en"}
+  linkedin_name: ''
+  roles: Customer Marketing, Junior KAM, Brand Assistant
+  language: HU/EN
+- id: budapest-pepsico
+  name: PepsiCo Hungary
+  city: budapest
+  category: fmcg
+  priority: B
+  aliases:
+  - pepsico
+  careers: https://pepsicojobs.com
+  linkedin_name: ''
+  roles: Category, Trade Marketing, KAM
+  language: HU/EN
+- id: budapest-nestle
+  name: Nestlé Hungary
+  city: budapest
+  category: fmcg
+  priority: B
+  aliases:
+  - nestlé
+  careers: https://nestle.com/jobs
+  feed: {type: successfactors, url: "https://jobdetails.nestle.com"}
+  linkedin_name: ''
+  roles: Trade, Brand, KAM
+  language: HU/EN
+- id: budapest-mondelez
+  name: Mondelez Hungary
+  city: budapest
+  category: fmcg
+  priority: B
+  aliases:
+  - mondelez
+  careers: https://mondelezinternational.com/careers
+  feed: {type: workday, url: "https://mdlz.wd3.myworkdayjobs.com/External"}
+  linkedin_name: ''
+  roles: Shopper Marketing, KAM
+  language: HU/EN
+- id: budapest-ferrero
+  name: Ferrero Hungary
+  city: budapest
+  category: fmcg
+  priority: B
+  aliases:
+  - ferrero
+  careers: https://ferrerocareers.com
+  linkedin_name: ''
+  roles: Trade Marketing, KAM
+  language: HU/EN
+- id: budapest-mars
+  name: Mars Hungary
+  city: budapest
+  category: fmcg
+  priority: B
+  aliases:
+  - mars
+  careers: https://mars.com/careers
+  feed: {type: workday, url: "https://mars.wd3.myworkdayjobs.com/External"}
+  linkedin_name: ''
+  roles: Sales, Trade Marketing
+  language: HU/EN
+- id: budapest-heineken
+  name: Heineken Hungary
+  city: budapest
+  category: fmcg
+  priority: B
+  aliases:
+  - heineken
+  careers: https://theheinekencompany.com/careers
+  feed: {type: successfactors, url: "https://theheinekencompany-rmk.jobs.hr.cloud.sap"}
+  linkedin_name: ''
+  roles: Trade Marketing, KAM, Brand
+  language: HU/EN
+- id: budapest-dreher-breweries
+  name: Dreher Breweries (Asahi)
+  city: budapest
+  category: fmcg
+  priority: B
+  aliases:
+  - asahi
+  - dreher breweries
+  careers: ''
+  linkedin_name: Dreher Sörgyárak
+  roles: Trade Marketing, Sales Rep, KAM
+  language: HU
+- id: budapest-pernod-ricard
+  name: Pernod Ricard Hungary
+  city: budapest
+  category: fmcg
+  priority: B
+  aliases:
+  - pernod ricard
+  careers: https://pernod-ricard.com/careers
+  feed: {type: workday, url: "https://pernodricard.wd3.myworkdayjobs.com/pernod-ricard"}
+  linkedin_name: ''
+  roles: Brand Ambassador, Trade, Marketing Assistant
+  language: HU/EN
+- id: budapest-zwack-unicum
+  name: Zwack Unicum
+  city: budapest
+  category: fmcg
+  priority: B
+  aliases:
+  - zwack unicum
+  careers: https://zwack.hu
+  linkedin_name: ''
+  roles: Marketing, Trade, Sales
+  language: HU
+- id: budapest-hell-energy
+  name: Hell Energy
+  city: budapest
+  category: fmcg
+  priority: B
+  aliases:
+  - hell energy
+  careers: https://hellenergy.com
+  linkedin_name: ''
+  roles: Marketing, Export KAM
+  language: HU/EN
+- id: budapest-danone
+  name: Danone Hungary
+  city: budapest
+  category: fmcg
+  priority: C
+  aliases:
+  - danone
+  careers: https://danone.com/careers
+  linkedin_name: ''
+  roles: Brand, KAM
+  language: HU/EN
+- id: budapest-philip-morris
+  name: Philip Morris Hungary
+  city: budapest
+  category: fmcg
+  priority: C
+  aliases:
+  - philip morris
+  careers: https://pmi.com/careers
+  linkedin_name: ''
+  roles: Trade Marketing, Brand Activation
+  language: HU/EN
+- id: budapest-bat
+  name: BAT Hungary
+  city: budapest
+  category: fmcg
+  priority: C
+  aliases:
+  - bat
+  careers: https://careers.bat.com
+  linkedin_name: ''
+  roles: Trade Marketing, Sales
+  language: HU/EN
+- id: budapest-pick-szeged-bonafarm
+  name: Pick Szeged / Bonafarm
+  city: budapest
+  category: fmcg
+  priority: C
+  aliases:
+  - bonafarm
+  - pick szeged
+  - pick szeged bonafarm
+  careers: https://bonafarm.hu
+  linkedin_name: ''
+  roles: Trade, Brand
+  language: HU
+- id: budapest-helia-d
+  name: Helia-D (Pharmaforte)
+  city: budapest
+  category: beauty
+  priority: B
+  aliases:
+  - helia d
+  - pharmaforte
+  careers: https://heliad.hu
+  linkedin_name: ''
+  roles: Brand, Trade Marketing
+  language: HU
+- id: budapest-yamuna
+  name: Yamuna
+  city: budapest
+  category: beauty
+  priority: C
+  aliases:
+  - yamuna
+  careers: https://yamuna.hu
+  linkedin_name: ''
+  roles: Marketing, E-shop
+  language: HU
+- id: budapest-douglas
+  name: Douglas Hungary
+  city: budapest
+  category: retail
+  priority: B
+  aliases:
+  - douglas
+  careers: https://douglas.hu
+  linkedin_name: ''
+  roles: Marketing, Brand Partnership, CRM
+  language: HU
+- id: budapest-dm
+  name: dm Hungary
+  city: budapest
+  category: retail
+  priority: B
+  aliases:
+  - dm
+  careers: https://dm.hu
+  linkedin_name: ''
+  roles: Marketing, Category Management
+  language: HU
+- id: budapest-rossmann
+  name: Rossmann Hungary
+  city: budapest
+  category: retail
+  priority: C
+  aliases:
+  - rossmann
+  careers: https://rossmann.hu
+  linkedin_name: ''
+  roles: Marketing, Category Assistant
+  language: HU
+- id: budapest-lidl
+  name: Lidl Hungary
+  city: budapest
+  category: retail
+  priority: C
+  aliases:
+  - lidl
+  careers: https://karrier.lidl.hu
+  linkedin_name: ''
+  roles: Marketing, Category
+  language: HU
+- id: budapest-spar
+  name: SPAR Hungary
+  city: budapest
+  category: retail
+  priority: C
+  aliases:
+  - spar
+  careers: https://spar.hu
+  linkedin_name: ''
+  roles: Marketing, Category
+  language: HU
+- id: budapest-herend-porcelain-manufactory
+  name: Herend Porcelain Manufactory
+  city: budapest
+  category: luxury
+  priority: B
+  aliases:
+  - herend porcelain manufactory
+  careers: https://herend.com
+  linkedin_name: ''
+  roles: Marketing, Retail, Export
+  language: HU/EN
+- id: budapest-prezi
+  name: Prezi
+  city: budapest
+  category: startup
+  priority: C
+  aliases:
+  - prezi
+  careers: https://prezi.com/jobs
+  linkedin_name: ''
+  roles: Marketing
+  language: EN
+- id: budapest-seon
+  name: SEON
+  city: budapest
+  category: startup
+  priority: C
+  aliases:
+  - seon
+  careers: https://seon.io
+  feed: {type: ashby, org: seon}
+  linkedin_name: ''
+  roles: Marketing, SDR
+  language: EN
+- id: budapest-mito
+  name: Mito
+  city: budapest
+  category: agency
+  priority: A
+  aliases:
+  - mito
+  careers: https://mito.hu
+  linkedin_name: ''
+  roles: Account Executive, Junior Account Manager, Social
+  language: HU/EN
+- id: budapest-cafe-communications
+  name: Café Communications
+  city: budapest
+  category: agency
+  priority: A
+  aliases:
+  - café communications
+  careers: https://cafecommunications.hu
+  linkedin_name: ''
+  roles: Junior Account, Social, Strategy
+  language: HU
+- id: budapest-hello-agency
+  name: Hello Agency
+  city: budapest
+  category: agency_events
+  priority: A
+  aliases:
+  - hello agency
+  careers: ''
+  linkedin_name: Hello Agency
+  roles: Event Coordinator, Junior Account
+  language: HU
+- id: budapest-dog-and-pony-marketing-agency
+  name: Dog and Pony marketing agency
+  city: budapest
+  category: agency
+  priority: B
+  aliases:
+  - dog and pony marketing agency
+  careers: ''
+  linkedin_name: Dog and Pony
+  roles: Junior Account, Social Media
+  language: HU/EN
+- id: budapest-hoops
+  name: Hoops
+  city: budapest
+  category: agency_events
+  priority: B
+  aliases:
+  - hoops
+  careers: ''
+  linkedin_name: Hoops
+  roles: Event Coordinator, Account
+  language: HU
+- id: budapest-pr-agent-communications
+  name: PR-Agent Communications
+  city: budapest
+  category: agency_pr
+  priority: B
+  aliases:
+  - pr agent communications
+  careers: ''
+  linkedin_name: PR-Agent Communications
+  roles: Junior PR, Event
+  language: HU
+- id: budapest-hybrid-agency
+  name: Hybrid Agency
+  city: budapest
+  category: agency_events
+  priority: C
+  aliases:
+  - hybrid agency
+  careers: ''
+  linkedin_name: Hybrid Agency
+  roles: Event Assistant
+  language: HU
+- id: budapest-goodtimes
+  name: GoodTimes
+  city: budapest
+  category: agency_events
+  priority: C
+  aliases:
+  - goodtimes
+  careers: ''
+  linkedin_name: GoodTimes
+  roles: Event Coordinator
+  language: HU
+- id: budapest-propelis
+  name: Propelis
+  city: budapest
+  category: agency
+  priority: C
+  aliases:
+  - propelis
+  careers: ''
+  linkedin_name: Propelis
+  roles: Junior Account, Media
+  language: HU/EN
+- id: budapest-mondom-communications
+  name: MONDOM Communications
+  city: budapest
+  category: agency_pr
+  priority: C
+  aliases:
+  - mondom communications
+  careers: ''
+  linkedin_name: MONDOM
+  roles: Junior Account, PR
+  language: HU
+- id: budapest-polar
+  name: Polar
+  city: budapest
+  category: agency
+  priority: C
+  aliases:
+  - polar
+  careers: ''
+  linkedin_name: Polar
+  roles: Brand/Project Coordinator
+  language: HU/EN
+- id: budapest-trafik
+  name: TRAFIK
+  city: budapest
+  category: agency
+  priority: C
+  aliases:
+  - trafik
+  careers: ''
+  linkedin_name: TRAFIK
+  roles: Project/Account Assistant
+  language: HU
+- id: budapest-kirowski
+  name: Kirowski
+  city: budapest
+  category: agency
+  priority: B
+  aliases:
+  - kirowski
+  careers: ''
+  linkedin_name: Kirowski
+  roles: Junior Account, Social
+  language: HU
+- id: budapest-vml
+  name: VML Hungary
+  city: budapest
+  category: agency
+  priority: B
+  aliases:
+  - vml
+  careers: https://vml.com
+  feed: {type: greenhouse, token: vmlenterprisesolutions}
+  linkedin_name: ''
+  roles: Account Executive
+  language: HU/EN
+- id: budapest-wpp
+  name: WPP Hungary (Ogilvy, Wavemaker, EssenceMediacom)
+  city: budapest
+  category: agency
+  priority: B
+  aliases:
+  - essencemediacom
+  - ogilvy
+  - wavemaker
+  - wpp
+  careers: https://wpp.com/careers
+  feeds:
+  - {type: greenhouse, token: wppmedia}
+  - {type: greenhouse, token: ogilvy}
+  - {type: greenhouse, token: wpp}
+  linkedin_name: ''
+  roles: Account Executive, Junior Planner
+  language: HU/EN
+- id: budapest-publicis
+  name: Publicis Groupe Hungary
+  city: budapest
+  category: agency
+  priority: B
+  aliases:
+  - publicis
+  careers: ''
+  linkedin_name: Publicis Groupe Hungary
+  roles: Account Executive
+  language: HU/EN
+- id: budapest-dentsu
+  name: Dentsu Hungary
+  city: budapest
+  category: agency
+  priority: B
+  aliases:
+  - dentsu
+  careers: https://dentsu.com/careers
+  feed: {type: workday, url: "https://dentsuaegis.wd3.myworkdayjobs.com/DAN_GLOBAL"}
+  linkedin_name: ''
+  roles: Account, Media Planner
+  language: HU/EN
+- id: budapest-ipg-mediabrands
+  name: IPG Mediabrands Hungary (Initiative, UM)
+  city: budapest
+  category: agency
+  priority: C
+  aliases:
+  - initiative
+  - ipg mediabrands
+  careers: ''
+  linkedin_name: IPG Mediabrands Hungary
+  roles: Media Planner, Account
+  language: HU/EN
+- id: budapest-visual
+  name: Visual Europe Group
+  city: budapest
+  category: agency_events
+  priority: B
+  aliases:
+  - visual
+  careers: ''
+  linkedin_name: Visual Europe Group
+  roles: Event Project Coordinator, Account
+  language: HU
+- id: budapest-sportiroda
+  name: Budapest Sportiroda (BSI)
+  city: budapest
+  category: sport
+  priority: A
+  aliases:
+  - bsi
+  - sportiroda
+  careers: https://futanet.hu
+  linkedin_name: ''
+  roles: Event, Marketing, Sponsorship
+  language: HU
+- id: budapest-hungaroring-sport
+  name: Hungaroring Sport
+  city: budapest
+  category: sport
+  priority: B
+  aliases:
+  - hungaroring sport
+  careers: https://hungaroring.hu
+  linkedin_name: ''
+  roles: Marketing, Event, Partnerships
+  language: HU/EN
+- id: budapest-ferencvarosi-tc
+  name: Ferencvárosi TC
+  city: budapest
+  category: sport
+  priority: B
+  aliases:
+  - ferencvárosi tc
+  careers: https://fradi.hu
+  linkedin_name: ''
+  roles: Marketing, Sponsorship, Ticketing
+  language: HU
+- id: budapest-hungarian-football-federation
+  name: Hungarian Football Federation (MLSZ)
+  city: budapest
+  category: sport
+  priority: B
+  aliases:
+  - hungarian football federation
+  - mlsz
+  careers: https://mlsz.hu
+  linkedin_name: ''
+  roles: Marketing, Communications, Events
+  language: HU
+- id: budapest-hungarian-olympic-committee
+  name: Hungarian Olympic Committee
+  city: budapest
+  category: sport
+  priority: C
+  aliases:
+  - hungarian olympic committee
+  careers: https://olimpia.hu
+  linkedin_name: ''
+  roles: Communications, Marketing
+  language: HU
+- id: budapest-decathlon
+  name: Decathlon Hungary
+  city: budapest
+  category: sport
+  priority: B
+  aliases:
+  - decathlon
+  careers: https://decathlon.hu
+  linkedin_name: ''
+  roles: Marketing, Sport Leader, Sales
+  language: HU
+- id: budapest-hervis
+  name: Hervis Hungary
+  city: budapest
+  category: sport
+  priority: C
+  aliases:
+  - hervis
+  careers: https://hervis.hu
+  linkedin_name: ''
+  roles: Marketing, Sales
+  language: HU
+- id: munich-mytheresa
+  name: Mytheresa
+  city: munich
+  category: luxury
+  priority: A
+  aliases:
+  - mytheresa
+  careers: https://mytheresa.com
+  feed: {type: workday, url: "https://luxexperience.wd103.myworkdayjobs.com/LuxExperience_Careers"}
+  linkedin_name: ''
+  roles: Brand Partnerships, Marketing Associate, Category Assistant
+  language: DE/EN
+- id: munich-westwing
+  name: Westwing
+  city: munich
+  category: startup
+  priority: A
+  aliases:
+  - westwing
+  careers: https://westwing.de
+  linkedin_name: ''
+  roles: Category Manager Assistant, Trade/Marketing, Sales
+  language: DE/EN
+- id: munich-bogner
+  name: Bogner
+  city: munich
+  category: luxury
+  priority: A
+  aliases:
+  - bogner
+  careers: https://bogner.com
+  linkedin_name: ''
+  roles: Marketing, PR, Brand, Wholesale/KAM
+  language: DE/EN
+- id: munich-bmw
+  name: BMW Group
+  city: munich
+  category: luxury
+  priority: B
+  aliases:
+  - bmw
+  careers: https://bmwgroup.jobs
+  linkedin_name: ''
+  roles: Marketing Specialist, Brand Experience, Event
+  language: DE/EN
+- id: munich-ludwig-beck
+  name: Ludwig Beck
+  city: munich
+  category: retail
+  priority: B
+  aliases:
+  - ludwig beck
+  careers: https://ludwigbeck.de
+  linkedin_name: ''
+  roles: Marketing, Event, Beauty Brand Management
+  language: DE
+- id: munich-oberpollinger
+  name: Oberpollinger (KaDeWe Group)
+  city: munich
+  category: retail
+  priority: B
+  aliases:
+  - kadewe
+  - oberpollinger
+  careers: ''
+  linkedin_name: The KaDeWe Group
+  roles: Marketing, Event, Brand Partnership
+  language: DE/EN
+- id: munich-lodenfrey
+  name: Lodenfrey
+  city: munich
+  category: retail
+  priority: C
+  aliases:
+  - lodenfrey
+  careers: https://lodenfrey.com
+  linkedin_name: ''
+  roles: Marketing, Event
+  language: DE
+- id: munich-hirmer
+  name: Hirmer
+  city: munich
+  category: retail
+  priority: C
+  aliases:
+  - hirmer
+  careers: https://hirmer.de
+  linkedin_name: ''
+  roles: Marketing
+  language: DE
+- id: munich-jungluck
+  name: Junglück
+  city: munich
+  category: startup
+  priority: A
+  aliases:
+  - junglück
+  careers: ''
+  linkedin_name: Junglück
+  roles: Marketing, Social, Brand, Retail Sales
+  language: DE
+- id: munich-nkm-naturkosmetik
+  name: NKM Naturkosmetik München
+  city: munich
+  category: startup
+  priority: A
+  aliases:
+  - nkm naturkosmetik
+  careers: ''
+  linkedin_name: NKM Naturkosmetik München
+  roles: Marketing, Community, Brand
+  language: DE
+- id: munich-bears-with-benefits
+  name: Bears with Benefits
+  city: munich
+  category: startup
+  priority: A
+  aliases:
+  - bears with benefits
+  careers: ''
+  linkedin_name: Bears with Benefits
+  roles: Trade Marketing, Junior KAM Drugstore, Brand
+  language: DE
+- id: munich-air-up
+  name: air up
+  city: munich
+  category: startup
+  priority: A
+  aliases:
+  - air up
+  careers: https://air-up.com
+  feed: {type: greenhouse, token: airup}
+  linkedin_name: ''
+  roles: Brand, Retail Marketing, KAM
+  language: DE/EN
+- id: munich-yfood
+  name: yfood
+  city: munich
+  category: startup
+  priority: A
+  aliases:
+  - yfood
+  careers: ''
+  feed: {type: join, slug: yfood}
+  linkedin_name: yfood
+  roles: Trade Marketing, KAM, Brand
+  language: DE/EN
+- id: munich-freeletics
+  name: Freeletics
+  city: munich
+  category: startup
+  priority: A
+  aliases:
+  - freeletics
+  careers: https://freeletics.com
+  linkedin_name: ''
+  roles: Marketing, Partnerships, CRM
+  language: EN
+- id: munich-egym
+  name: eGym
+  city: munich
+  category: startup
+  priority: B
+  aliases:
+  - egym
+  careers: https://egym.com
+  feed: {type: ashby, org: egym}
+  linkedin_name: ''
+  roles: Marketing, Sales/KAM
+  language: DE/EN
+- id: munich-bergzeit
+  name: Bergzeit
+  city: munich
+  category: startup
+  priority: B
+  aliases:
+  - bergzeit
+  careers: https://bergzeit.de
+  linkedin_name: ''
+  roles: Marketing, Category
+  language: DE
+- id: munich-personio
+  name: Personio
+  city: munich
+  category: startup
+  priority: C
+  aliases:
+  - personio
+  careers: https://personio.com
+  linkedin_name: ''
+  roles: Marketing, SDR
+  language: EN
+- id: munich-paulaner-brewery
+  name: Paulaner Brewery
+  city: munich
+  category: fmcg
+  priority: B
+  aliases:
+  - paulaner brewery
+  careers: https://paulaner.de
+  linkedin_name: ''
+  roles: Trade Marketing, Brand, Event
+  language: DE
+- id: munich-develey
+  name: Develey
+  city: munich
+  category: fmcg
+  priority: B
+  aliases:
+  - develey
+  careers: https://develey.de
+  linkedin_name: ''
+  roles: Trade Marketing, KAM, Brand
+  language: DE
+- id: munich-hipp
+  name: HiPP (Pfaffenhofen)
+  city: munich
+  category: fmcg
+  priority: C
+  aliases:
+  - hipp
+  - pfaffenhofen
+  careers: https://hipp.de
+  linkedin_name: ''
+  roles: Brand, Trade
+  language: DE
+- id: munich-mcdonald-s
+  name: McDonald's Germany
+  city: munich
+  category: fmcg
+  priority: C
+  aliases:
+  - mcdonald's
+  careers: https://mcdonalds.de
+  linkedin_name: ''
+  roles: Marketing
+  language: DE
+- id: munich-fc-bayern
+  name: FC Bayern München
+  city: munich
+  category: sport
+  priority: A
+  aliases:
+  - fc bayern
+  careers: https://fcbayern.com
+  linkedin_name: ''
+  roles: Marketing, Partnerships, Event, CRM
+  language: DE/EN
+- id: munich-messe
+  name: Messe München (ISPO)
+  city: munich
+  category: sport
+  priority: A
+  aliases:
+  - ispo
+  - messe
+  careers: https://messe-muenchen.de
+  linkedin_name: ''
+  roles: Event Project Management, Marketing, Communications
+  language: DE/EN
+- id: munich-sportscheck
+  name: SportScheck
+  city: munich
+  category: sport
+  priority: B
+  aliases:
+  - sportscheck
+  careers: https://sportscheck.com
+  linkedin_name: ''
+  roles: Marketing, Brand Partnership
+  language: DE
+- id: munich-ortovox
+  name: Ortovox
+  city: munich
+  category: sport
+  priority: B
+  aliases:
+  - ortovox
+  careers: https://ortovox.com
+  linkedin_name: ''
+  roles: Marketing, Brand, Sales
+  language: DE/EN
+- id: munich-dazn
+  name: DAZN Germany
+  city: munich
+  category: sport
+  priority: B
+  aliases:
+  - dazn
+  careers: ''
+  linkedin_name: DAZN
+  roles: Marketing, Partnerships
+  language: DE/EN
+- id: munich-sport-schuster
+  name: Sport Schuster
+  city: munich
+  category: sport
+  priority: C
+  aliases:
+  - sport schuster
+  careers: https://sport-schuster.de
+  linkedin_name: ''
+  roles: Marketing
+  language: DE
+- id: munich-oberalp-salewa
+  name: Oberalp / Salewa Germany
+  city: munich
+  category: sport
+  priority: C
+  aliases:
+  - oberalp
+  - oberalp salewa
+  - salewa
+  careers: ''
+  linkedin_name: Oberalp Group
+  roles: Marketing, Sales
+  language: DE/EN
+- id: munich-sport1
+  name: Sport1
+  city: munich
+  category: sport
+  priority: C
+  aliases:
+  - sport1
+  careers: https://sport1.de
+  linkedin_name: ''
+  roles: Marketing
+  language: DE
+- id: munich-serviceplan
+  name: Serviceplan Group (Plan.Net, Mediaplus)
+  city: munich
+  category: agency
+  priority: A
+  aliases:
+  - mediaplus
+  - plan net
+  - serviceplan
+  careers: https://serviceplan.com
+  linkedin_name: ''
+  roles: Junior Account/Brand Consultant, Trainee
+  language: DE/EN
+- id: munich-garage
+  name: The Garage
+  city: munich
+  category: agency
+  priority: A
+  aliases:
+  - garage
+  careers: ''
+  linkedin_name: The Garage GmbH
+  roles: Junior Project/Account Manager
+  language: DE/EN
+- id: munich-fashion-communications
+  name: Fashion Communications
+  city: munich
+  category: agency
+  priority: B
+  aliases:
+  - fashion communications
+  careers: ''
+  linkedin_name: Fashion Communications GmbH
+  roles: Junior Account, Assistant
+  language: DE
+- id: munich-studio-whitelabel
+  name: Studio Whitelabel
+  city: munich
+  category: agency
+  priority: C
+  aliases:
+  - studio whitelabel
+  careers: ''
+  linkedin_name: WHITELABEL
+  roles: Project Assistant
+  language: DE/EN
+- id: munich-saint-elmo-s
+  name: Saint Elmo's
+  city: munich
+  category: agency
+  priority: B
+  aliases:
+  - saint elmo's
+  careers: ''
+  linkedin_name: Saint Elmo's
+  roles: Junior Account Manager
+  language: DE
+- id: munich-zeichen-and-wunder
+  name: Zeichen & Wunder
+  city: munich
+  category: agency
+  priority: C
+  aliases:
+  - zeichen and wunder
+  careers: ''
+  linkedin_name: Zeichen & Wunder
+  roles: Junior Project Manager
+  language: DE
+- id: munich-heye
+  name: Heye (DDB)
+  city: munich
+  category: agency
+  priority: B
+  aliases:
+  - ddb
+  - heye
+  careers: https://heye.de
+  linkedin_name: ''
+  roles: Junior Account Manager
+  language: DE
+- id: munich-interone
+  name: Interone (BBDO)
+  city: munich
+  category: agency
+  priority: C
+  aliases:
+  - bbdo
+  - interone
+  careers: https://interone.de
+  linkedin_name: ''
+  roles: Junior Account Manager
+  language: DE/EN
+- id: munich-avantgarde
+  name: Avantgarde
+  city: munich
+  category: agency_events
+  priority: A
+  aliases:
+  - avantgarde
+  careers: https://avantgarde.com
+  linkedin_name: ''
+  roles: Junior Project Manager, Events
+  language: DE/EN
+- id: munich-caa-sports-brand-consulting
+  name: CAA Sports / Brand Consulting Munich
+  city: munich
+  category: agency_events
+  priority: B
+  aliases:
+  - brand consulting
+  - caa sports
+  - caa sports brand consulting
+  careers: https://caa.com
+  linkedin_name: ''
+  roles: Coordinator, Junior Partnerships
+  language: DE/EN
+- id: munich-live-team
+  name: LIVE·TEAM Germany
+  city: munich
+  category: agency_events
+  priority: C
+  aliases:
+  - live team
+  careers: https://the.team
+  linkedin_name: ''
+  roles: Event, Project
+  language: DE/EN
+- id: munich-rummenigge-sport-marketing
+  name: Rummenigge Sport Marketing
+  city: munich
+  category: agency_events
+  priority: C
+  aliases:
+  - rummenigge sport marketing
+  careers: ''
+  linkedin_name: Rummenigge Sport Marketing
+  roles: Marketing, Project
+  language: DE
+- id: munich-brands-and-emotions
+  name: Brands and Emotions
+  city: munich
+  category: agency_events
+  priority: C
+  aliases:
+  - brands and emotions
+  careers: ''
+  linkedin_name: Brands and Emotions
+  roles: Marketing, Project
+  language: DE
+- id: munich-off-beaten-track-communications
+  name: Off The Beaten Track Communications
+  city: munich
+  category: agency_pr
+  priority: C
+  aliases:
+  - off beaten track communications
+  careers: ''
+  linkedin_name: Off The Beaten Track
+  roles: Junior PR
+  language: DE
+- id: munich-haebmau
+  name: haebmau
+  city: munich
+  category: agency_pr
+  priority: A
+  aliases:
+  - haebmau
+  careers: https://haebmau.de
+  linkedin_name: ''
+  roles: PR Trainee / Junior Consultant Beauty
+  language: DE
+- id: munich-valentina-stahl-communications
+  name: Valentina Stahl Communications
+  city: munich
+  category: agency_pr
+  priority: A
+  aliases:
+  - valentina stahl communications
+  careers: ''
+  linkedin_name: Valentina Stahl Communications
+  roles: Junior PR Consultant, Assistant
+  language: DE
+- id: munich-sechehaye-pr
+  name: Sechehaye PR
+  city: munich
+  category: agency_pr
+  priority: B
+  aliases:
+  - sechehaye pr
+  careers: ''
+  linkedin_name: Peter Sechehaye PR
+  roles: Junior PR Consultant
+  language: DE
+- id: munich-wilde-and-partner
+  name: Wilde & Partner
+  city: munich
+  category: agency_pr
+  priority: B
+  aliases:
+  - wilde and partner
+  careers: https://wilde.de
+  linkedin_name: ''
+  roles: Junior Consultant
+  language: DE
+- id: munich-fischerappelt
+  name: fischerAppelt (Munich)
+  city: munich
+  category: agency_pr
+  priority: B
+  aliases:
+  - fischerappelt
+  careers: https://fischerappelt.de
+  linkedin_name: ''
+  roles: Junior Consultant, Trainee
+  language: DE
+- id: munich-beauty-pr-raacke
+  name: Beauty PR Raacke
+  city: munich
+  category: agency_pr
+  priority: C
+  aliases:
+  - beauty pr raacke
+  careers: ''
+  linkedin_name: Beauty PR Raacke
+  roles: Assistant
+  language: DE
+- id: madrid-l-oreal
+  name: L'Oréal Spain
+  city: madrid
+  category: beauty
+  priority: A
+  aliases:
+  - l'oréal
+  careers: https://careers.loreal.com
+  feed: {type: radancy, url: "https://careers.loreal.com/en"}
+  linkedin_name: ''
+  roles: Junior Brand Manager, Trade Marketing, KAM
+  language: EN (Spanish a plus)
+- id: madrid-estee-lauder-companies
+  name: Estée Lauder Companies Spain
+  city: madrid
+  category: beauty
+  priority: A
+  aliases:
+  - estée lauder companies
+  careers: https://elcompanies.com/careers
+  linkedin_name: ''
+  roles: Brand Coordinator, Trade/Retail Marketing
+  language: EN (Spanish a plus)
+- id: madrid-beiersdorf
+  name: Beiersdorf Spain
+  city: madrid
+  category: beauty
+  priority: B
+  aliases:
+  - beiersdorf
+  careers: https://beiersdorf.com/career
+  linkedin_name: ''
+  roles: Trade Marketing, KAM
+  language: EN (Spanish a plus)
+- id: madrid-douglas
+  name: Douglas Spain
+  city: madrid
+  category: retail
+  priority: B
+  aliases:
+  - douglas
+  careers: https://douglas.es
+  linkedin_name: ''
+  roles: Marketing, Brand Partnership, CRM
+  language: EN (Spanish a plus)
+- id: madrid-sephora
+  name: Sephora Spain
+  city: madrid
+  category: retail
+  priority: B
+  aliases:
+  - sephora
+  careers: https://sephora.es
+  linkedin_name: ''
+  roles: Marketing, Brand Partnership
+  language: EN (Spanish a plus)
+- id: madrid-el-corte-ingles
+  name: El Corte Inglés
+  city: madrid
+  category: retail
+  priority: B
+  aliases:
+  - el corte inglés
+  careers: https://elcorteingles.es
+  linkedin_name: ''
+  roles: Marketing, Brand Partnership
+  language: Spanish required
+- id: madrid-lvmh-loewe
+  name: LVMH Iberia / Loewe
+  city: madrid
+  category: luxury
+  priority: A
+  aliases:
+  - loewe
+  - lvmh
+  - lvmh loewe
+  careers: https://lvmh.com/careers
+  linkedin_name: ''
+  roles: Retail Marketing, Brand, CRM, Event
+  language: EN (Spanish a plus)
+- id: madrid-tendam
+  name: Tendam
+  city: madrid
+  category: luxury
+  priority: C
+  aliases:
+  - tendam
+  careers: https://tendam.es
+  linkedin_name: ''
+  roles: Marketing, Category
+  language: Spanish required
+- id: madrid-ecoalf
+  name: Ecoalf
+  city: madrid
+  category: startup
+  priority: B
+  aliases:
+  - ecoalf
+  careers: https://ecoalf.com
+  linkedin_name: ''
+  roles: Marketing, Wholesale, Brand
+  language: EN (Spanish a plus)
+- id: madrid-procter-and-gamble
+  name: Procter & Gamble Spain
+  city: madrid
+  category: fmcg
+  priority: A
+  aliases:
+  - procter and gamble
+  careers: https://pgcareers.com
+  feed: {type: phenom, url: "https://www.pgcareers.com/global/en"}
+  linkedin_name: ''
+  roles: Assistant Brand Manager, Sales
+  language: EN (Spanish a plus)
+- id: madrid-mahou-san-miguel
+  name: Mahou San Miguel
+  city: madrid
+  category: fmcg
+  priority: A
+  aliases:
+  - mahou san miguel
+  careers: https://mahou-sanmiguel.com
+  linkedin_name: ''
+  roles: Trade Marketing, Brand, KAM
+  language: Spanish required
+- id: madrid-red-bull
+  name: Red Bull Spain
+  city: madrid
+  category: fmcg
+  priority: A
+  aliases:
+  - red bull
+  careers: https://jobs.redbull.com
+  feed: {type: smartrecruiters, id: RedBull}
+  linkedin_name: ''
+  roles: Marketing, Event, Key Account
+  language: EN (Spanish a plus)
+- id: madrid-coca-cola-europacific-partners
+  name: Coca-Cola Europacific Partners Iberia
+  city: madrid
+  category: fmcg
+  priority: B
+  aliases:
+  - coca cola europacific partners
+  careers: https://cocacolaep.com/careers
+  linkedin_name: ''
+  roles: Customer Marketing, KAM
+  language: EN (Spanish a plus)
+- id: madrid-pepsico
+  name: PepsiCo Iberia
+  city: madrid
+  category: fmcg
+  priority: B
+  aliases:
+  - pepsico
+  careers: https://pepsicojobs.com
+  linkedin_name: ''
+  roles: Trade, Category, KAM
+  language: EN (Spanish a plus)
+- id: madrid-pernod-ricard
+  name: Pernod Ricard Spain
+  city: madrid
+  category: fmcg
+  priority: B
+  aliases:
+  - pernod ricard
+  careers: https://pernod-ricard.com/careers
+  feed: {type: workday, url: "https://pernodricard.wd3.myworkdayjobs.com/pernod-ricard"}
+  linkedin_name: ''
+  roles: Brand, Trade Marketing
+  language: EN (Spanish a plus)
+- id: madrid-diageo
+  name: Diageo Spain
+  city: madrid
+  category: fmcg
+  priority: B
+  aliases:
+  - diageo
+  careers: https://diageo.com/careers
+  feed: {type: workday, url: "https://diageo.wd3.myworkdayjobs.com/Diageo_Careers"}
+  linkedin_name: ''
+  roles: Brand, Trade Marketing
+  language: EN (Spanish a plus)
+- id: madrid-mondelez
+  name: Mondelez Iberia
+  city: madrid
+  category: fmcg
+  priority: C
+  aliases:
+  - mondelez
+  careers: https://mondelezinternational.com/careers
+  feed: {type: workday, url: "https://mdlz.wd3.myworkdayjobs.com/External"}
+  linkedin_name: ''
+  roles: Shopper, KAM
+  language: EN (Spanish a plus)
+- id: madrid-calidad-pascual
+  name: Calidad Pascual
+  city: madrid
+  category: fmcg
+  priority: C
+  aliases:
+  - calidad pascual
+  careers: https://calidadpascual.com
+  linkedin_name: ''
+  roles: Trade, Brand
+  language: Spanish required
+- id: madrid-fever
+  name: Fever
+  city: madrid
+  category: startup
+  priority: A
+  aliases:
+  - fever
+  careers: https://feverup.com
+  feed: {type: greenhouse, token: feverup}
+  linkedin_name: ''
+  roles: Marketing, Partnerships, City Launch
+  language: EN
+- id: madrid-cabify
+  name: Cabify
+  city: madrid
+  category: startup
+  priority: C
+  aliases:
+  - cabify
+  careers: https://cabify.com
+  feed: {type: greenhouse, token: cabify}
+  linkedin_name: ''
+  roles: Marketing
+  language: EN (Spanish a plus)
+- id: madrid-laliga
+  name: LaLiga
+  city: madrid
+  category: sport
+  priority: A
+  aliases:
+  - laliga
+  careers: https://laliga.com
+  linkedin_name: ''
+  roles: Marketing, Partnerships, Brand
+  language: EN (Spanish a plus)
+- id: madrid-real-cf
+  name: Real Madrid CF
+  city: madrid
+  category: sport
+  priority: B
+  aliases:
+  - real cf
+  careers: https://realmadrid.com
+  linkedin_name: ''
+  roles: Marketing, Partnerships
+  language: EN/ES
+- id: madrid-atletico-de
+  name: Atlético de Madrid
+  city: madrid
+  category: sport
+  priority: B
+  aliases:
+  - atlético de
+  careers: https://atleticodemadrid.com
+  linkedin_name: ''
+  roles: Marketing, Partnerships
+  language: EN/ES
+- id: madrid-dorna-sports
+  name: Dorna Sports (MotoGP)
+  city: madrid
+  category: sport
+  priority: B
+  aliases:
+  - dorna sports
+  - motogp
+  careers: https://dorna.com
+  linkedin_name: ''
+  roles: Marketing, Sponsorship, Event
+  language: EN
+- id: madrid-mutua-open
+  name: Mutua Madrid Open
+  city: madrid
+  category: sport
+  priority: B
+  aliases:
+  - mutua open
+  careers: https://madrid-open.com
+  linkedin_name: ''
+  roles: Event, Partnerships
+  language: EN/ES
+- id: madrid-decathlon
+  name: Decathlon Spain
+  city: madrid
+  category: sport
+  priority: C
+  aliases:
+  - decathlon
+  careers: https://decathlon.es
+  linkedin_name: ''
+  roles: Marketing, Sport Leader
+  language: Spanish required
+- id: madrid-joma
+  name: Joma
+  city: madrid
+  category: sport
+  priority: C
+  aliases:
+  - joma
+  careers: https://joma-sport.com
+  linkedin_name: ''
+  roles: Marketing, Export
+  language: EN/ES
+- id: madrid-david
+  name: DAVID Madrid
+  city: madrid
+  category: agency
+  priority: A
+  aliases:
+  - david
+  careers: ''
+  feed: {type: greenhouse, token: david}
+  linkedin_name: DAVID
+  roles: Account Executive, Junior Account
+  language: EN/ES
+- id: madrid-lola-mullenlowe
+  name: LOLA MullenLowe
+  city: madrid
+  category: agency
+  priority: B
+  aliases:
+  - lola mullenlowe
+  careers: ''
+  linkedin_name: LOLA MullenLowe
+  roles: Account Executive
+  language: EN/ES
+- id: madrid-ps21
+  name: PS21
+  city: madrid
+  category: agency
+  priority: B
+  aliases:
+  - ps21
+  careers: ''
+  linkedin_name: PS21
+  roles: Account Executive
+  language: Spanish required
+- id: madrid-sra-rushmore
+  name: Sra. Rushmore
+  city: madrid
+  category: agency
+  priority: B
+  aliases:
+  - sra rushmore
+  careers: https://srarushmore.com
+  linkedin_name: ''
+  roles: Account Executive
+  language: Spanish required
+- id: madrid-and-rosas
+  name: '&Rosas'
+  city: madrid
+  category: agency
+  priority: B
+  aliases:
+  - and rosas
+  careers: ''
+  linkedin_name: '&Rosas'
+  roles: Account Executive
+  language: Spanish required
+- id: madrid-socialmood
+  name: Socialmood
+  city: madrid
+  category: agency
+  priority: C
+  aliases:
+  - socialmood
+  careers: ''
+  linkedin_name: Socialmood
+  roles: Social Media, Account
+  language: Spanish required
+- id: madrid-la-despensa
+  name: La Despensa
+  city: madrid
+  category: agency
+  priority: C
+  aliases:
+  - la despensa
+  careers: ''
+  linkedin_name: La Despensa
+  roles: Account Executive
+  language: Spanish required
+- id: madrid-fuego-camina-conmigo
+  name: Fuego Camina Conmigo
+  city: madrid
+  category: agency
+  priority: C
+  aliases:
+  - fuego camina conmigo
+  careers: ''
+  linkedin_name: Fuego Camina Conmigo
+  roles: Account Executive
+  language: Spanish required
+- id: madrid-pinguino-torreblanca
+  name: Pingüino Torreblanca
+  city: madrid
+  category: agency
+  priority: C
+  aliases:
+  - pingüino torreblanca
+  careers: ''
+  linkedin_name: Pingüino Torreblanca
+  roles: Account Executive
+  language: Spanish required
+- id: madrid-el-ruso-de-rocky
+  name: El Ruso de Rocky
+  city: madrid
+  category: agency
+  priority: C
+  aliases:
+  - el ruso de rocky
+  careers: ''
+  linkedin_name: El Ruso de Rocky
+  roles: Account Executive
+  language: Spanish required
+- id: madrid-shackleton
+  name: Shackleton
+  city: madrid
+  category: agency
+  priority: C
+  aliases:
+  - shackleton
+  careers: ''
+  linkedin_name: Shackleton
+  roles: Account Executive
+  language: Spanish required
+- id: madrid-notabene
+  name: NotaBene
+  city: madrid
+  category: agency_pr
+  priority: A
+  aliases:
+  - notabene
+  careers: ''
+  linkedin_name: NotaBene
+  roles: Junior Account, PR Assistant
+  language: EN/ES
+- id: madrid-idonea-comunicacion
+  name: Idónea Comunicación
+  city: madrid
+  category: agency_pr
+  priority: A
+  aliases:
+  - idónea comunicación
+  careers: ''
+  linkedin_name: Idónea
+  roles: Junior Account, PR
+  language: EN/ES
+- id: madrid-masstige-comunicacion
+  name: Masstige Comunicación
+  city: madrid
+  category: agency_pr
+  priority: B
+  aliases:
+  - masstige comunicación
+  careers: ''
+  linkedin_name: Masstige Comunicación
+  roles: Junior PR
+  language: Spanish required
+- id: madrid-myownpress-comunicacion
+  name: Myownpress Comunicación
+  city: madrid
+  category: agency_pr
+  priority: B
+  aliases:
+  - myownpress comunicación
+  careers: ''
+  linkedin_name: Myownpress
+  roles: Junior PR
+  language: Spanish required
+- id: madrid-brand-dreamers-agency
+  name: Brand Dreamers Agency
+  city: madrid
+  category: agency
+  priority: B
+  aliases:
+  - brand dreamers agency
+  careers: ''
+  linkedin_name: Brand Dreamers
+  roles: Junior Account, Social
+  language: EN/ES
+- id: madrid-lovely-agency
+  name: Lovely Agency
+  city: madrid
+  category: agency
+  priority: B
+  aliases:
+  - lovely agency
+  careers: ''
+  linkedin_name: Lovely Agency
+  roles: Junior Account
+  language: Spanish required
+- id: madrid-comm-media
+  name: COMM Media Group
+  city: madrid
+  category: agency_pr
+  priority: C
+  aliases:
+  - comm media
+  careers: ''
+  linkedin_name: COMM Media Group
+  roles: Junior PR
+  language: Spanish required
+- id: madrid-llyc
+  name: LLYC
+  city: madrid
+  category: agency_pr
+  priority: B
+  aliases:
+  - llyc
+  careers: https://llyc.global
+  linkedin_name: ''
+  roles: Junior Consultant
+  language: EN/ES
+- id: madrid-kreab
+  name: Kreab Spain
+  city: madrid
+  category: agency_pr
+  priority: C
+  aliases:
+  - kreab
+  careers: https://kreab.com
+  linkedin_name: ''
+  roles: Junior Associate
+  language: EN/ES
+- id: lisbon-l-oreal
+  name: L'Oréal Portugal
+  city: lisbon
+  category: beauty
+  priority: A
+  aliases:
+  - l'oréal
+  careers: https://careers.loreal.com
+  feed: {type: radancy, url: "https://careers.loreal.com/en"}
+  linkedin_name: ''
+  roles: Junior Brand Manager, Trade Marketing, KAM
+  language: EN (Portuguese a plus)
+- id: lisbon-beiersdorf
+  name: Beiersdorf Portugal
+  city: lisbon
+  category: beauty
+  priority: B
+  aliases:
+  - beiersdorf
+  careers: https://beiersdorf.com/career
+  linkedin_name: ''
+  roles: Trade Marketing, KAM
+  language: EN (Portuguese a plus)
+- id: lisbon-farfetch
+  name: Farfetch
+  city: lisbon
+  category: luxury
+  priority: A
+  aliases:
+  - farfetch
+  careers: ''
+  feed: {type: lever, company: farfetch}
+  linkedin_name: Farfetch
+  roles: Brand/Partner Marketing, Category
+  language: EN
+- id: lisbon-fashion-clinic
+  name: Fashion Clinic
+  city: lisbon
+  category: luxury
+  priority: B
+  aliases:
+  - fashion clinic
+  careers: https://fashionclinic.pt
+  linkedin_name: ''
+  roles: Marketing, Event, Brand
+  language: EN/PT
+- id: lisbon-el-corte-ingles
+  name: El Corte Inglés Lisboa
+  city: lisbon
+  category: retail
+  priority: C
+  aliases:
+  - el corte inglés
+  careers: https://elcorteingles.pt
+  linkedin_name: ''
+  roles: Marketing
+  language: Portuguese required
+- id: lisbon-unilever-fima
+  name: Unilever FIMA
+  city: lisbon
+  category: fmcg
+  priority: B
+  aliases:
+  - unilever fima
+  careers: https://careers.unilever.com
+  feed: {type: radancy, url: "https://careers.unilever.com/en"}
+  linkedin_name: ''
+  roles: Customer Marketing, Brand
+  language: EN (Portuguese a plus)
+- id: lisbon-nestle
+  name: Nestlé Portugal
+  city: lisbon
+  category: fmcg
+  priority: B
+  aliases:
+  - nestlé
+  careers: https://nestle.com/jobs
+  feed: {type: successfactors, url: "https://jobdetails.nestle.com"}
+  linkedin_name: ''
+  roles: Trade, Brand, KAM
+  language: EN (Portuguese a plus)
+- id: lisbon-sociedade-central-de-cervejas
+  name: Sociedade Central de Cervejas (Heineken PT)
+  city: lisbon
+  category: fmcg
+  priority: B
+  aliases:
+  - heineken pt
+  - sociedade central de cervejas
+  careers: https://centralcervejas.pt
+  feed: {type: successfactors, url: "https://theheinekencompany-rmk.jobs.hr.cloud.sap"}
+  linkedin_name: ''
+  roles: Trade Marketing, Brand
+  language: EN/PT
+- id: lisbon-red-bull
+  name: Red Bull Portugal
+  city: lisbon
+  category: fmcg
+  priority: A
+  aliases:
+  - red bull
+  careers: https://jobs.redbull.com
+  feed: {type: smartrecruiters, id: RedBull}
+  linkedin_name: ''
+  roles: Marketing, Event
+  language: EN (Portuguese a plus)
+- id: lisbon-sumol-compal
+  name: Sumol+Compal
+  city: lisbon
+  category: fmcg
+  priority: C
+  aliases:
+  - sumol compal
+  careers: https://sumolcompal.pt
+  linkedin_name: ''
+  roles: Trade, Brand
+  language: Portuguese required
+- id: lisbon-jeronimo-martins
+  name: Jerónimo Martins
+  city: lisbon
+  category: retail
+  priority: C
+  aliases:
+  - jerónimo martins
+  careers: https://jeronimomartins.com
+  linkedin_name: ''
+  roles: Marketing, Category
+  language: EN/PT
+- id: lisbon-benfica
+  name: SL Benfica
+  city: lisbon
+  category: sport
+  priority: A
+  aliases:
+  - benfica
+  careers: https://slbenfica.pt
+  linkedin_name: ''
+  roles: Marketing, Partnerships, CRM
+  language: EN/PT
+- id: lisbon-sporting-cp
+  name: Sporting CP
+  city: lisbon
+  category: sport
+  priority: A
+  aliases:
+  - sporting cp
+  careers: https://sporting.pt
+  linkedin_name: ''
+  roles: Marketing, Partnerships, CRM
+  language: EN/PT
+- id: lisbon-portuguese-football-federation
+  name: Portuguese Football Federation (FPF)
+  city: lisbon
+  category: sport
+  priority: B
+  aliases:
+  - fpf
+  - portuguese football federation
+  careers: https://fpf.pt
+  linkedin_name: ''
+  roles: Marketing, Event
+  language: EN/PT
+- id: lisbon-web-summit
+  name: Web Summit
+  city: lisbon
+  category: startup
+  priority: A
+  aliases:
+  - web summit
+  careers: https://websummit.com
+  feed: {type: lever, company: websummit}
+  linkedin_name: ''
+  roles: Event, Partnerships, Sales
+  language: EN
+- id: lisbon-decathlon
+  name: Decathlon Portugal
+  city: lisbon
+  category: sport
+  priority: C
+  aliases:
+  - decathlon
+  careers: https://decathlon.pt
+  linkedin_name: ''
+  roles: Marketing
+  language: Portuguese required
+- id: lisbon-barkyn
+  name: Barkyn
+  city: lisbon
+  category: startup
+  priority: C
+  aliases:
+  - barkyn
+  careers: https://barkyn.com
+  linkedin_name: ''
+  roles: Marketing, Growth
+  language: EN
+- id: lisbon-ellephant
+  name: Ellephant
+  city: lisbon
+  category: agency_pr
+  priority: A
+  aliases:
+  - ellephant
+  careers: ''
+  linkedin_name: Ellephant
+  roles: Junior Account, PR
+  language: EN/PT
+- id: lisbon-lpm-comunicacao
+  name: LPM Comunicação
+  city: lisbon
+  category: agency_pr
+  priority: B
+  aliases:
+  - lpm comunicação
+  careers: https://lpmcom.pt
+  linkedin_name: ''
+  roles: Junior Consultant
+  language: Portuguese required
+- id: lisbon-companhia-das-solucoes
+  name: Companhia das Soluções
+  city: lisbon
+  category: agency_pr
+  priority: B
+  aliases:
+  - companhia das soluções
+  careers: ''
+  linkedin_name: Companhia das Soluções
+  roles: Event, Junior PR
+  language: Portuguese required
+- id: lisbon-soraiapedroso-boutique-de-comunicacao
+  name: SoraiaPedroso Boutique de Comunicação
+  city: lisbon
+  category: agency_pr
+  priority: B
+  aliases:
+  - soraiapedroso boutique de comunicação
+  careers: ''
+  linkedin_name: SoraiaPedroso
+  roles: Junior PR
+  language: Portuguese required
+- id: lisbon-team-lewis
+  name: TEAM LEWIS Portugal
+  city: lisbon
+  category: agency_pr
+  priority: C
+  aliases:
+  - team lewis
+  careers: https://teamlewis.com
+  linkedin_name: ''
+  roles: Junior Consultant
+  language: EN/PT
+- id: lisbon-new-creativity
+  name: New Creativity
+  city: lisbon
+  category: agency_events
+  priority: C
+  aliases:
+  - new creativity
+  careers: ''
+  linkedin_name: New Creativity
+  roles: Event Coordinator
+  language: EN/PT
+- id: lisbon-stream-and-tough-guy
+  name: Stream and Tough Guy
+  city: lisbon
+  category: agency
+  priority: B
+  aliases:
+  - stream and tough guy
+  careers: ''
+  linkedin_name: Stream and Tough Guy
+  roles: Account Executive
+  language: EN/PT
+- id: lisbon-uzina
+  name: Uzina
+  city: lisbon
+  category: agency
+  priority: C
+  aliases:
+  - uzina
+  careers: ''
+  linkedin_name: Uzina
+  roles: Account Executive
+  language: Portuguese required
+- id: lisbon-nossa
+  name: NOSSA
+  city: lisbon
+  category: agency
+  priority: C
+  aliases:
+  - nossa
+  careers: ''
+  linkedin_name: NOSSA
+  roles: Account, Project
+  language: EN/PT
+- id: lisbon-comon
+  name: ComOn Group
+  city: lisbon
+  category: agency
+  priority: C
+  aliases:
+  - comon
+  careers: ''
+  linkedin_name: ComOn Group
+  roles: Social Media, Account
+  language: Portuguese required
+- id: lisbon-innovagency
+  name: Innovagency
+  city: lisbon
+  category: agency
+  priority: C
+  aliases:
+  - innovagency
+  careers: ''
+  linkedin_name: Innovagency
+  roles: Digital Marketing, Project
+  language: EN/PT
+- id: lisbon-fuel
+  name: Fuel
+  city: lisbon
+  category: agency
+  priority: C
+  aliases:
+  - fuel
+  careers: ''
+  linkedin_name: Fuel
+  roles: Account Executive
+  language: Portuguese required
+- id: amsterdam-rituals-cosmetics
+  name: Rituals Cosmetics
+  city: amsterdam
+  category: beauty
+  priority: A
+  aliases:
+  - rituals cosmetics
+  careers: https://rituals.com
+  linkedin_name: ''
+  roles: Brand, Retail/Trade Marketing, Wholesale KAM
+  language: EN
+- id: amsterdam-skins-cosmetics
+  name: Skins Cosmetics
+  city: amsterdam
+  category: retail
+  priority: B
+  aliases:
+  - skins cosmetics
+  careers: https://skins.nl
+  linkedin_name: ''
+  roles: Marketing, Brand Partnership
+  language: EN/NL
+- id: amsterdam-de-bijenkorf
+  name: De Bijenkorf
+  city: amsterdam
+  category: retail
+  priority: A
+  aliases:
+  - de bijenkorf
+  careers: https://debijenkorf.nl
+  linkedin_name: ''
+  roles: Marketing, Brand Partnership, Event
+  language: EN/NL
+- id: amsterdam-pvh
+  name: PVH Europe (Tommy Hilfiger, Calvin Klein)
+  city: amsterdam
+  category: luxury
+  priority: A
+  aliases:
+  - calvin klein
+  - pvh
+  - tommy hilfiger
+  careers: https://pvh.com/careers
+  feed: {type: smartrecruiters, id: pvheurope}
+  linkedin_name: ''
+  roles: Marketing Coordinator, Brand, Wholesale
+  language: EN
+- id: amsterdam-daily-paper
+  name: Daily Paper
+  city: amsterdam
+  category: startup
+  priority: B
+  aliases:
+  - daily paper
+  careers: ''
+  linkedin_name: Daily Paper
+  roles: Marketing, Brand
+  language: EN
+- id: amsterdam-ace-and-tate
+  name: Ace & Tate
+  city: amsterdam
+  category: startup
+  priority: B
+  aliases:
+  - ace and tate
+  careers: https://aceandtate.com
+  linkedin_name: ''
+  roles: Marketing, Retail
+  language: EN
+- id: amsterdam-scotch-and-soda
+  name: Scotch & Soda
+  city: amsterdam
+  category: luxury
+  priority: C
+  aliases:
+  - scotch and soda
+  careers: ''
+  linkedin_name: Scotch & Soda
+  roles: Marketing, Wholesale
+  language: EN
+- id: amsterdam-g-star-raw
+  name: G-Star RAW
+  city: amsterdam
+  category: luxury
+  priority: C
+  aliases:
+  - g star raw
+  careers: https://g-star.com
+  linkedin_name: ''
+  roles: Marketing, Wholesale
+  language: EN
+- id: amsterdam-otrium
+  name: Otrium
+  city: amsterdam
+  category: startup
+  priority: C
+  aliases:
+  - otrium
+  careers: https://otrium.com
+  linkedin_name: ''
+  roles: Brand Partnerships, Marketing
+  language: EN
+- id: amsterdam-heineken
+  name: Heineken (global HQ)
+  city: amsterdam
+  category: fmcg
+  priority: A
+  aliases:
+  - heineken
+  careers: https://theheinekencompany.com/careers
+  feed: {type: successfactors, url: "https://theheinekencompany-rmk.jobs.hr.cloud.sap"}
+  linkedin_name: ''
+  roles: Brand, Trade, Global Marketing Trainee
+  language: EN
+- id: amsterdam-tony-s-chocolonely
+  name: Tony's Chocolonely
+  city: amsterdam
+  category: startup
+  priority: A
+  aliases:
+  - tony's chocolonely
+  careers: https://tonyschocolonely.com
+  linkedin_name: ''
+  roles: Brand, Customer Marketing, KAM
+  language: EN
+- id: amsterdam-red-bull
+  name: Red Bull Netherlands
+  city: amsterdam
+  category: fmcg
+  priority: A
+  aliases:
+  - red bull
+  careers: https://jobs.redbull.com
+  feed: {type: smartrecruiters, id: RedBull}
+  linkedin_name: ''
+  roles: Marketing, Event, Key Account
+  language: EN/NL
+- id: amsterdam-unilever
+  name: Unilever (Rotterdam)
+  city: amsterdam
+  category: fmcg
+  priority: B
+  aliases:
+  - rotterdam
+  - unilever
+  careers: https://careers.unilever.com
+  feed: {type: radancy, url: "https://careers.unilever.com/en"}
+  linkedin_name: ''
+  roles: Brand, Customer Marketing
+  language: EN
+- id: amsterdam-lucas-bols
+  name: Lucas Bols
+  city: amsterdam
+  category: fmcg
+  priority: C
+  aliases:
+  - lucas bols
+  careers: https://lucasbols.com
+  linkedin_name: ''
+  roles: Marketing, Trade
+  language: EN
+- id: amsterdam-nike
+  name: Nike EMEA (Hilversum)
+  city: amsterdam
+  category: sport
+  priority: A
+  aliases:
+  - hilversum
+  - nike
+  careers: https://jobs.nike.com
+  feed: {type: workday, url: "https://nike.wd1.myworkdayjobs.com/nke"}
+  linkedin_name: ''
+  roles: Marketing, Brand, Sales Planning
+  language: EN
+- id: amsterdam-under-armour
+  name: Under Armour EMEA
+  city: amsterdam
+  category: sport
+  priority: A
+  aliases:
+  - under armour
+  careers: https://careers.underarmour.com
+  linkedin_name: ''
+  roles: Marketing, Sales, KAM
+  language: EN
+- id: amsterdam-asics
+  name: ASICS EMEA (Hoofddorp)
+  city: amsterdam
+  category: sport
+  priority: A
+  aliases:
+  - asics
+  - hoofddorp
+  careers: https://asics.com
+  linkedin_name: ''
+  roles: Marketing, Sales, KAM
+  language: EN
+- id: amsterdam-patagonia
+  name: Patagonia EMEA
+  city: amsterdam
+  category: sport
+  priority: B
+  aliases:
+  - patagonia
+  careers: https://patagonia.com/careers
+  linkedin_name: ''
+  roles: Marketing, Retail
+  language: EN
+- id: amsterdam-basic-fit
+  name: Basic-Fit (Hoofddorp)
+  city: amsterdam
+  category: sport
+  priority: B
+  aliases:
+  - basic fit
+  - hoofddorp
+  careers: https://basic-fit.com
+  linkedin_name: ''
+  roles: Marketing, Partnerships
+  language: EN/NL
+- id: amsterdam-afc-ajax
+  name: AFC Ajax
+  city: amsterdam
+  category: sport
+  priority: B
+  aliases:
+  - afc ajax
+  careers: https://ajax.nl
+  linkedin_name: ''
+  roles: Marketing, Partnerships
+  language: EN/NL
+- id: amsterdam-knvb
+  name: KNVB (Zeist)
+  city: amsterdam
+  category: sport
+  priority: C
+  aliases:
+  - knvb
+  - zeist
+  careers: https://knvb.nl
+  linkedin_name: ''
+  roles: Marketing, Event
+  language: Dutch required
+- id: amsterdam-dept
+  name: DEPT (HQ)
+  city: amsterdam
+  category: agency
+  priority: A
+  aliases:
+  - dept
+  careers: https://deptagency.com
+  feed: {type: greenhouse, token: dept}
+  linkedin_name: ''
+  roles: Junior Account, Marketing Associate
+  language: EN
+- id: amsterdam-wieden-kennedy
+  name: Wieden+Kennedy Amsterdam
+  city: amsterdam
+  category: agency
+  priority: A
+  aliases:
+  - wieden kennedy
+  careers: https://wk.com
+  feed: {type: greenhouse, token: wk}
+  linkedin_name: ''
+  roles: Account/Project Coordinator
+  language: EN
+- id: amsterdam-72andsunny
+  name: 72andSunny Amsterdam
+  city: amsterdam
+  category: agency
+  priority: B
+  aliases:
+  - 72andsunny
+  careers: https://72andsunny.com
+  linkedin_name: ''
+  roles: Account Coordinator
+  language: EN
+- id: amsterdam-monks
+  name: Monks
+  city: amsterdam
+  category: agency
+  priority: C
+  aliases:
+  - monks
+  careers: https://monks.com/careers
+  feed: {type: greenhouse, token: monks}
+  linkedin_name: ''
+  roles: Project Coordinator, Account
+  language: EN
+- id: amsterdam-ask-phill
+  name: Ask Phill
+  city: amsterdam
+  category: agency
+  priority: B
+  aliases:
+  - ask phill
+  careers: https://askphill.com
+  linkedin_name: ''
+  roles: Account, Growth Marketing
+  language: EN
+- id: amsterdam-achtung
+  name: Achtung!
+  city: amsterdam
+  category: agency
+  priority: B
+  aliases:
+  - achtung
+  careers: ''
+  linkedin_name: Achtung!
+  roles: Account Executive
+  language: EN/NL
+- id: amsterdam-superhero-cheesecake
+  name: Superhero Cheesecake
+  city: amsterdam
+  category: agency
+  priority: C
+  aliases:
+  - superhero cheesecake
+  careers: ''
+  linkedin_name: Superhero Cheesecake
+  roles: Project Coordinator
+  language: EN
+- id: amsterdam-cloudfactory
+  name: Cloudfactory
+  city: amsterdam
+  category: agency
+  priority: B
+  aliases:
+  - cloudfactory
+  careers: ''
+  linkedin_name: Cloudfactory
+  roles: Account, Project
+  language: EN
+- id: amsterdam-dawn
+  name: Dawn
+  city: amsterdam
+  category: agency
+  priority: C
+  aliases:
+  - dawn
+  careers: ''
+  linkedin_name: Dawn
+  roles: Account, Project
+  language: EN
+- id: amsterdam-your-majesty
+  name: Your Majesty
+  city: amsterdam
+  category: agency
+  priority: C
+  aliases:
+  - your majesty
+  careers: ''
+  linkedin_name: Your Majesty
+  roles: Project Coordinator
+  language: EN
+- id: amsterdam-gummo
+  name: Gummo
+  city: amsterdam
+  category: agency
+  priority: C
+  aliases:
+  - gummo
+  careers: ''
+  linkedin_name: Gummo
+  roles: Account Executive
+  language: EN/NL
+- id: amsterdam-so-pr
+  name: So PR Amsterdam
+  city: amsterdam
+  category: agency_pr
+  priority: A
+  aliases:
+  - so pr
+  careers: ''
+  linkedin_name: So PR
+  roles: Junior PR, PR Assistant
+  language: EN/NL
+- id: amsterdam-image-pr
+  name: IMAGE PR Amsterdam
+  city: amsterdam
+  category: agency_pr
+  priority: B
+  aliases:
+  - image pr
+  careers: ''
+  linkedin_name: IMAGE PR Amsterdam
+  roles: PR Assistant
+  language: EN/NL
+- id: amsterdam-spice-pr
+  name: Spice PR
+  city: amsterdam
+  category: agency_pr
+  priority: B
+  aliases:
+  - spice pr
+  careers: ''
+  linkedin_name: Spice PR
+  roles: PR Assistant
+  language: EN/NL
+- id: amsterdam-edelman
+  name: Edelman Amsterdam
+  city: amsterdam
+  category: agency_pr
+  priority: C
+  aliases:
+  - edelman
+  careers: https://edelman.com/careers
+  feed: {type: workday, url: "https://djeholdings.wd5.myworkdayjobs.com/edelman-careers-E200"}
+  linkedin_name: ''
+  roles: Junior Account Executive
+  language: EN
+- id: amsterdam-weber-shandwick
+  name: Weber Shandwick Amsterdam
+  city: amsterdam
+  category: agency_pr
+  priority: C
+  aliases:
+  - weber shandwick
+  careers: ''
+  feed: {type: greenhouse, token: webershandwick}
+  linkedin_name: Weber Shandwick
+  roles: Junior Consultant
+  language: EN
+- id: budapest-deep-creative-collective
+  name: "Deep Creative Collective (THE DEEP CC)"
+  city: budapest
+  category: agency
+  priority: A
+  aliases:
+  - "deep creative collective"
+  - "the deep cc"
+  - "thedeepcc"
+  - "deep cc"
+  careers: "https://thedeepcc.com"
+  linkedin_name: ''
+  roles: "Account / Project Coordinator, Social Media, Content Producer"
+  language: HU/EN
+  added: research (Nov 2026)
+- id: budapest-mccann
+  name: "McCann Budapest"
+  city: budapest
+  category: agency
+  priority: A
+  aliases:
+  - "mccann"
+  - "mccann budapest"
+  - "mccann erickson"
+  - "mccann erickson budapest"
+  careers: "https://careers.mccann.com"
+  feed: {type: avature, url: "https://careers.mccann.com/en_US/careersmccann"}
+  linkedin_name: ''
+  roles: "Account Executive, Junior Account Manager"
+  language: HU/EN
+  added: research (Nov 2026)
+- id: budapest-coca-cola
+  name: "The Coca-Cola Company (CEE hub)"
+  city: budapest
+  category: fmcg
+  priority: A
+  aliases:
+  - "the coca cola company"
+  - "coca cola company"
+  careers: "https://careers.coca-colacompany.com"
+  feed: {type: workday, url: "https://coke.wd1.myworkdayjobs.com/coca-cola-careers"}
+  linkedin_name: ''
+  roles: "Brand, Activation, Customer Marketing"
+  language: HU/EN
+  added: research (Nov 2026)
+- id: budapest-diageo
+  name: "Diageo Budapest (marketing hub)"
+  city: budapest
+  category: fmcg
+  priority: A
+  aliases:
+  - "diageo"
+  careers: "https://www.diageo.com/careers"
+  feed: {type: workday, url: "https://diageo.wd3.myworkdayjobs.com/Diageo_Careers"}
+  linkedin_name: ''
+  roles: "Marketing Coordinator, Brand, Activation"
+  language: HU/EN
+  added: research (Nov 2026)
+- id: budapest-sc-johnson
+  name: "SC Johnson Hungary"
+  city: budapest
+  category: fmcg
+  priority: B
+  aliases:
+  - "sc johnson"
+  - "s c johnson"
+  careers: "https://www.scjohnson.com/careers"
+  feed: {type: workday, url: "https://scj.wd5.myworkdayjobs.com/External_Career_Site"}
+  linkedin_name: ''
+  roles: "Customer Marketing, Trade, KAM"
+  language: HU/EN
+  added: research (Nov 2026)
+- id: budapest-opella
+  name: "Opella (Sanofi Consumer Health)"
+  city: budapest
+  category: fmcg
+  priority: B
+  aliases:
+  - "opella"
+  - "opella healthcare"
+  careers: "https://www.opella.com/careers"
+  feed: {type: workday, url: "https://opella.wd103.myworkdayjobs.com/OpellaCareers"}
+  linkedin_name: ''
+  roles: "Brand Marketing Trainee, Brand, Trade"
+  language: HU/EN
+  added: research (Nov 2026)
+- id: budapest-coty
+  name: "Coty Hungary"
+  city: budapest
+  category: beauty
+  priority: A
+  aliases:
+  - "coty"
+  careers: "https://www.coty.com/careers"
+  linkedin_name: ''
+  roles: "Brand, Trade Marketing, KAM"
+  language: HU/EN
+  added: research (Nov 2026)
+- id: budapest-notino
+  name: "Notino Hungary"
+  city: budapest
+  category: beauty
+  priority: A
+  aliases:
+  - "notino"
+  careers: "https://www.notino.hu"
+  linkedin_name: ''
+  roles: "Marketing, Category, Brand Partnerships"
+  language: HU/EN
+  added: research (Nov 2026)
+- id: budapest-avon
+  name: "Avon Hungary"
+  city: budapest
+  category: beauty
+  priority: B
+  aliases:
+  - "avon"
+  - "avon cosmetics"
+  careers: "https://www.avon.hu"
+  linkedin_name: ''
+  roles: "Brand, Marketing"
+  language: HU/EN
+  added: research (Nov 2026)
+- id: budapest-muller-drogeria
+  name: "Müller drogéria Hungary"
+  city: budapest
+  category: retail
+  priority: B
+  aliases:
+  - "muller"
+  - "müller"
+  - "muller drogeria"
+  - "müller drogéria"
+  careers: "https://www.mueller.hu"
+  linkedin_name: ''
+  roles: "Marketing, Category Assistant"
+  language: HU/EN
+  added: research (Nov 2026)
+- id: budapest-borsodi-sorgyar
+  name: "Borsodi Sörgyár (Molson Coors)"
+  city: budapest
+  category: fmcg
+  priority: B
+  aliases:
+  - "borsodi"
+  - "borsodi sorgyar"
+  - "borsodi sörgyár"
+  - "molson coors"
+  careers: "https://www.borsodi.hu"
+  linkedin_name: ''
+  roles: "Trade Marketing, KAM, Brand"
+  language: HU/EN
+  added: research (Nov 2026)
+- id: budapest-szentkiralyi
+  name: "Szentkirályi Magyarország"
+  city: budapest
+  category: fmcg
+  priority: B
+  aliases:
+  - "szentkiralyi"
+  - "szentkirályi"
+  - "szentkiralyi magyarorszag"
+  careers: "https://www.szentkiralyi.hu"
+  linkedin_name: ''
+  roles: "Trade Marketing, Sales, Brand"
+  language: HU/EN
+  added: research (Nov 2026)
+- id: budapest-torley
+  name: "Törley (Henkell Freixenet)"
+  city: budapest
+  category: fmcg
+  priority: C
+  aliases:
+  - "torley"
+  - "törley"
+  - "henkell freixenet"
+  - "henkell"
+  careers: "https://www.torley.hu"
+  linkedin_name: ''
+  roles: "Brand, Trade Marketing"
+  language: HU/EN
+  added: research (Nov 2026)
+- id: budapest-bacardi
+  name: "Bacardi Hungary"
+  city: budapest
+  category: fmcg
+  priority: B
+  aliases:
+  - "bacardi"
+  - "bacardi martini"
+  careers: "https://careers.bacardi.com"
+  linkedin_name: ''
+  roles: "Brand, Trade Marketing"
+  language: HU/EN
+  added: research (Nov 2026)
+- id: budapest-jti
+  name: "JTI Hungary"
+  city: budapest
+  category: fmcg
+  priority: C
+  aliases:
+  - "jti"
+  - "japan tobacco international"
+  - "japan tobacco"
+  careers: "https://www.jti.com/careers"
+  linkedin_name: ''
+  roles: "Trade Marketing, Sales"
+  language: HU/EN
+  added: research (Nov 2026)
+- id: budapest-omnicom-media
+  name: "Omnicom Media Group Hungary"
+  city: budapest
+  category: agency
+  priority: B
+  aliases:
+  - "omnicom"
+  - "omnicom media"
+  - "omnicom media group"
+  - "omd"
+  careers: "https://www.omnicommediagroup.com"
+  linkedin_name: ''
+  roles: "Media / Account Executive"
+  language: HU/EN
+  added: research (Nov 2026)
+- id: budapest-ddb
+  name: "DDB Budapest"
+  city: budapest
+  category: agency
+  priority: B
+  aliases:
+  - "ddb"
+  - "ddb budapest"
+  careers: "https://www.ddb.hu"
+  linkedin_name: ''
+  roles: "Account Executive"
+  language: HU/EN
+  added: research (Nov 2026)
+- id: budapest-tbwa
+  name: "TBWA Budapest"
+  city: budapest
+  category: agency
+  priority: C
+  aliases:
+  - "tbwa"
+  - "tbwa budapest"
+  careers: "https://www.tbwa.hu"
+  linkedin_name: ''
+  roles: "Account Executive"
+  language: HU/EN
+  added: research (Nov 2026)
+- id: budapest-havas
+  name: "Havas Budapest"
+  city: budapest
+  category: agency
+  priority: C
+  aliases:
+  - "havas"
+  - "havas budapest"
+  - "havas media"
+  careers: "https://www.havas.com"
+  linkedin_name: ''
+  roles: "Account Executive"
+  language: HU/EN
+  added: research (Nov 2026)
+- id: budapest-grey
+  name: "Grey Budapest"
+  city: budapest
+  category: agency
+  priority: C
+  aliases:
+  - "grey"
+  - "grey budapest"
+  careers: "https://www.grey.com"
+  linkedin_name: ''
+  roles: "Account Executive"
+  language: HU/EN
+  added: research (Nov 2026)
+- id: budapest-pfr-influencer-and-talent
+  name: "PFR Influencer & Talent"
+  city: budapest
+  category: agency
+  priority: A
+  aliases:
+  - "pfr"
+  - "pfr influencer"
+  - "pfr influencer and talent"
+  careers: "https://pfr.hu"
+  linkedin_name: ''
+  roles: "Influencer Marketing Coordinator, Account"
+  language: HU/EN
+  added: research (Nov 2026)
+- id: budapest-hype-and-hyper
+  name: "Hype&Hyper"
+  city: budapest
+  category: agency
+  priority: B
+  aliases:
+  - "hype and hyper"
+  - "hype hyper"
+  - "hypeandhyper"
+  careers: "https://hypeandhyper.com"
+  linkedin_name: ''
+  roles: "Social Media, Account"
+  language: HU/EN
+  added: research (Nov 2026)
+- id: budapest-zempleni-communications
+  name: "Zempléni Communications"
+  city: budapest
+  category: agency_pr
+  priority: C
+  aliases:
+  - "zempleni"
+  - "zempléni"
+  - "zempleni communications"
+  careers: ""
+  linkedin_name: ''
+  roles: "Junior PR"
+  language: HU/EN
+  added: research (Nov 2026)
+- id: budapest-zlatar-pr
+  name: "ZLATÁR PR"
+  city: budapest
+  category: agency_pr
+  priority: C
+  aliases:
+  - "zlatar"
+  - "zlatár"
+  - "zlatar pr"
+  careers: ""
+  linkedin_name: ''
+  roles: "Junior PR"
+  language: HU/EN
+  added: research (Nov 2026)
+- id: budapest-prbk-communications
+  name: "PRBK Communications"
+  city: budapest
+  category: agency_pr
+  priority: C
+  aliases:
+  - "prbk"
+  - "prbk communications"
+  careers: ""
+  linkedin_name: ''
+  roles: "Junior PR, Social"
+  language: HU/EN
+  added: research (Nov 2026)
+- id: budapest-madison-communications
+  name: "Madison Communications"
+  city: budapest
+  category: agency_pr
+  priority: C
+  aliases:
+  - "madison"
+  - "madison communications"
+  careers: "https://www.madison.hu"
+  linkedin_name: ''
+  roles: "Junior PR Consultant"
+  language: HU/EN
+  added: research (Nov 2026)
+- id: budapest-lounge
+  name: "Lounge Group"
+  city: budapest
+  category: agency_events
+  priority: B
+  aliases:
+  - "lounge group"
+  - "lounge design"
+  careers: "https://www.lounge.hu"
+  linkedin_name: ''
+  roles: "Event Coordinator, Account"
+  language: HU/EN
+  added: research (Nov 2026)
+- id: budapest-insignia
+  name: "Insignia"
+  city: budapest
+  category: agency_events
+  priority: C
+  aliases:
+  - "insignia"
+  careers: "https://www.insignia.hu"
+  linkedin_name: ''
+  roles: "Event Coordinator"
+  language: HU/EN
+  added: research (Nov 2026)
+- id: budapest-sziget
+  name: "Sziget Kft."
+  city: budapest
+  category: agency_events
+  priority: B
+  aliases:
+  - "sziget"
+  - "sziget kft"
+  - "sziget festival"
+  careers: "https://szigetfestival.com"
+  linkedin_name: ''
+  roles: "Event, Partnerships, Marketing"
+  language: HU/EN
+  added: research (Nov 2026)
+- id: budapest-live-nation
+  name: "Live Nation Hungary"
+  city: budapest
+  category: agency_events
+  priority: B
+  aliases:
+  - "live nation"
+  - "live nation hungary"
+  careers: "https://www.livenation.hu"
+  linkedin_name: ''
+  roles: "Event Marketing, Partnerships"
+  language: HU/EN
+  added: research (Nov 2026)
+- id: budapest-hungexpo
+  name: "Hungexpo"
+  city: budapest
+  category: agency_events
+  priority: C
+  aliases:
+  - "hungexpo"
+  careers: "https://hungexpo.hu"
+  linkedin_name: ''
+  roles: "Event Project Coordinator"
+  language: HU/EN
+  added: research (Nov 2026)
+- id: budapest-wolt
+  name: "Wolt Hungary"
+  city: budapest
+  category: startup
+  priority: C
+  aliases:
+  - "wolt"
+  careers: "https://careers.wolt.com"
+  linkedin_name: ''
+  roles: "Marketing, Partnerships"
+  language: HU/EN
+  added: research (Nov 2026)
+- id: vienna-l-oreal
+  name: "L'Oréal Österreich"
+  city: vienna
+  category: beauty
+  priority: A
+  aliases:
+  - "l'oréal"
+  - "l'oreal"
+  careers: "https://careers.loreal.com"
+  feed: {type: radancy, url: "https://careers.loreal.com/en"}
+  linkedin_name: ''
+  roles: "Junior Brand Manager, Trade Marketing, KAM"
+  language: DE/EN
+  added: research (Nov 2026)
+- id: vienna-beiersdorf
+  name: "Beiersdorf Austria"
+  city: vienna
+  category: beauty
+  priority: A
+  aliases:
+  - "beiersdorf"
+  - "nivea"
+  careers: "https://www.beiersdorf.com/career"
+  linkedin_name: ''
+  roles: "Trade Marketing, Brand"
+  language: DE/EN
+  added: research (Nov 2026)
+- id: vienna-henkel-cee
+  name: "Henkel CEE (Vienna)"
+  city: vienna
+  category: beauty
+  priority: A
+  aliases:
+  - "henkel"
+  careers: "https://www.henkel.com/careers"
+  linkedin_name: ''
+  roles: "Trade Marketing, Brand, KAM"
+  language: DE/EN
+  added: research (Nov 2026)
+- id: vienna-bipa
+  name: "BIPA"
+  city: vienna
+  category: retail
+  priority: A
+  aliases:
+  - "bipa"
+  careers: "https://www.rewe-group.at/karriere"
+  linkedin_name: ''
+  roles: "Marketing, Category"
+  language: DE/EN
+  added: research (Nov 2026)
+- id: vienna-dm-drogerie-markt
+  name: "dm drogerie markt Österreich"
+  city: vienna
+  category: retail
+  priority: B
+  aliases:
+  - "dm"
+  - "dm drogerie markt"
+  careers: "https://www.dm.at/karriere"
+  linkedin_name: ''
+  roles: "Marketing, Category"
+  language: DE/EN
+  added: research (Nov 2026)
+- id: vienna-douglas
+  name: "Douglas Austria"
+  city: vienna
+  category: retail
+  priority: B
+  aliases:
+  - "douglas"
+  careers: "https://www.douglas.at"
+  linkedin_name: ''
+  roles: "Marketing, Brand Partnership, CRM"
+  language: DE/EN
+  added: research (Nov 2026)
+- id: vienna-marionnaud
+  name: "Marionnaud Austria"
+  city: vienna
+  category: retail
+  priority: B
+  aliases:
+  - "marionnaud"
+  careers: "https://www.marionnaud.at"
+  linkedin_name: ''
+  roles: "Marketing, CRM"
+  language: DE/EN
+  added: research (Nov 2026)
+- id: vienna-red-bull
+  name: "Red Bull Austria"
+  city: vienna
+  category: fmcg
+  priority: A
+  aliases:
+  - "red bull"
+  careers: "https://jobs.redbull.com"
+  feed: {type: smartrecruiters, id: "RedBull"}
+  linkedin_name: ''
+  roles: "Marketing, Event, Key Account"
+  language: DE/EN
+  added: research (Nov 2026)
+- id: vienna-coca-cola-hbc
+  name: "Coca-Cola HBC Austria"
+  city: vienna
+  category: fmcg
+  priority: B
+  aliases:
+  - "coca cola hbc"
+  - "coca cola hellenic"
+  careers: "https://www.coca-colahellenic.com/careers"
+  linkedin_name: ''
+  roles: "Customer Marketing, KAM"
+  language: DE/EN
+  added: research (Nov 2026)
+- id: vienna-julius-meinl
+  name: "Julius Meinl"
+  city: vienna
+  category: fmcg
+  priority: B
+  aliases:
+  - "julius meinl"
+  careers: "https://www.juliusmeinl.com"
+  linkedin_name: ''
+  roles: "Marketing, Trade, Brand"
+  language: DE/EN
+  added: research (Nov 2026)
+- id: vienna-manner
+  name: "Manner"
+  city: vienna
+  category: fmcg
+  priority: B
+  aliases:
+  - "manner"
+  - "josef manner"
+  careers: "https://www.manner.com/karriere"
+  linkedin_name: ''
+  roles: "Brand, Trade Marketing"
+  language: DE/EN
+  added: research (Nov 2026)
+- id: vienna-ottakringer-brauerei
+  name: "Ottakringer Brauerei"
+  city: vienna
+  category: fmcg
+  priority: B
+  aliases:
+  - "ottakringer"
+  careers: "https://www.ottakringer.at"
+  linkedin_name: ''
+  roles: "Brand, Event, Trade"
+  language: DE/EN
+  added: research (Nov 2026)
+- id: vienna-almdudler
+  name: "Almdudler"
+  city: vienna
+  category: fmcg
+  priority: B
+  aliases:
+  - "almdudler"
+  careers: "https://www.almdudler.com"
+  linkedin_name: ''
+  roles: "Brand, Trade Marketing"
+  language: DE/EN
+  added: research (Nov 2026)
+- id: vienna-schlumberger
+  name: "Schlumberger"
+  city: vienna
+  category: fmcg
+  priority: C
+  aliases:
+  - "schlumberger"
+  careers: "https://www.schlumberger.at"
+  linkedin_name: ''
+  roles: "Brand, Trade"
+  language: DE/EN
+  added: research (Nov 2026)
+- id: vienna-brau-union
+  name: "Brau Union Österreich (Heineken)"
+  city: vienna
+  category: fmcg
+  priority: B
+  aliases:
+  - "brau union"
+  - "heineken"
+  careers: "https://www.brauunion.at"
+  feed: {type: successfactors, url: "https://theheinekencompany-rmk.jobs.hr.cloud.sap"}
+  linkedin_name: ''
+  roles: "Trade Marketing, Brand, KAM"
+  language: DE/EN
+  added: research (Nov 2026)
+- id: vienna-mondelez
+  name: "Mondelez Austria"
+  city: vienna
+  category: fmcg
+  priority: B
+  aliases:
+  - "mondelez"
+  careers: "https://www.mondelezinternational.com/careers"
+  feed: {type: workday, url: "https://mdlz.wd3.myworkdayjobs.com/External"}
+  linkedin_name: ''
+  roles: "Shopper Marketing, KAM"
+  language: DE/EN
+  added: research (Nov 2026)
+- id: vienna-unilever
+  name: "Unilever Austria"
+  city: vienna
+  category: fmcg
+  priority: B
+  aliases:
+  - "unilever"
+  careers: "https://careers.unilever.com"
+  feed: {type: radancy, url: "https://careers.unilever.com/en"}
+  linkedin_name: ''
+  roles: "Customer Marketing, Brand"
+  language: DE/EN
+  added: research (Nov 2026)
+- id: vienna-nestle
+  name: "Nestlé Österreich"
+  city: vienna
+  category: fmcg
+  priority: B
+  aliases:
+  - "nestle"
+  - "nestlé"
+  careers: "https://www.nestle.at"
+  feed: {type: successfactors, url: "https://jobdetails.nestle.com"}
+  linkedin_name: ''
+  roles: "Trade, Brand, KAM"
+  language: DE/EN
+  added: research (Nov 2026)
+- id: vienna-pernod-ricard
+  name: "Pernod Ricard Austria"
+  city: vienna
+  category: fmcg
+  priority: C
+  aliases:
+  - "pernod ricard"
+  careers: "https://www.pernod-ricard.com/careers"
+  feed: {type: workday, url: "https://pernodricard.wd3.myworkdayjobs.com/pernod-ricard"}
+  linkedin_name: ''
+  roles: "Brand, Trade Marketing"
+  language: DE/EN
+  added: research (Nov 2026)
+- id: vienna-swarovski
+  name: "Swarovski"
+  city: vienna
+  category: luxury
+  priority: B
+  aliases:
+  - "swarovski"
+  careers: "https://www.swarovski.com/careers"
+  linkedin_name: ''
+  roles: "Marketing, Retail Marketing, CRM"
+  language: DE/EN
+  added: research (Nov 2026)
+- id: vienna-palmers
+  name: "Palmers"
+  city: vienna
+  category: luxury
+  priority: C
+  aliases:
+  - "palmers"
+  careers: "https://www.palmers.at"
+  linkedin_name: ''
+  roles: "Marketing, Brand"
+  language: DE/EN
+  added: research (Nov 2026)
+- id: vienna-kastner-and-ohler-steffl
+  name: "Kastner & Öhler / Steffl"
+  city: vienna
+  category: retail
+  priority: C
+  aliases:
+  - "kastner oehler"
+  - "kastner öhler"
+  - "kastner and ohler"
+  - "steffl"
+  careers: "https://www.kastner-oehler.at"
+  linkedin_name: ''
+  roles: "Marketing, Event"
+  language: DE/EN
+  added: research (Nov 2026)
+- id: vienna-peek-and-cloppenburg
+  name: "Peek & Cloppenburg Austria"
+  city: vienna
+  category: luxury
+  priority: C
+  aliases:
+  - "peek and cloppenburg"
+  - "peek cloppenburg"
+  careers: "https://www.peek-cloppenburg.at"
+  linkedin_name: ''
+  roles: "Marketing"
+  language: DE/EN
+  added: research (Nov 2026)
+- id: vienna-rewe
+  name: "REWE International"
+  city: vienna
+  category: retail
+  priority: C
+  aliases:
+  - "rewe"
+  - "rewe international"
+  - "billa"
+  careers: "https://www.rewe-group.at/karriere"
+  linkedin_name: ''
+  roles: "Category, Marketing"
+  language: DE/EN
+  added: research (Nov 2026)
+- id: vienna-spar
+  name: "SPAR Österreich"
+  city: vienna
+  category: retail
+  priority: C
+  aliases:
+  - "spar"
+  - "spar osterreich"
+  careers: "https://www.spar.at"
+  linkedin_name: ''
+  roles: "Marketing, Category"
+  language: DE/EN
+  added: research (Nov 2026)
+- id: vienna-ofb
+  name: "ÖFB (Austrian Football Association)"
+  city: vienna
+  category: sport
+  priority: B
+  aliases:
+  - "ofb"
+  - "öfb"
+  - "osterreichischer fussball bund"
+  - "österreichischer fußball-bund"
+  careers: "https://www.oefb.at"
+  linkedin_name: ''
+  roles: "Marketing, Sponsorship, Event"
+  language: DE/EN
+  added: research (Nov 2026)
+- id: vienna-sk-rapid
+  name: "SK Rapid Wien"
+  city: vienna
+  category: sport
+  priority: B
+  aliases:
+  - "sk rapid"
+  - "sk rapid wien"
+  careers: "https://www.skrapid.at"
+  linkedin_name: ''
+  roles: "Marketing, Partnerships, CRM"
+  language: DE/EN
+  added: research (Nov 2026)
+- id: vienna-fk
+  name: "FK Austria Wien"
+  city: vienna
+  category: sport
+  priority: B
+  aliases:
+  - "austria wien"
+  - "fk austria wien"
+  - "fk austria"
+  careers: "https://www.fk-austria.at"
+  linkedin_name: ''
+  roles: "Marketing, Partnerships"
+  language: DE/EN
+  added: research (Nov 2026)
+- id: vienna-city-marathon
+  name: "Vienna City Marathon"
+  city: vienna
+  category: sport
+  priority: A
+  aliases:
+  - "vienna city marathon"
+  - "vcm"
+  careers: "https://www.vienna-marathon.com"
+  linkedin_name: ''
+  roles: "Event, Marketing, Sponsorship"
+  language: DE/EN
+  added: research (Nov 2026)
+- id: vienna-rx
+  name: "RX Austria (Messe Wien)"
+  city: vienna
+  category: agency_events
+  priority: B
+  aliases:
+  - "rx austria"
+  - "reed exhibitions"
+  - "messe wien"
+  careers: "https://www.rxglobal.com"
+  linkedin_name: ''
+  roles: "Event Project Management, Marketing"
+  language: DE/EN
+  added: research (Nov 2026)
+- id: vienna-barracuda-music
+  name: "Barracuda Music"
+  city: vienna
+  category: agency_events
+  priority: B
+  aliases:
+  - "barracuda music"
+  careers: "https://www.barracudamusic.at"
+  linkedin_name: ''
+  roles: "Event Marketing, Partnerships"
+  language: DE/EN
+  added: research (Nov 2026)
+- id: vienna-wiener-stadthalle
+  name: "Wiener Stadthalle"
+  city: vienna
+  category: agency_events
+  priority: C
+  aliases:
+  - "wiener stadthalle"
+  - "stadthalle"
+  careers: "https://www.stadthalle.com"
+  linkedin_name: ''
+  roles: "Event, Marketing"
+  language: DE/EN
+  added: research (Nov 2026)
+- id: vienna-jung-von-matt-donau
+  name: "Jung von Matt/DONAU"
+  city: vienna
+  category: agency
+  priority: B
+  aliases:
+  - "jung von matt"
+  - "jung von matt donau"
+  careers: "https://www.jvm.com"
+  linkedin_name: ''
+  roles: "Junior Kundenberater, Account"
+  language: DE/EN
+  added: research (Nov 2026)
+- id: vienna-nord
+  name: "Wien Nord"
+  city: vienna
+  category: agency
+  priority: B
+  aliases:
+  - "wien nord"
+  - "wien nord serviceplan"
+  careers: "https://www.wiennord.at"
+  linkedin_name: ''
+  roles: "Junior Kundenberater"
+  language: DE/EN
+  added: research (Nov 2026)
+- id: vienna-demner-merlicek-and-bergmann
+  name: "Demner, Merlicek & Bergmann"
+  city: vienna
+  category: agency
+  priority: B
+  aliases:
+  - "demner merlicek bergmann"
+  - "demner merlicek and bergmann"
+  - "dmb"
+  careers: "https://www.dmb.at"
+  linkedin_name: ''
+  roles: "Junior Kundenberater, Account"
+  language: DE/EN
+  added: research (Nov 2026)
+- id: vienna-heimat
+  name: "Heimat Wien"
+  city: vienna
+  category: agency
+  priority: C
+  aliases:
+  - "heimat wien"
+  careers: "https://www.heimat-wien.at"
+  linkedin_name: ''
+  roles: "Account"
+  language: DE/EN
+  added: research (Nov 2026)
+- id: vienna-ddb
+  name: "DDB Wien"
+  city: vienna
+  category: agency
+  priority: C
+  aliases:
+  - "ddb"
+  - "ddb wien"
+  careers: "https://www.ddb.at"
+  linkedin_name: ''
+  roles: "Account"
+  language: DE/EN
+  added: research (Nov 2026)
+- id: vienna-ogilvy
+  name: "Ogilvy Wien"
+  city: vienna
+  category: agency
+  priority: C
+  aliases:
+  - "ogilvy"
+  - "ogilvy wien"
+  careers: "https://www.ogilvy.com"
+  linkedin_name: ''
+  roles: "Account"
+  language: DE/EN
+  added: research (Nov 2026)
+- id: vienna-vml
+  name: "VML Austria"
+  city: vienna
+  category: agency
+  priority: C
+  aliases:
+  - "vml"
+  careers: "https://www.vml.com"
+  feed: {type: greenhouse, token: "vmlenterprisesolutions"}
+  linkedin_name: ''
+  roles: "Account Executive"
+  language: DE/EN
+  added: research (Nov 2026)
+- id: vienna-ecker-and-partner
+  name: "Ecker & Partner"
+  city: vienna
+  category: agency_pr
+  priority: B
+  aliases:
+  - "ecker and partner"
+  - "ecker partner"
+  careers: "https://www.eup.at"
+  linkedin_name: ''
+  roles: "Junior PR Consultant"
+  language: DE/EN
+  added: research (Nov 2026)
+- id: vienna-wilde-and-partner
+  name: "Wilde & Partner Wien"
+  city: vienna
+  category: agency_pr
+  priority: B
+  aliases:
+  - "wilde and partner"
+  - "wilde partner"
+  careers: "https://www.wilde.at"
+  linkedin_name: ''
+  roles: "Junior Communications Manager"
+  language: DE/EN
+  added: research (Nov 2026)
+- id: vienna-currycom
+  name: "currycom"
+  city: vienna
+  category: agency_pr
+  priority: B
+  aliases:
+  - "currycom"
+  careers: "https://www.currycom.com"
+  linkedin_name: ''
+  roles: "Junior Consultant"
+  language: DE/EN
+  added: research (Nov 2026)
+- id: vienna-putz-and-stingl
+  name: "Putz & Stingl"
+  city: vienna
+  category: agency_pr
+  priority: C
+  aliases:
+  - "putz and stingl"
+  - "putz stingl"
+  careers: "https://www.putzstingl.at"
+  linkedin_name: ''
+  roles: "Junior PR"
+  language: DE/EN
+  added: research (Nov 2026)
+- id: vienna-cat-communications
+  name: "CAT Communications"
+  city: vienna
+  category: agency_pr
+  priority: C
+  aliases:
+  - "cat communications"
+  careers: ""
+  linkedin_name: ''
+  roles: "Junior PR"
+  language: DE/EN
+  added: research (Nov 2026)
+- id: vienna-grayling
+  name: "Grayling Austria"
+  city: vienna
+  category: agency_pr
+  priority: C
+  aliases:
+  - "grayling"
+  careers: "https://www.grayling.com"
+  linkedin_name: ''
+  roles: "Junior Consultant"
+  language: DE/EN
+  added: research (Nov 2026)
+- id: vienna-refurbed
+  name: "refurbed"
+  city: vienna
+  category: startup
+  priority: C
+  aliases:
+  - "refurbed"
+  careers: "https://www.refurbed.com/jobs"
+  linkedin_name: ''
+  roles: "Marketing, Partnerships"
+  language: DE/EN
+  added: research (Nov 2026)
+- id: vienna-gurkerl
+  name: "Gurkerl (Rohlik)"
+  city: vienna
+  category: startup
+  priority: C
+  aliases:
+  - "gurkerl"
+  - "rohlik"
+  careers: "https://www.gurkerl.at"
+  linkedin_name: ''
+  roles: "Marketing, Category"
+  language: DE/EN
+  added: research (Nov 2026)

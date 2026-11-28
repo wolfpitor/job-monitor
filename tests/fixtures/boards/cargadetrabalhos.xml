@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+     xmlns:slash="http://purl.org/rss/1.0/modules/slash/"
+     xmlns:job="https://cargadetrabalhos.pt/ofertas/">
+
+    <channel>
+        <title>Carga de Trabalhos</title>
+        <atom:link href="https://cargadetrabalhos.pt/?feed=job_feed" rel="self" type="application/rss+xml"/>
+        <link>https://cargadetrabalhos.pt</link>
+        <description>Carga de Trabalhos - O portal de emprego número 1 em Portugal na área da comunicação</description>
+        <lastBuildDate>Thu, 19 Nov 2026 16:08:08 +0000</lastBuildDate>
+        <language>pt-PT</language>
+        <sy:updatePeriod>hourly</sy:updatePeriod>
+        <sy:updateFrequency>1</sy:updateFrequency>
+        <generator>https://wordpress.org/?v=7.1.5</generator>
+
+<image>
+	<url>https://cargadetrabalhos.pt/wp-content/uploads/2024/03/cropped-favicon-cargadetrabalhos-1-32x32.png</url>
+	<title>Carga de Trabalhos</title>
+	<link>https://cargadetrabalhos.pt</link>
+	<width>32</width>
+	<height>32</height>
+</image> 
+            <job-list-item>
+                <title>Designer de Interiores</title>
+                <link>https://cargadetrabalhos.pt/ofertas/designer-de-interiores-5/</link>
+                <pubDate> 19 Nov 2026 13:01:19 +0000</pubDate>
+                <company><![CDATA[Golden Lab]]></company>
+                <company-link><![CDATA[https://cargadetrabalhos.pt/empresas/golden-lab-2/]]></company-link>
+                <job_type><![CDATA[Full Time]></job_type><job_address><![CDATA[Loures]></job_address><job_closing><![CDATA[ 2 de Janeiro, 2027]]></job_closing><job_category><![CDATA[Arquitetura,Design]></job_category>                                    <description><![CDATA[Procura-se designer de interiores com as seguintes características: Capacidade de trabalhar em equipa e de forma autónoma; Mínimo 3 anos de experiência na área; Domínio de AutoCAD e 3D Studio Max; Excelentes competências em desenho técnico; Forte capacidade criativa e sensibilidade estética; Domínio do inglês; &#160;]]></description>
+                                                		<job:company>Golden Lab</job:company>
+		<job:type>Full Time</job:type>
+		<job:address>Loures</job:address>
+		<job:closing>2 de Janeiro, 2027</job:closing>
+		<job:category>Arquitetura,Design</job:category>
+            </job-list-item>
+                    <job-list-item>
+                <title>AutoCad &#8211; Preparador de Obra</title>
+                <link>https://cargadetrabalhos.pt/ofertas/autocad-preparador-de-obra/</link>
+                <pubDate> 19 Nov 2026 12:17:15 +0000</pubDate>
+                <company><![CDATA[Orlando Azevedo]]></company>
+                <company-link><![CDATA[https://cargadetrabalhos.pt/empresas/orlando-azevedo/]]></company-link>
+                <job_type><![CDATA[Estágio Profissional]></job_type><job_address><![CDATA[Lisboa]></job_address><job_category><![CDATA[Arquitetura]></job_category>                                    <description><![CDATA[Procuramos um/a   PREPARADOR DE OBRA, para apoiar nas tarefas de desenho em AutoCad para as obras de construção civil.]]></description>
+                                                		<job:company>Orlando Azevedo</job:company>
+		<job:type>Estágio Profissional</job:type>
+		<job:address>Lisboa</job:address>
+		<job:category>Arquitetura</job:category>
+            </job-list-item>
+                    <job-list-item>
+                <title>ACCOUNT COMERCIAL (M/F)</title>
+                <link>https://cargadetrabalhos.pt/ofertas/account-comercial-m-f-2/</link>
+                <pubDate> 19 Nov 2026 10:47:45 +0000</pubDate>
+                <company><![CDATA[Animagest]]></company>
+                <company-link><![CDATA[https://cargadetrabalhos.pt/empresas/eventit/]]></company-link>
+                <job_type><![CDATA[Full Time]></job_type><job_address><![CDATA[Almada]></job_address><job_category><![CDATA[Comercial]></job_category>                                    <description><![CDATA[A Animagest – Consultoria e Gestão de Animação, Lda. pretende reforçar a sua equipa, através da contratação de um(a) profissional para a área de Account / Eventos, para as suas instalações em Almada. Procuramos alguém dinâmico, criativo e com espírito comercial, que goste de trabalhar na área dos eventos, de desenvolver relações com clientes e de acompanhar projetos do início]]></description>
+                                                		<job:company>Animagest</job:company>
+		<job:type>Full Time</job:type>
+		<job:address>Almada</job:address>
+		<job:category>Comercial</job:category>
+            </job-list-item>
+                    <job-list-item>
+                <title>Project Manager</title>
+                <link>https://cargadetrabalhos.pt/ofertas/project-manager-5/</link>
+                <pubDate> 18 Nov 2026 17:57:33 +0000</pubDate>
+                <company><![CDATA[wTVision]]></company>
+                <company-link><![CDATA[https://cargadetrabalhos.pt/empresas/wtvision/]]></company-link>
+                <job_type><![CDATA[Full Time]></job_type><job_address><![CDATA[Lisboa]></job_address><job_closing><![CDATA[ 27 de Novembro, 2026]]></job_closing><job_category><![CDATA[Audiovisual,Eventos,Multimedia,Produção]></job_category>                                    <description><![CDATA[At wTVision, we are changing the way people watch TV. From small one-time broadcasts to some of the most important competitions on the planet, we take part in thousands of broadcasts every year, always aiming to create a better experience through technology, innovation, and creativity. wTVision creates integrated broadcasting solutions based on software development, design, live operations, and human resources]]></description>
+                                                		<job:company>wTVision</job:company>
+		<job:type>Full Time</job:type>
+		<job:address>Lisboa</job:address>
+		<job:closing>27 de Novembro, 2026</job:closing>
+		<job:category>Audiovisual,Eventos,Multimedia,Produção</job:category>
+            </job-list-item>
+                    <job-list-item>
+                <title>Parceiro/a de trabalho para desenvolver um negócio de IA</title>
+                <link>https://cargadetrabalhos.pt/ofertas/parceiro-a-de-trabalho-para-desenvolver-um-negocio-de-ia/</link>
+                <pubDate> 18 Nov 2026 14:22:57 +0000</pubDate>
+                <company><![CDATA[SimplesIA]]></company>
+                <company-link><![CDATA[https://cargadetrabalhos.pt/empresas/simplesia/]]></company-link>
+                <job_type><![CDATA[Híbrido]></job_type><job_address><![CDATA[Lisboa]></job_address><job_closing><![CDATA[ 25 de Novembro, 2026]]></job_closing><job_category><![CDATA[Outra]></job_category>                                    <description><![CDATA[Tenho uma carteira de clientes para implementar soluções de inteligência artificial e procuro alguém que queira construir comigo e ajudar a dar resposta a essas oportunidades. Não é uma oferta de emprego, nem existe salário. Procuro uma parceria para partilhar o trabalho, as ideias, os ganhos, as despesas e os riscos, com responsabilidades acordadas de forma transparente. Valorizo sobretudo experiência]]></description>
+                                                		<job:company>SimplesIA</job:company>
+		<job:type>Híbrido</job:type>
+		<job:address>Lisboa</job:address>
+		<job:closing>25 de Novembro, 2026</job:closing>
+		<job:category>Outra</job:category>
+            </job-list-item>
+                    <job-list-item>
+                <title>Jornalista Freelancer</title>
+                <link>https://cargadetrabalhos.pt/ofertas/jornalista-freelancer/</link>
+                <pubDate> 18 Nov 2026 09:16:44 +0000</pubDate>
+                <company><![CDATA[Grupo Jota]]></company>
+                <company-link><![CDATA[https://cargadetrabalhos.pt/empresas/grupo-jota/]]></company-link>
+                <job_type><![CDATA[Freelancer]></job_type><job_address><![CDATA[Lisboa]></job_address><job_category><![CDATA[Comunicação,Jornalismo]></job_category>                                    <description><![CDATA[Descrição da empresa: O site MultiDesportos é uma iniciativa dedicada à cobertura jornalística de desporto com foco em informação de qualidade e conteúdo aprofundado. A empresa procura oferecer notícias atualizadas análises detalhadas e materiais exclusivos para pessoas interessadas em diferentes modalidades desportivas. O nosso foco é a presença online. Valorizamos profissionais autônomos com visão crítica, interesse genuíno por desporto e]]></description>
+                                                		<job:company>Grupo Jota</job:company>
+		<job:type>Freelancer</job:type>
+		<job:address>Lisboa</job:address>
+		<job:category>Comunicação,Jornalismo</job:category>
+            </job-list-item>
+                    <job-list-item>
+                <title>Videógrafo Júnior</title>
+                <link>https://cargadetrabalhos.pt/ofertas/videografo-junior/</link>
+                <pubDate> 17 Nov 2026 22:15:48 +0000</pubDate>
+                <company><![CDATA[Razão Automóvel]]></company>
+                <company-link><![CDATA[https://cargadetrabalhos.pt/empresas/razao-automovel/]]></company-link>
+                <job_type><![CDATA[Full Time]></job_type><job_address><![CDATA[Seixal]></job_address><job_closing><![CDATA[ 6 de Dezembro, 2026]]></job_closing><job_category><![CDATA[Audiovisual,Multimedia,Produção]></job_category>                                    <description><![CDATA[A Razão Automóvel está à procura de um Videógrafo para reforçar a equipa de Audiovisual, com experiência nas diferentes fases de produção de conteúdos audiovisuais – da pré-produção à captação e pós-produção. O audiovisual é uma área central no trabalho da Razão Automóvel e tem sido reconhecido internacionalmente nos International Motor Film Awards (IMFA), com cinco nomeações consecutivas na categoria]]></description>
+                                                		<job:company>Razão Automóvel</job:company>
+		<job:type>Full Time</job:type>
+		<job:address>Seixal</job:address>
+		<job:closing>6 de Dezembro, 2026</job:closing>
+		<job:category>Audiovisual,Multimedia,Produção</job:category>
+            </job-list-item>
+                    <job-list-item>
+                <title>A 2800Print está a recrutar — Designer Gráfico e Industrial</title>
+                <link>https://cargadetrabalhos.pt/ofertas/a-2800print-esta-a-recrutar-designer-grafico-e-industrial/</link>
+                <pubDate> 17 Nov 2026 16:20:34 +0000</pubDate>
+                <company><![CDATA[2800Print]]></company>
+                <company-link><![CDATA[https://cargadetrabalhos.pt/empresas/2800print/]]></company-link>
+                <job_type><![CDATA[Full Time]></job_type><job_address><![CDATA[Almada]></job_address><job_category><![CDATA[Arte-final | Paginação,Criativos,Design,Ilustração,Produção]></job_category>                                    <description><![CDATA[A 2800Print está a recrutar — Designer Gráfico e Industrial Procuramos um profissional com experiência comprovada em design gráfico e industrial para integrar a nossa equipa em Almada. Se tens criatividade, rigor técnico e capacidade para transformar ideias em soluções prontas para produção, queremos conhecer o teu trabalho. Principais funções Desenvolver projetos de design gráfico e de produto. Criar soluções]]></description>
+                                                		<job:company>2800Print</job:company>
+		<job:type>Full Time</job:type>
+		<job:address>Almada</job:address>
+		<job:category>Arte-final | Paginação,Criativos,Design,Ilustração,Produção</job:category>
+            </job-list-item>
+    </channel>
+</rss>

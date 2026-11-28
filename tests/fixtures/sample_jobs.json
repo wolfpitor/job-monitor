@@ -1,0 +1,543 @@
+{
+ "by_city": {
+  "budapest": [
+   {
+    "title": "Trade Marketing Specialist (FMCG)",
+    "company": "Randstad Hungary",
+    "link": "https://www.linkedin.com/jobs/view/4491302086",
+    "button": "View on LinkedIn",
+    "industry": "Manufacturing",
+    "tier": "specialist",
+    "years": 2,
+    "priority": null,
+    "on_list": null,
+    "requirements": [
+     "1–3 years in marketing, sales or communications",
+     "Degree in business or marketing",
+     "Confident with Excel and PowerPoint"
+    ],
+    "languages": [
+     "hungarian"
+    ],
+    "other_languages": [],
+    "posted_label": "Posted yesterday",
+    "location": "Budapest, Hungary",
+    "source": "LinkedIn",
+    "also": [],
+    "block": "core",
+    "uid": "LinkedIn:4491302086",
+    "score": 7.0,
+    "company_info": "Recruiter, client: FMCG company",
+    "role": [
+     "Plan trade promotions with key account managers",
+     "Run in-store visibility and POS for FMCG brands",
+     "Track sell-out and campaign results"
+    ]
+   },
+   {
+    "title": "Communication Specialist",
+    "company": "Red Bull",
+    "link": "https://www.linkedin.com/jobs/view/4483039053",
+    "button": "View on LinkedIn",
+    "industry": "fmcg",
+    "tier": "specialist",
+    "years": 1,
+    "priority": "A",
+    "on_list": true,
+    "requirements": [
+     "1–3 years in marketing, sales or communications",
+     "Degree in business or marketing",
+     "Confident with Excel and PowerPoint"
+    ],
+    "languages": [
+     "english",
+     "hungarian"
+    ],
+    "other_languages": [],
+    "posted_label": "Posted today 13:45",
+    "location": "Budapest, Hungary",
+    "source": "LinkedIn",
+    "also": [],
+    "block": "core",
+    "uid": "LinkedIn:4483039053",
+    "score": 18.0,
+    "company_info": "Energy drinks, sport and events marketing",
+    "role": [
+     "Turn local sports and culture projects into stories",
+     "Run press and social communication plans",
+     "Work with brand and event teams"
+    ]
+   },
+   {
+    "title": "Junior Account Manager",
+    "company": "Byborg Enterprises",
+    "link": "https://jobs.eu.lever.co/byborgenterprises/8a81971e-0bd4-4071-a980-c43e142f0ba9?lever-source=Indeed",
+    "button": "Apply on company site",
+    "industry": "sport",
+    "tier": "entry",
+    "years": null,
+    "priority": null,
+    "on_list": null,
+    "requirements": [
+     "1–3 years in marketing, sales or communications",
+     "Degree in business or marketing",
+     "Confident with Excel and PowerPoint"
+    ],
+    "languages": [
+     "english"
+    ],
+    "other_languages": [],
+    "posted_label": "Posted today",
+    "location": "Budapest, PE, Hungary",
+    "source": "Indeed",
+    "also": [
+     {
+      "source": "Indeed",
+      "url": "https://hu.indeed.com/viewjob?jk=8214250f987d4446"
+     },
+     {
+      "source": "LinkedIn",
+      "url": "https://www.linkedin.com/jobs/view/4492021954",
+      "uid": "LinkedIn:4492021954"
+     }
+    ],
+    "block": "core",
+    "uid": "Indeed:8214250f987d4446",
+    "score": 9.0,
+    "company_info": "Online entertainment group",
+    "role": [
+     "Coordinate events from brief to on-site delivery",
+     "Manage suppliers, budgets and timelines",
+     "Report results to the client"
+    ]
+   }
+  ],
+  "munich": [
+   {
+    "title": "(Junior) Campaign Manager (m/w/d)",
+    "company": "TEAM LEWIS",
+    "link": "https://www.linkedin.com/jobs/view/4483857753",
+    "button": "View on LinkedIn",
+    "industry": "agency",
+    "tier": "entry",
+    "years": null,
+    "priority": "C",
+    "on_list": true,
+    "requirements": [
+     "1–3 years in marketing, sales or communications",
+     "Degree in business or marketing",
+     "Confident with Excel and PowerPoint"
+    ],
+    "languages": [
+     "english",
+     "german"
+    ],
+    "other_languages": [],
+    "posted_label": "Posted yesterday",
+    "location": "Munich, Bavaria, Germany",
+    "source": "LinkedIn",
+    "also": [],
+    "block": "core",
+    "uid": "LinkedIn:4483857753",
+    "score": 10.0,
+    "company_info": "International PR and marketing agency",
+    "role": [
+     "Coordinate events from brief to on-site delivery",
+     "Manage suppliers, budgets and timelines",
+     "Report results to the client"
+    ]
+   }
+  ],
+  "madrid": [
+   {
+    "title": "Trade Marketing Specialist - LSR/QSR",
+    "company": "Red Bull",
+    "link": "https://www.linkedin.com/jobs/view/4475598266",
+    "button": "View on LinkedIn",
+    "industry": "fmcg",
+    "tier": "specialist",
+    "years": null,
+    "priority": "A",
+    "on_list": true,
+    "requirements": [
+     "1–3 years in marketing, sales or communications",
+     "Degree in business or marketing",
+     "Confident with Excel and PowerPoint"
+    ],
+    "languages": [
+     "english"
+    ],
+    "other_languages": [],
+    "posted_label": "Posted yesterday",
+    "location": "Madrid, Community of Madrid, Spain",
+    "source": "LinkedIn",
+    "also": [],
+    "block": "core",
+    "uid": "LinkedIn:4475598266",
+    "score": 18.0,
+    "company_info": "Energy drinks, sport and events marketing",
+    "role": [
+     "Plan trade promotions with key account managers",
+     "Run in-store visibility and POS for FMCG brands",
+     "Track sell-out and campaign results"
+    ]
+   },
+   {
+    "title": "Global Event Producer",
+    "company": "Fever",
+    "link": "https://www.linkedin.com/jobs/view/4482200830",
+    "button": "View on LinkedIn",
+    "industry": "startup",
+    "tier": "specialist",
+    "years": null,
+    "priority": "A",
+    "on_list": true,
+    "requirements": [
+     "1–3 years in marketing, sales or communications",
+     "Degree in business or marketing",
+     "Confident with Excel and PowerPoint"
+    ],
+    "languages": [
+     "english"
+    ],
+    "other_languages": [],
+    "posted_label": "Posted yesterday",
+    "location": "Madrid, Community of Madrid, Spain",
+    "source": "LinkedIn",
+    "also": [],
+    "block": "core",
+    "uid": "LinkedIn:4482200830",
+    "score": 14.0,
+    "company_info": "Live-entertainment discovery platform",
+    "role": [
+     "Coordinate events from brief to on-site delivery",
+     "Manage suppliers, budgets and timelines",
+     "Report results to the client"
+    ]
+   }
+  ],
+  "lisbon": [
+   {
+    "title": "Sales and Marketing Coordinator",
+    "company": "Hard Rock Cafe Lisbon Portugal",
+    "link": "https://seminolehardrock.wd503.myworkdayjobs.com/seminolehardrockcareers/job/Hard-Rock-Cafe-Lisbon-Portugal/Sales-and-Marketing-Coordinator_R532",
+    "button": "Apply on company site",
+    "industry": "other",
+    "tier": "specialist",
+    "years": null,
+    "priority": null,
+    "on_list": null,
+    "requirements": [
+     "1–3 years in marketing, sales or communications",
+     "Degree in business or marketing",
+     "Confident with Excel and PowerPoint"
+    ],
+    "languages": [
+     "english"
+    ],
+    "other_languages": [],
+    "posted_label": "Posted yesterday",
+    "location": "Lisboa, P11, Portugal",
+    "source": "Indeed",
+    "also": [
+     {
+      "source": "Indeed",
+      "url": "https://pt.indeed.com/viewjob?jk=db42bf063485ee17"
+     }
+    ],
+    "block": "core",
+    "uid": "Indeed:db42bf063485ee17",
+    "score": 7.0,
+    "company_info": "Restaurant and music venue brand",
+    "role": [
+     "Coordinate events from brief to on-site delivery",
+     "Manage suppliers, budgets and timelines",
+     "Report results to the client"
+    ]
+   },
+   {
+    "title": "Técnico de Comunicação e Marketing (M/F) - Sintra",
+    "company": "Eurofirms, people first",
+    "link": "https://www.net-empregos.com/16313094/tecnico-de-comunicacao-e-marketing-m-f-sintra/",
+    "button": "View on net-empregos.com",
+    "industry": "other",
+    "tier": "specialist",
+    "years": null,
+    "priority": null,
+    "on_list": null,
+    "requirements": [
+     "1–3 years in marketing, sales or communications",
+     "Degree in business or marketing",
+     "Confident with Excel and PowerPoint"
+    ],
+    "languages": [
+     "portuguese"
+    ],
+    "other_languages": [
+     "portuguese"
+    ],
+    "posted_label": "Posted today",
+    "location": "Lisboa",
+    "source": "net-empregos.com",
+    "also": [],
+    "block": "language",
+    "uid": "net-empregos.com:16313094",
+    "score": 7.0,
+    "company_info": "",
+    "role": [
+     "Coordinate events from brief to on-site delivery",
+     "Manage suppliers, budgets and timelines",
+     "Report results to the client"
+    ]
+   },
+   {
+    "title": "Promotion and Event Coordinator",
+    "company": "Scania",
+    "link": "https://jobs.scania.com/job/Lisboa-Promotion-and-Event-Coordinator-2625-253-V/1458384233/",
+    "button": "Apply on company site",
+    "industry": "other",
+    "tier": "specialist",
+    "years": null,
+    "priority": null,
+    "on_list": null,
+    "requirements": [
+     "1–3 years in marketing, sales or communications",
+     "Degree in business or marketing",
+     "Confident with Excel and PowerPoint"
+    ],
+    "languages": [
+     "english"
+    ],
+    "other_languages": [],
+    "posted_label": "Posted yesterday",
+    "location": "Lisboa, P11, Portugal",
+    "source": "Indeed",
+    "also": [
+     {
+      "source": "Indeed",
+      "url": "https://pt.indeed.com/viewjob?jk=34d5b402ba086086"
+     }
+    ],
+    "block": "core",
+    "uid": "Indeed:34d5b402ba086086",
+    "score": 7.0,
+    "company_info": "Trucks and buses manufacturer",
+    "role": [
+     "Coordinate events from brief to on-site delivery",
+     "Manage suppliers, budgets and timelines",
+     "Report results to the client"
+    ]
+   }
+  ],
+  "amsterdam": [
+   {
+    "title": "Microsoft Marketing Coordinator: Events (Dutch)",
+    "company": "WPP Enterprise Solutions",
+    "link": "https://www.linkedin.com/jobs/view/4492037705",
+    "button": "View on LinkedIn",
+    "industry": "agency",
+    "tier": "specialist",
+    "years": null,
+    "priority": "B",
+    "on_list": true,
+    "requirements": [
+     "1–3 years in marketing, sales or communications",
+     "Degree in business or marketing",
+     "Confident with Excel and PowerPoint"
+    ],
+    "languages": [
+     "english"
+    ],
+    "other_languages": [],
+    "posted_label": "Posted yesterday",
+    "location": "Amsterdam, North Holland, Netherlands",
+    "source": "LinkedIn",
+    "also": [],
+    "block": "core",
+    "uid": "LinkedIn:4492037705",
+    "score": 13.0,
+    "company_info": "WPP agency, Microsoft account",
+    "role": [
+     "Coordinate events from brief to on-site delivery",
+     "Manage suppliers, budgets and timelines",
+     "Report results to the client"
+    ]
+   },
+   {
+    "title": "Account Executive",
+    "company": "Red Gate",
+    "link": "https://www.arbeitnow.nl/jobs/companies/red-gate/account-executive-amsterdam-336577",
+    "button": "View on Arbeitnow",
+    "industry": "other",
+    "tier": "specialist",
+    "years": null,
+    "priority": null,
+    "on_list": null,
+    "requirements": [
+     "1–3 years in marketing, sales or communications",
+     "Degree in business or marketing",
+     "Confident with Excel and PowerPoint"
+    ],
+    "languages": [
+     "english"
+    ],
+    "other_languages": [],
+    "posted_label": "Posted today 16:40",
+    "location": "Amsterdam",
+    "source": "Arbeitnow",
+    "also": [],
+    "block": "core",
+    "uid": "Arbeitnow:account-executive-amsterdam-336577",
+    "score": 7.0,
+    "company_info": "",
+    "role": [
+     "Coordinate events from brief to on-site delivery",
+     "Manage suppliers, budgets and timelines",
+     "Report results to the client"
+    ]
+   }
+  ],
+  "vienna": [
+   {
+    "title": "Marketing Assistenz (m/w/d), Vollzeit, ab sofort",
+    "company": "Kelly Snacks",
+    "link": "https://www.linkedin.com/jobs/view/4479396297",
+    "button": "View on LinkedIn",
+    "industry": "fmcg",
+    "tier": "specialist",
+    "years": null,
+    "priority": null,
+    "on_list": null,
+    "requirements": [
+     "1–3 years in marketing, sales or communications",
+     "Degree in business or marketing",
+     "Confident with Excel and PowerPoint"
+    ],
+    "languages": [
+     "english"
+    ],
+    "other_languages": [],
+    "posted_label": "Posted yesterday",
+    "location": "Vienna, Austria",
+    "source": "LinkedIn",
+    "also": [],
+    "block": "core",
+    "uid": "LinkedIn:4479396297",
+    "score": 12.0,
+    "company_info": "",
+    "role": [
+     "Coordinate events from brief to on-site delivery",
+     "Manage suppliers, budgets and timelines",
+     "Report results to the client"
+    ]
+   },
+   {
+    "title": "Sales Representative Wien/NÖ/Bgld. - (w/m/d)",
+    "company": "Nestlé Nespresso SA",
+    "link": "https://www.linkedin.com/jobs/view/4492231809",
+    "button": "View on LinkedIn",
+    "industry": "fmcg",
+    "tier": "specialist",
+    "years": null,
+    "priority": "B",
+    "on_list": true,
+    "requirements": [
+     "1–3 years in marketing, sales or communications",
+     "Degree in business or marketing",
+     "Confident with Excel and PowerPoint"
+    ],
+    "languages": [
+     "english"
+    ],
+    "other_languages": [],
+    "posted_label": "Posted today 01:45",
+    "location": "Vienna, Austria",
+    "source": "LinkedIn",
+    "also": [],
+    "block": "core",
+    "uid": "LinkedIn:4492231809",
+    "score": 16.0,
+    "company_info": "",
+    "role": [
+     "Coordinate events from brief to on-site delivery",
+     "Manage suppliers, budgets and timelines",
+     "Report results to the client"
+    ]
+   },
+   {
+    "title": "Mitarbeiter*in in der Unternehmenskommunikation - Schwerpunkt Social Media",
+    "company": "FH Campus Wien",
+    "link": "https://hcw.ac.at/karriere/Mitarbeiterin-in-der-Unternehmenskommunikation-Schwerpunkt-de-j1486.html?sid=be8c69b40f0ed429f8ca543a4e3559c8",
+    "button": "Apply on company site",
+    "industry": "other",
+    "tier": "specialist",
+    "years": null,
+    "priority": null,
+    "on_list": null,
+    "requirements": [
+     "1–3 years in marketing, sales or communications",
+     "Degree in business or marketing",
+     "Confident with Excel and PowerPoint"
+    ],
+    "languages": [
+     "english",
+     "german"
+    ],
+    "other_languages": [],
+    "posted_label": "Posted yesterday",
+    "location": "Wien, W, Austria",
+    "source": "Indeed",
+    "also": [
+     {
+      "source": "Indeed",
+      "url": "https://at.indeed.com/viewjob?jk=bbf3b0b5f06a64dd"
+     }
+    ],
+    "block": "core",
+    "uid": "Indeed:bbf3b0b5f06a64dd",
+    "score": 7.0,
+    "company_info": "",
+    "role": [
+     "Coordinate events from brief to on-site delivery",
+     "Manage suppliers, budgets and timelines",
+     "Report results to the client"
+    ]
+   }
+  ]
+ },
+ "stats": {
+  "sources": [
+   {
+    "name": "LinkedIn",
+    "read": 2739,
+    "in_cities": 2470,
+    "shown": 6,
+    "error": ""
+   },
+   {
+    "name": "Indeed",
+    "read": 1097,
+    "in_cities": 833,
+    "shown": 4,
+    "error": ""
+   },
+   {
+    "name": "profession.hu",
+    "read": 200,
+    "in_cities": 192,
+    "shown": 2,
+    "error": ""
+   },
+   {
+    "name": "Company career sites",
+    "read": 1529,
+    "in_cities": 900,
+    "shown": 3,
+    "error": ""
+   }
+  ],
+  "notes": [
+   "Sample data for the test email: real job titles from an earlier run, bullets written by hand."
+  ]
+ }
+}

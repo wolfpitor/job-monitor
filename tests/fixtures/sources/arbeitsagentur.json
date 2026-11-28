@@ -1,0 +1,147 @@
+{
+ "ergebnisliste": [
+  {
+   "stellenangebotsart": "ARBEIT",
+   "stellenangebotsTitel": "Marketing CRM Manager (m/w/d)",
+   "weitereBerufe": [
+    "Marketing-Automation-Manager (m/w/d)"
+   ],
+   "eintrittszeitraum": {
+    "von": "2026-11-18"
+   },
+   "verguetungsangabe": "KEINE_ANGABEN",
+   "vertragsdauer": "KEINE_ANGABE",
+   "stellenlokationen": [
+    {
+     "adresse": {
+      "strasse": "Taunusstr.",
+      "hausnummer": "19",
+      "plz": "80807",
+      "ort": "München",
+      "region": "BAYERN",
+      "land": "DEUTSCHLAND"
+     },
+     "breite": 48.1896456,
+     "laenge": 11.5768366
+    }
+   ],
+   "homeofficemoeglich": true,
+   "homeofficetyp": "NACH_VEREINBARUNG",
+   "veroeffentlichungszeitraum": {
+    "von": "2026-11-18"
+   },
+   "datumErsteVeroeffentlichung": "2026-11-18",
+   "aenderungsdatum": "2026-11-18T16:23:39.541",
+   "hauptberuf": "CRM-Manager/in",
+   "firma": "DR.SCHNELL GmbH & Co. KGaA",
+   "arbeitgeberKundennummerHash": "itWyodpfVRvq04OfjcqInifVc4HNRAz6R1CDcw_UoXM=",
+   "referenznummer": "10001-1004036264-S",
+   "entfernung": 5,
+   "alleBerufe": [
+    "Marketing-Automation-Manager (m/w/d)",
+    "CRM-Manager/in"
+   ]
+  },
+  {
+   "stellenangebotsart": "ARBEIT",
+   "stellenangebotsTitel": "Marketing Data Scientist (w/m/d)",
+   "quereinstiegGeeignet": false,
+   "arbeitszeitSchichtNachtWochenende": false,
+   "arbeitszeitTeilzeitAbend": false,
+   "arbeitszeitTeilzeitNachmittag": false,
+   "arbeitszeitTeilzeitVormittag": false,
+   "arbeitszeitTeilzeitFlexibel": false,
+   "arbeitszeitVollzeit": false,
+   "eintrittszeitraum": {
+    "von": "2026-12-01"
+   },
+   "verguetungsangabe": "KEINE_ANGABEN",
+   "vertragsdauer": "UNBEFRISTET",
+   "istGeringfuegigeBeschaeftigung": false,
+   "stellenlokationen": [
+    {
+     "adresse": {
+      "plz": "80636",
+      "ort": "München",
+      "region": "BAYERN",
+      "land": "DEUTSCHLAND"
+     },
+     "breite": 48.1508084,
+     "laenge": 11.5441417
+    }
+   ],
+   "homeofficemoeglich": false,
+   "chiffrenummer": "2725_Munich",
+   "veroeffentlichungszeitraum": {
+    "von": "2026-11-18"
+   },
+   "datumErsteVeroeffentlichung": "2026-11-18",
+   "aenderungsdatum": "2026-11-18T16:29:48.278",
+   "hauptberuf": "Onlinemarketing-Manager/in",
+   "firma": "PricewaterhouseCoopers GmbH WPG",
+   "arbeitgeberKundennummerHash": "zPih6G8KyiE8D4KBAxgK2zg2TvD0PwllAJbMmNxUD_U=",
+   "referenznummer": "18989-984549348-S",
+   "entfernung": 2,
+   "alleBerufe": [
+    "Onlinemarketing-Manager/in"
+   ]
+  },
+  {
+   "stellenangebotsart": "ARBEIT",
+   "stellenangebotsTitel": "Influencer Marketing Manager (m/w/d)",
+   "quereinstiegGeeignet": false,
+   "arbeitszeitSchichtNachtWochenende": false,
+   "arbeitszeitTeilzeitAbend": false,
+   "arbeitszeitTeilzeitNachmittag": false,
+   "arbeitszeitTeilzeitVormittag": false,
+   "arbeitszeitTeilzeitFlexibel": false,
+   "arbeitszeitVollzeit": true,
+   "eintrittszeitraum": {
+    "von": "2026-11-18"
+   },
+   "verguetungsangabe": "KEINE_ANGABEN",
+   "vertragsdauer": "UNBEFRISTET",
+   "istGeringfuegigeBeschaeftigung": false,
+   "stellenlokationen": [
+    {
+     "adresse": {
+      "plz": "85774",
+      "ort": "Unterföhring",
+      "region": "BAYERN",
+      "land": "DEUTSCHLAND"
+     },
+     "breite": 48.1892138,
+     "laenge": 11.6548397
+    }
+   ],
+   "homeofficemoeglich": false,
+   "chiffrenummer": "2818665",
+   "veroeffentlichungszeitraum": {
+    "von": "2026-11-18"
+   },
+   "datumErsteVeroeffentlichung": "2026-11-18",
+   "aenderungsdatum": "2026-11-18T17:12:55.152",
+   "externeURL": "https://www.jobexport.de/job/5301498.html?exp=81&cid=dc87576b-bac6-445e-b4d9-7f253bbb86e4",
+   "hauptberuf": "Influencer-Marketing-Manager/in",
+   "firma": "ASAMBEAUTY",
+   "referenznummer": "13635-dc87576b_JB5301498-S",
+   "entfernung": 8,
+   "alleBerufe": [
+    "Influencer-Marketing-Manager/in"
+   ]
+  }
+ ],
+ "maxErgebnisse": 44,
+ "page": 1,
+ "size": 3,
+ "woOutput": {
+  "bereinigterOrt": "München",
+  "suchmodus": "UMKREISSUCHE",
+  "koordinaten": [
+   {
+    "lat": 48.1476759,
+    "lon": 11.5695622
+   }
+  ]
+ }
+}

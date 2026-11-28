@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Hand-made sample in the documented Teamtailor {url}/jobs.rss format; not captured live. -->
+<rss version="2.0" xmlns:tt="https://teamtailor.com/locations">
+  <channel>
+    <title>Example Careers</title>
+    <link>https://example.teamtailor.com</link>
+    <item>
+      <title>Marketing Specialist</title>
+      <description><![CDATA[<p>Own our <strong>social media</strong> calendar.</p><ul><li>Content</li><li>Influencers</li></ul>]]></description>
+      <pubDate>Wed, 18 Nov 2026 10:12:00 +0100</pubDate>
+      <link>https://example.teamtailor.com/jobs/4567890-marketing-specialist</link>
+      <guid>https://example.teamtailor.com/jobs/4567890-marketing-specialist</guid>
+      <remoteStatus>hybrid</remoteStatus>
+      <tt:department>Marketing</tt:department>
+      <tt:locations>
+        <tt:location><tt:name>Lisbon office</tt:name><tt:address>Av. da Liberdade 1</tt:address><tt:zip>1250-096</tt:zip><tt:city>Lisboa</tt:city><tt:country>Portugal</tt:country></tt:location>
+      </tt:locations>
+    </item>
+    <item>
+      <title>Sales Executive</title>
+      <description><![CDATA[<p>Sell in Sweden.</p>]]></description>
+      <pubDate>Tue, 17 Nov 2026 09:00:00 +0100</pubDate>
+      <link>https://example.teamtailor.com/jobs/4567891-sales-executive</link>
+      <guid>https://example.teamtailor.com/jobs/4567891-sales-executive</guid>
+      <tt:locations>
+        <tt:location><tt:name>Stockholm</tt:name><tt:city>Stockholm</tt:city><tt:country>Sweden</tt:country></tt:location>
+      </tt:locations>
+    </item>
+  </channel>
+</rss>

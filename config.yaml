@@ -1,0 +1,381 @@
+# Job monitor settings. Edit on GitHub (pencil icon) and commit; the next run uses the new values.
+# Companies live in companies.yaml.
+
+# ---------------------------------------------------------------------------------------------------------------
+# Cities, in the order they appear in the email. "aliases" are place names (lower case) that count as that city,
+# including suburbs where many company offices sit. A job is kept only if its location matches one of them.
+cities:
+  - key: budapest
+    name: Budapest
+    country: HU
+    linkedin_location: Budapest, Hungary
+    indeed_country: Hungary
+    indeed_location: Budapest
+    aliases: [budapest, budaörs, budaors, törökbálint, torokbalint, budakeszi, "pest megye", "pest county"]
+  - key: munich
+    name: Munich
+    country: DE
+    linkedin_location: Munich, Bavaria, Germany
+    indeed_country: Germany
+    indeed_location: München
+    aliases: [münchen, munchen, muenchen, munich, aschheim, ismaning, unterföhring, unterfohring, garching,
+              unterschleißheim, unterschleissheim, oberschleißheim, grünwald, gruenwald, pullach, taufkirchen,
+              otterfing, oberhaching, unterhaching, feldkirchen, haar, planegg, martinsried, ottobrunn, neubiberg,
+              "kirchheim bei münchen", eching, hallbergmoos, starnberg, gräfelfing, germering, puchheim, dornach,
+              aschheim-dornach, freising, erding, "munich metropolitan area", "greater munich"]
+  - key: madrid
+    name: Madrid
+    country: ES
+    linkedin_location: Madrid, Community of Madrid, Spain
+    indeed_country: Spain
+    indeed_location: Madrid
+    aliases: [madrid, alcobendas, "pozuelo de alarcón", "pozuelo de alarcon", pozuelo, "las rozas",
+              "san sebastián de los reyes", "san sebastian de los reyes", "tres cantos", getafe, majadahonda,
+              "boadilla del monte", alcorcón, alcorcon, leganés, leganes, "comunidad de madrid", "community of madrid"]
+  - key: lisbon
+    name: Lisbon
+    country: PT
+    linkedin_location: Lisbon, Portugal
+    indeed_country: Portugal
+    indeed_location: Lisboa
+    aliases: [lisboa, lisbon, lisbonne, oeiras, amadora, cascais, sintra, loures, odivelas, almada, carnaxide,
+              "porto salvo", "linda-a-velha", "paço de arcos", "paco de arcos", "greater lisbon", "área metropolitana de lisboa"]
+  - key: amsterdam
+    name: Amsterdam
+    country: NL
+    linkedin_location: Amsterdam, North Holland, Netherlands
+    indeed_country: Netherlands
+    indeed_location: Amsterdam
+    aliases: [amsterdam, amstelveen, hoofddorp, haarlemmermeer, schiphol, "schiphol-rijk", hilversum, diemen,
+              zaandam, badhoevedorp, duivendrecht, "amsterdam area", "noord-holland", "north holland"]
+  - key: vienna
+    name: Vienna
+    country: AT
+    linkedin_location: Vienna, Vienna, Austria
+    indeed_country: Austria
+    indeed_location: Wien
+    aliases: [wien, vienna, vienne, schwechat, vösendorf, vosendorf, "wiener neudorf", "brunn am gebirge",
+              klosterneuburg, mödling, modling, "greater vienna"]
+
+# ---------------------------------------------------------------------------------------------------------------
+# Which jobs count. A job is kept when its TITLE matches one of "roles" (regular expressions, case-insensitive)
+# and none of "exclude_titles". "roles" always count; "weak_roles" (broad titles such as Account Manager or
+# Business Development) only count when the job is in one of your industries: the company is on your list, or the
+# company / LinkedIn industry / description points to beauty, FMCG, luxury, fashion, sport, retail or a marketing,
+# PR or event agency. For companies on your list a match in the description is enough.
+roles:
+  brand: ['\bbrand\b', 'márka', 'marken(?!recht)', '\bmarca\b']
+  marketing: ['marketing ?(?:specialist|associate|coordinator|executive|assistant|asszisztens|specialista|munkatárs|koordinátor|referent|officer|generalist|manager|menedzser|mitarbeiter|medewerker|trainee|coordinador|coordinadora|ejecutiv[oa]|técnic[oa]|tecnic[oa]|assistente|gestor|gestora|consultant)',
+              '(?:junior|jr\.?) marketing', 'marketing(?:assistenz|referent|manager|mitarbeiter|koordinator|spezialist)',
+              '(?:asistente|técnico|técnica|tecnico|coordinador|coordinadora|assistente|técnico|gestor|especialista|ejecutivo|ejecutiva) (?:de )?marketing',
+              'marketing asszisztens', 'marketing munkatárs', 'referent(?:in)? marketing', 'consumer marketing',
+              'trainee (?:marketing|vertrieb|sales)', '(?:marketing|sales|vertriebs?) trainee',
+              'mercadotecnia']
+  trade_shopper: ['\btrade\b', 'shopper', 'customer marketing', 'activation', 'aktivier', 'retail marketing',
+                  'channel marketing', 'merchandis', 'promotion', 'promóció', 'in-store', 'field marketing']
+  crm: ['\bcrm (?:specialist|manager|executive|coordinator|marketing|campaign|associate)', 'crm[- ]?(?:kampány|marketing)',
+        'retention', 'newsletter', 'loyalty', 'consumer engagement']
+  category: ['category', 'kategória', 'kategorie', 'categoría', 'categoria', 'sortiment']
+  pr_comms: ['\bpr\b', 'public relations', 'communication', 'kommunikáció', 'kommunikation', 'comunicación',
+             'comunicacion', 'comunicação', 'comunicacao', 'communicatie', '\\bpress\\b', 'sajtó', '\\bpresse', 'prensa',
+             'imprensa', 'influencer', 'relaciones públicas', 'relações públicas', 'media relations', 'pr-']
+  events: ['\bevent', 'rendezvény', 'veranstaltung', '\bevento', 'evenement', 'experiential', 'live[- ]marketing',
+           'live[- ]kommunikation', 'brand experience']
+  projects: ['junior project', 'project coordinator', 'project assistant', 'projektkoordinat', 'projektassist',
+             'junior projektmanager', 'projektmenedzser', 'projekt koordinátor']
+  partnerships: ['partnership', 'sponsor', 'szponzor', 'patrocin', 'kooperation', 'licensing']
+  media: ['media planner', 'media executive', 'media buyer', 'médiatervező', 'mediaplan']
+  agency_account: ['client service', 'client executive', '\bjunior account (?:executive|manager|coordinator)',
+                   'account (?:coordinator|assistant)', 'ejecutiv[oa] de cuentas', 'executiv[oa] de contas',
+                   'junior kundenberat', 'junior key account', 'key account executive',
+                   'junior kam\\b', 'junior kulcsügyfél', 'key account júnior', 'key account junior', 'kundenberater(?:in)? (?:agentur|werbung|pr)']
+weak_roles:
+  sales_kam: ['key account', 'account executive', 'kundenberat', '\bkam\b', 'kulcsügyfél', 'kulcs ügyfél', 'account manager', 'accountmanager',
+              'customer development', 'kundenbetreu', 'business development', 'commercial (?:associate|executive|trainee|specialist|manager)',
+              'sales (?:executive|representative|specialist|coordinator|trainee|manager|support)', 'vertrieb',
+              'außendienst', 'innendienst', 'értékesít', 'területi képviselő', 'kereskedelmi', 'cuentas clave',
+              'gestor de cliente', 'comercial', 'delegad[oa] comercial', 'vendas', 'sales\b']
+  marketing_other: ['marketing', 'marketeer', '\bmkt\b', 'e-?commerce', 'social media', 'content', 'digital']
+  entry_programmes: ['graduate', 'management trainee', 'trainee', 'berufseinsteiger', 'pályakezdő', 'young professional']
+
+# Titles with these words are never shown: too senior, internships, apprenticeships, and frequent false matches.
+exclude_titles:
+  - '\bsenior\b'
+  - '\bsr\.?\b'
+  - '\blead\b'
+  - '\bhead\b'
+  - 'director'
+  - 'direktor'
+  - 'directora'
+  - 'diretor'
+  - 'igazgató'
+  - '\bvezető'
+  - 'csoportvezető'
+  - 'leiter'
+  - 'leitung'
+  - '\bchief\b'
+  - '\bvp\b'
+  - 'vice president'
+  - '\bprincipal\b'
+  - '\bjefe\b'
+  - '\bjefa\b'
+  - 'gerente'
+  - '\bhoofd\b'
+  - 'teamleiter'
+  - 'team lead'
+  - 'intern\b'
+  - 'internship'
+  - 'praktik'
+  - 'werkstudent'
+  - 'working student'
+  - 'student assistant'
+  - 'studentische'
+  - '\bstudent'
+  - 'gyakornok'
+  - 'diákmunka'
+  - 'prácticas'
+  - 'practicas'
+  - 'becari'
+  - '\bbeca\b'
+  - 'estágio'
+  - 'estagio'
+  - 'estagiári'
+  - '\bstage\b'
+  - 'stagiair'
+  - 'ausbildung'
+  - 'azubi'
+  - 'duales studium'
+  - 'dual(?:er|es) student'
+  - 'abschlussarbeit'
+  - 'masterarbeit'
+  - 'bachelorarbeit'
+  - 'thesis'
+  - 'minijob'
+  - 'aushilfe'
+  - 'freelance'
+  - 'freelancer'
+  - 'software'
+  - 'engineer'
+  - 'developer'
+  - 'entwickler'
+  - 'fejlesztő'
+  - 'data scientist'
+  - 'pharma(?:ceutical)? sales'
+  - 'medical'
+  - 'clinical'
+  - 'nurse'
+  - 'driver'
+  - 'sofőr'
+  - 'fahrer'
+  - 'cashier'
+  - 'pénztáros'
+  - 'kassierer'
+  - 'eladó\b'
+  - 'store manager'
+  - 'filialleiter'
+  - 'üzletvezető'
+  - 'real estate'
+  - 'ingatlan'
+  - 'immobilien'
+  - 'insurance'
+  - 'biztosítás'
+  - 'versicherung'
+  - 'call center'
+  - 'telesales'
+  - 'teleseller'
+  - 'call-?centre'
+  - 'customer service'
+  - '\bit[- ](?:sales|b2b)'
+  - 'it b2b'
+  - 'saas'
+  - 'sicherheit'
+  - 'security'
+  - 'disponent'
+  - 'verkäufer'
+  - '\bshop\b'
+  - 'utazási'
+  - 'travel agent'
+  - 'kurier'
+  - 'recepció'
+  - 'receptionist'
+  - 'sales associate'
+  - 'sales advisor'
+  - 'sales consultant'
+  - '\bstore\b'
+  - 'boutique'
+  - 'dependient'
+  - 'vendedor'
+  - 'assistente de vendas'
+  - 'seasonal'
+  - 'bijbaan'
+  - 'apprentice'
+  - 'finanzvertrieb'
+  - 'telefonvertrieb'
+  - 'enterprise'
+  - 'named account'
+  - 'major account'
+  - 'mid[- ]market'
+  - '\bcloud\b'
+  - 'cyber'
+  - '\bseo\b'
+  - '\bsem\b'
+  - '\bppc\b'
+  - 'paid (?:social|search|media)'
+  - 'martech'
+  - 'marketing automation'
+  - 'marketing operations'
+  - 'demand gen'
+  - 'analyst'
+  - 'analytics'
+  - '\bdata\b'
+  - 'business intelligence'
+  - 'crm consultant'
+  - 'crm developer'
+  - 'copywriter'
+  - 'designer'
+  - '\bvideo'
+  - '\beditor\b'
+  - 'redakteur'
+  - 'webredaktion'
+  - 'hospitality'
+  - 'personaldisponent'
+  - 'accountant'
+  - 'accounts payable'
+  - 'accounting'
+  - 'buchhalt'
+  - 'afstudeer'
+  - 'oproep'
+  - 'betriebsservice'
+  - 'sales assistant'
+  - 'employer brand'
+  - 'product marketing'
+  - 'procurement'
+  - 'strategic account'
+  - 'distribution account'
+  - 'pre-?sales'
+  - '(?<!media )buyer'
+  - 'recepcion'
+  - '\btax\b'
+  - '\bhr\b'
+  - 'human resources'
+  - 'payroll'
+  - 'beauty advisor'
+  - 'facility'
+  - 'workplace'
+  - 'design sales'
+  - 'inkoper'
+  - 'inkoop'
+  - 'azafat'
+  - 'hostess'
+  - 'customer support'
+  - 'ügyfélszolgálat'
+  - 'kundenservice'
+
+# Seniority. Titles matching "entry" are entry level, "manager" are the stretch tier; everything else that passes the
+# title filter counts as specialist / associate (your core target). The LLM refines this from the description.
+seniority:
+  entry: ['junior', '\bjr\b', 'assistant', 'asszisztens', 'asistente', 'assistente', 'trainee', 'graduate',
+          'entry', 'berufseinsteiger', 'pályakezdő', 'young professional', 'coordinator junior']
+  manager: ['manager', 'menedzser', 'gestor', 'gestora', 'responsable', 'manag(?:er|ement) \(m/w/d\)']
+  max_years: 4          # descriptions asking for more years than this are left out
+  stretch_min_years: 3  # 3-4 years required: shown in the "stretch" block
+  show_manager_level: true
+
+# Languages you can work in. Jobs that clearly require another language go to that city's
+# "Local language required" block.
+languages: [hungarian, english, german]
+
+# ---------------------------------------------------------------------------------------------------------------
+# Sources. Set enabled: false to switch one off. Each has a time budget so one slow site cannot stall the run.
+sources:
+  linkedin:
+    enabled: true
+    budget_seconds: 2100
+    delay_seconds: [5.0, 9.0]          # LinkedIn refuses bursts from GitHub's servers: go slowly
+    backoff_seconds: [60, 120, 180, 240]   # pauses after a refusal before trying again
+    fetch_details: true      # open each matching job for its description (needed for the summary)
+    max_details: 200                 # when LinkedIn runs inside the main job
+    max_details_per_city: 60         # when it runs as parallel per-city jobs (GitHub)
+    budget_seconds_per_city: 1500
+    # Searches run in every city, most valuable first (cities take turns, so a refusal late in the run only
+    # costs the least important searches) ...
+    searches: ["marketing", "brand", "trade marketing", "key account", "communications", "event",
+               "account executive", "partnerships", "PR", "category", "business development", "sponsorship"]
+    # ... plus these local-language ones.
+    city_searches:
+      budapest: ["márka", "kommunikáció", "rendezvény", "értékesítés"]
+      munich: ["Vertrieb", "Kommunikation", "Kundenberater", "Trainee"]
+      madrid: ["comunicación", "eventos", "ejecutivo de cuentas"]
+      lisbon: ["comunicação", "eventos", "executivo de contas"]
+      amsterdam: ["communicatie", "accountmanager"]
+      vienna: ["Vertrieb", "Kommunikation", "Kundenberater", "Trainee"]
+  indeed:
+    enabled: true
+    budget_seconds: 600
+    results_per_search: 60
+    searches: ["marketing", "brand", "key account", "communications", "event", "sales", "account executive"]
+    city_searches:
+      budapest: ["márka", "kommunikáció", "rendezvényszervező", "értékesítő"]
+      munich: ["Vertrieb", "Kommunikation", "Referent"]
+      madrid: ["comunicación", "eventos", "comercial"]
+      lisbon: ["comunicação", "eventos", "comercial"]
+      amsterdam: ["communicatie"]
+      vienna: ["Vertrieb", "Kommunikation"]
+  profession_hu:
+    enabled: true
+    budget_seconds: 300
+    searches: ["marketing", "brand", "trade marketing", "key account", "kommunikáció", "PR", "rendezvény",
+               "márka", "értékesítés", "kategória", "partnership", "account"]
+  arbeitsagentur:
+    enabled: true
+    budget_seconds: 240
+    searches: ["Marketing", "Brand Manager", "Trade Marketing", "Key Account", "Vertrieb", "Kommunikation",
+               "Public Relations", "Event", "Kundenberater", "Sponsoring", "Category Manager", "Trainee Marketing"]
+  arbeitnow:
+    enabled: true
+    budget_seconds: 120
+    max_pages: 8
+  adzuna:              # needs ADZUNA_APP_ID / ADZUNA_APP_KEY secrets; skipped without them
+    enabled: true
+    budget_seconds: 240
+    searches: ["marketing", "brand", "key account", "communications", "event"]
+  boards:              # the smaller portals in sources/boards/ (each can be switched off by name)
+    enabled: true
+    budget_seconds: 600
+    disabled: []
+  ats:                 # company career sites (companies.yaml)
+    enabled: true
+    budget_seconds: 1200
+  page_watch:          # careers pages of companies without a job feed
+    enabled: true
+    budget_seconds: 600
+
+# A job counts as fresh if it was posted after the previous successful run (minus overlap). If runs were missed,
+# the window grows, but never beyond max_window_hours.
+freshness:
+  overlap_hours: 6
+  default_window_hours: 30
+  max_window_hours: 80
+
+email:
+  subject_prefix: "Jobs"
+  # Recipients come from the EMAIL_TO secret (comma separated). Without it, the email goes to GMAIL_ADDRESS.
+  recipients: []
+  attach_csv: true
+  max_per_city: 40          # jobs per city in the email (the CSV attachment has them all)
+  full_cards_per_city: 10   # the best ones get a full card, the rest a compact line (keeps the email under Gmail's size limit)
+
+llm:
+  enabled: true
+  # Free models, tried in this order; when one reaches its free limit the next one takes over. Jobs no model
+  # answers for still get bullets, taken straight from the posting text.
+  models: [gemini-flash-lite-latest, gemini-flash-latest, gemini-2.5-flash-lite, gemini-2.5-flash]
+  gemma_models: [gemma-3-27b-it]      # same GEMINI_API_KEY, much larger free daily allowance
+  discover_gemma: true                # also try newer Gemma models Google lists
+  github_models: [openai/gpt-4.1-mini, openai/gpt-4o-mini]   # free with the workflow's own GitHub token
+  batch_size: 10
+  pause_seconds: 4
+  budget_seconds: 1200
+
+dedupe:
+  remember_days: 90

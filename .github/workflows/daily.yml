@@ -1,0 +1,126 @@
+# Daily job report. Started every morning by cron-job.org (see README, "Daily start with cron-job.org"),
+# or by hand: Actions tab -> Daily job report -> Run workflow. There is no GitHub schedule on purpose:
+# GitHub's own schedule often starts hours late.
+name: Daily job report
+
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "daily = email what is new since the last email; preview = same, marked TEST, nothing saved; dry-run = no email (see the run-output artifact); test-email = sample email; backfill = jobs of the last N days, emailed and remembered; probe = check sources + detect company career systems (no email)"
+        type: choice
+        options: [daily, preview, dry-run, test-email, backfill, probe]
+        default: daily
+      days:
+        description: "backfill only: how many days back"
+        default: "3"
+      only:
+        description: "optional: run only these sources (config keys, comma separated, e.g. linkedin,indeed)"
+        default: ""
+
+permissions:
+  contents: write
+  models: read        # GitHub's free AI models: backup when Gemini's free limit is used up
+
+concurrency:
+  group: daily-jobs
+  cancel-in-progress: false
+
+jobs:
+  # LinkedIn refuses bursts from one server, so its searches run as six parallel jobs, one city each: every job
+  # gets its own machine and address. The main job below collects their results.
+  linkedin:
+    if: contains(fromJSON('["daily","preview","dry-run","backfill"]'), inputs.mode || 'daily') && (inputs.only == '' || inputs.only == null || contains(inputs.only, 'linkedin'))
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    strategy:
+      fail-fast: false
+      matrix:
+        city: [budapest, munich, madrid, lisbon, amsterdam, vienna]
+    env:
+      TZ: Europe/Budapest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: LinkedIn ${{ matrix.city }}
+        env:
+          MODE: ${{ inputs.mode || 'daily' }}
+          DAYS: ${{ inputs.days }}
+        run: |
+          extra=""
+          if [ "$MODE" = "backfill" ]; then extra="--backfill ${DAYS:-3}"; fi
+          python -m tools.linkedin_shard --city ${{ matrix.city }} $extra
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: linkedin-${{ matrix.city }}
+          path: out/linkedin/
+          retention-days: 2
+
+  run:
+    needs: linkedin
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    env:
+      GMAIL_ADDRESS: ${{ secrets.GMAIL_ADDRESS }}
+      GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+      EMAIL_TO: ${{ secrets.EMAIL_TO }}
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      ADZUNA_APP_ID: ${{ secrets.ADZUNA_APP_ID }}
+      ADZUNA_APP_KEY: ${{ secrets.ADZUNA_APP_KEY }}
+      GITHUB_MODELS_TOKEN: ${{ github.token }}
+      LINKEDIN_RESULTS: out/linkedin
+      TZ: Europe/Budapest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt pytest
+      - name: Collect the LinkedIn results
+        if: needs.linkedin.result != 'skipped'
+        uses: actions/download-artifact@v4
+        with:
+          pattern: linkedin-*
+          path: out/linkedin
+          merge-multiple: true
+      - name: Tests
+        run: python -m pytest -q
+      - name: Run
+        env:
+          MODE: ${{ inputs.mode || 'daily' }}
+          DAYS: ${{ inputs.days }}
+          ONLY: ${{ inputs.only }}
+        run: |
+          extra=""
+          if [ -n "$ONLY" ]; then extra="--only $ONLY"; fi
+          case "$MODE" in
+            daily)      python run.py $extra ;;
+            preview)    python run.py --preview $extra ;;
+            dry-run)    python run.py --dry-run $extra ;;
+            test-email) python run.py --test-email ;;
+            backfill)   python run.py --backfill "${DAYS:-3}" $extra ;;
+            probe)      python -m tools.probe ;;
+          esac
+      - name: Save what was emailed
+        if: success() && (inputs.mode == 'daily' || inputs.mode == 'backfill' || inputs.mode == '')
+        run: |
+          git config user.name "jobs-bot"
+          git config user.email "jobs-bot@users.noreply.github.com"
+          git add data/
+          if git diff --cached --quiet; then echo "nothing to save"; exit 0; fi
+          git commit -m "data: run $(date +%F)"
+          for i in 1 2 3; do git pull --rebase && git push && exit 0; sleep 5; done
+          exit 1
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: run-output
+          path: out/
+          retention-days: 7
