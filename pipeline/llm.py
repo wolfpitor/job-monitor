@@ -34,9 +34,17 @@ consumer startups.
 
 For every posting return an object with:
 - id: unchanged
-- relevance: 3 = squarely one of the target roles; 2 = close (adjacent marketing / sales / communications role);
-  1 = marketing-flavoured but a different field (performance/SEO/data/product marketing in tech, B2B tech sales,
-  pharma rep, retail shop floor); 0 = not a marketing / sales / communications / events role at all
+- relevance (be strict, most postings are not a fit):
+  3 = one of the target roles at a consumer brand, retailer, marketing / PR / event agency, sports organisation,
+      luxury, fashion or beauty company, or a consumer startup
+  2 = a target role at another consumer-facing company (media, entertainment, hospitality, travel, consumer apps),
+      or a close adjacent marketing / communications role in the preferred industries
+  1 = a target-like title but in B2B / industrial / IT / software / pharma / medical / finance / insurance /
+      real estate / logistics; or customer service, call centre, shop-floor sales, admin, health & safety, HR,
+      content moderation, data or performance-marketing roles
+  0 = not a marketing / sales / communications / events role at all
+- reason: when relevance is 0 or 1, max 8 words on why (e.g. "B2B forklift sales", "call-centre role");
+  otherwise ""
 - seniority, judged by the experience the posting asks for and the real scope of the job, NOT by the word "Senior"
   in the title (many "Senior Specialist / Senior Account Executive" roles ask 2-3 years): "internship", "entry"
   (0-1 years, junior, assistant, trainee, graduate), "specialist" (1-3 years), "manager" (3-5 years, or a real
@@ -71,6 +79,7 @@ SCHEMA = {
             "role": {"type": "ARRAY", "items": {"type": "STRING"}},
             "requirements": {"type": "ARRAY", "items": {"type": "STRING"}},
             "languages_required": {"type": "ARRAY", "items": {"type": "STRING"}},
+            "reason": {"type": "STRING"},
         },
         "required": ["id", "relevance", "seniority", "industry", "role", "requirements"],
     }}},

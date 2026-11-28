@@ -379,6 +379,7 @@ llm:
   github_models: [openai/gpt-4.1-mini, openai/gpt-4o-mini]   # free with the workflow's own GitHub token
   batch_size: 10
   pause_seconds: 4
+  min_relevance: 2      # AI fit score 0-3; lower ones go to the filtered-out CSV with the AI's reason
   budget_seconds: 1200
 
 dedupe:

@@ -337,8 +337,11 @@ def apply_ai(ctx: Context, jobs: list[Job], stats: dict, use_llm: bool) -> list[
         a = ai.get(k) or {}
         e = j.extra
         if a:
-            if int(a.get("relevance", 2)) <= 0:
-                drop(ctx, j, "AI: not a marketing, sales or communications role")
+            rel = int(a.get("relevance", 2))
+            if rel < int(cfg["llm"].get("min_relevance", 2)):
+                why = (a.get("reason") or "").strip()
+                drop(ctx, j, "AI: " + (why or ("not a marketing, sales or communications role" if rel <= 0
+                                               else "different field or a weaker fit")))
                 continue
             if a.get("seniority") == "internship":
                 drop(ctx, j, "AI: internship")
@@ -381,9 +384,7 @@ def apply_ai(ctx: Context, jobs: list[Job], stats: dict, use_llm: bool) -> list[
         e.setdefault("industry", filters.industry(j, None))
         e["languages"] = langs
         e["other_languages"] = filters.needs_other_language(langs, allowed)
-        if e.get("relevance", 2) <= 1 and not e.get("on_list"):
-            drop(ctx, j, "AI: marketing-flavoured but a different field")
-            continue
+
         if e.get("page_changed"):
             e["block"] = "core"
         elif e["other_languages"]:
