@@ -140,10 +140,13 @@ def seniority(job: Job, cfg: dict) -> tuple[str, int | None]:
         tier = "manager"
     else:
         tier = "specialist"
-    if years is not None and years >= cfg.get("stretch_min_years", 3) and tier != "manager":
+    if years is not None and years >= cfg.get("stretch_min_years", 3) and tier != "manager" \
+            and not (re.search(r"\bsenior\b|\bsr\.?\b|medior", title) and years <= 3):
         tier = "manager"
-    if tier == "manager" and years is not None and years <= 2:
-        tier = "specialist"          # "Manager" in the title, but asks for 0-2 years
+    if tier == "manager" and years is not None:
+        senior_word = re.search(r"\bsenior\b|\bsr\.?\b|medior", title)
+        if years <= 2 or (senior_word and years <= 3):
+            tier = "specialist"      # "Manager" / "Senior" in the title, but asks for only a few years
     return tier, years
 
 

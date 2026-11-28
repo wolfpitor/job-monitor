@@ -340,8 +340,12 @@ def apply_ai(ctx: Context, jobs: list[Job], stats: dict, use_llm: bool) -> list[
             if int(a.get("relevance", 2)) <= 0:
                 drop(ctx, j, "AI: not a marketing, sales or communications role")
                 continue
-            if a.get("seniority") in ("internship", "senior"):
-                drop(ctx, j, f"AI: {a['seniority']} level")
+            if a.get("seniority") == "internship":
+                drop(ctx, j, "AI: internship")
+                continue
+            if a.get("seniority") == "senior" and not (isinstance(a.get("years_min"), (int, float))
+                                                       and a["years_min"] <= sen.get("max_years", 4)):
+                drop(ctx, j, "AI: more than 5 years or a leadership role")
                 continue
             ym = a.get("years_min")
             if isinstance(ym, (int, float)) and ym > sen.get("max_years", 4):
@@ -349,8 +353,8 @@ def apply_ai(ctx: Context, jobs: list[Job], stats: dict, use_llm: bool) -> list[
                 continue
             if isinstance(ym, (int, float)) and e.get("years") is None:
                 e["years"] = int(ym)
-            if a.get("seniority") in ("entry", "specialist", "manager"):
-                e["tier"] = a["seniority"]
+            if a.get("seniority") in ("entry", "specialist", "manager", "senior"):
+                e["tier"] = "manager" if a["seniority"] == "senior" else a["seniority"]
                 if e.get("years") is not None and e["years"] >= sen.get("stretch_min_years", 3):
                     e["tier"] = "manager"
             e["relevance"] = int(a.get("relevance", 2))

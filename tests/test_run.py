@@ -33,7 +33,7 @@ def test_select_and_group():
     state = st.load(Path("/nonexistent"))
     jobs = [
         mk("Trade Marketing Specialist", company="L'Oreal Magyarország Kft.", desc="1-3 years of experience"),
-        mk("Senior Brand Manager"),                               # too senior
+        mk("Head of Brand"),                                      # leadership role
         mk("Brand Specialist", location="Berlin, Germany"),        # wrong city
         mk("Brand Specialist", hours_ago=60),                      # too old
         mk("Software Engineer"),                                   # not a target role
@@ -160,13 +160,13 @@ def test_linkedin_results_from_parallel_jobs(tmp_path):
 
 def test_filtered_out_jobs_have_reasons():
     c = ctx()
-    jobs = [mk("Senior Brand Manager", sid="a"), mk("Software Engineer", sid="b"),
+    jobs = [mk("Head of Brand", sid="a"), mk("Software Engineer", sid="b"),
             mk("Key Account Manager", sid="c", desc="We sell cloud software to banks."),
             mk("Brand Specialist", sid="d", desc="minimum 6 years of experience"),
             mk("Brand Specialist", sid="old", hours_ago=60)]
     run.select(c, results(*jobs), st.load(Path("/nonexistent")), {"sources": [], "notes": []})
     reasons = {d["title"] + "|" + d["reason"] for d in c.state["dropped"]}
-    assert "Senior Brand Manager|title contains 'Senior'" in reasons
+    assert "Head of Brand|title contains 'Head'" in reasons
     assert "Software Engineer|title contains 'Software'" in reasons
     assert "Key Account Manager|broad title, no sign of your industries" in reasons
     assert "Brand Specialist|asks 6 years" in reasons

@@ -37,9 +37,10 @@ For every posting return an object with:
 - relevance: 3 = squarely one of the target roles; 2 = close (adjacent marketing / sales / communications role);
   1 = marketing-flavoured but a different field (performance/SEO/data/product marketing in tech, B2B tech sales,
   pharma rep, retail shop floor); 0 = not a marketing / sales / communications / events role at all
-- seniority: "internship", "entry" (0-1 years, junior, assistant, trainee, graduate), "specialist" (1-3 years,
-  specialist / coordinator / executive / associate), "manager" (3-5 years or a real manager role), "senior" (5+ years,
-  lead, head, director)
+- seniority, judged by the experience the posting asks for and the real scope of the job, NOT by the word "Senior"
+  in the title (many "Senior Specialist / Senior Account Executive" roles ask 2-3 years): "internship", "entry"
+  (0-1 years, junior, assistant, trainee, graduate), "specialist" (1-3 years), "manager" (3-5 years, or a real
+  manager role leading people or a budget), "senior" (more than 5 years, or lead / head / director of a team)
 - years_min: minimum years of experience asked, a number, or null if not stated
 - industry: "beauty", "fmcg", "luxury", "sport", "agency", "startup", "retail" or "other" (judge the employer; for a
   recruiter's post judge the client if named)

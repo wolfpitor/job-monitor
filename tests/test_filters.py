@@ -47,7 +47,7 @@ def test_target_titles_kept(title):
 
 
 @pytest.mark.parametrize("title", [
-    "Senior Brand Manager", "Head of Marketing", "Marketing Director", "Marketing Intern", "Praktikum Marketing",
+    "Head of Marketing", "Marketing Director", "Marketing Intern", "Praktikum Marketing",
     "Werkstudent Kommunikation", "Marketing gyakornok", "Prácticas Marketing", "Estágio em Comunicação",
     "Marketing Vezető", "Teamleiter Vertrieb", "Software Engineer Marketing Platform", "Lead Event Manager",
     "Sales Director DACH", "Customer Service Representative", "IT Sales Manager",
@@ -165,3 +165,12 @@ def test_weak_title_needs_industry_evidence():
                                    "Employer Brand Specialist", "Azafato/a Evento"])
 def test_false_friends_excluded(title):
     assert filters.excluded_by_title(title, CFG["exclude_titles"]) or not filters.role_groups(title, CFG["roles"])
+
+
+def test_senior_is_judged_by_years():
+    s = CFG["seniority"]
+    assert not filters.excluded_by_title("Senior Trade Marketing Specialist", CFG["exclude_titles"])
+    assert filters.seniority(job("Senior Trade Marketing Specialist", desc="2-3 years of experience in FMCG"), s)[0] == "specialist"
+    assert filters.seniority(job("Senior Account Executive", desc="3 years of agency experience"), s)[0] == "specialist"
+    assert filters.seniority(job("Senior Brand Manager"), s)[0] == "manager"          # years not stated: stretch
+    assert filters.seniority(job("Senior Brand Manager", desc="at least 7 years of experience"), s)[0] == "excluded"

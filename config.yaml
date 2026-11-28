@@ -98,10 +98,9 @@ weak_roles:
   marketing_other: ['marketing', 'marketeer', '\bmkt\b', 'e-?commerce', 'social media', 'content', 'digital']
   entry_programmes: ['graduate', 'management trainee', 'trainee', 'berufseinsteiger', 'pályakezdő', 'young professional']
 
-# Titles with these words are never shown: too senior, internships, apprenticeships, and frequent false matches.
+# Titles with these words are never shown: leadership roles (head, director, lead...), internships, apprenticeships
+# and frequent false matches. "Senior" is NOT here: many "Senior" roles ask only 2-3 years (see seniority).
 exclude_titles:
-  - '\bsenior\b'
-  - '\bsr\.?\b'
   - '\blead\b'
   - '\bhead\b'
   - 'director'
@@ -276,7 +275,9 @@ exclude_titles:
 seniority:
   entry: ['junior', '\bjr\b', 'assistant', 'asszisztens', 'asistente', 'assistente', 'trainee', 'graduate',
           'entry', 'berufseinsteiger', 'pályakezdő', 'young professional', 'coordinator junior']
-  manager: ['manager', 'menedzser', 'gestor', 'gestora', 'responsable', 'manag(?:er|ement) \(m/w/d\)']
+  manager: ['manager', 'menedzser', 'gestor', 'gestora', 'responsable', 'manag(?:er|ement) \(m/w/d\)',
+            '\bsenior\b', '\bsr\.?\b', 'medior']
+  # "Senior" is judged by the experience asked, not by the word: 1-3 years -> main list; not stated -> stretch
   max_years: 4          # descriptions asking for more years than this are left out
   stretch_min_years: 3  # 3-4 years required: shown in the "stretch" block
   show_manager_level: true
