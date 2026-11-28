@@ -28,7 +28,8 @@ SKIPPED = [("StepStone (Munich)", "loads only behind an anti-bot check"),
            ("cvonline.hu (Budapest)", "bot check"),
            ("jobline.hu / HVG Állás (Budapest)", "needs a full browser"),
            ("kreativ.hu állás (Budapest)", "the site currently lists no jobs"),
-           ("Glassdoor, Google Jobs", "no free access that works from a server")]
+           ("Jooble, Glassdoor, Google Jobs", "block automated access / no free access that works from a server"),
+           ("jobinfo.hu, jobs.hu (Budapest)", "search runs in the browser; they mostly re-list profession.hu, LinkedIn and Indeed jobs, which are read directly")]
 
 
 def main() -> None:
