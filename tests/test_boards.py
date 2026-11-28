@@ -191,3 +191,12 @@ def test_net_empregos_rss_and_detail():
     assert not any("<" in v["description"] for v in rss.values())
     text = net_empregos.parse_detail(load("net_empregos_detail.html"))
     assert text.startswith("Procura-se") and "-->" not in text
+
+
+def test_net_empregos_rss_fallback_jobs():
+    from sources.boards import net_empregos
+    jobs = net_empregos.rss_jobs((FIX / "net_empregos_rss.xml").read_text(encoding="utf-8"))
+    assert len(jobs) == 5
+    assert all(j.title and j.url.startswith("https://www.net-empregos.com/") and j.location.endswith("Portugal")
+               for j in jobs)
+    assert all(j.posted_at for j in jobs) and all(j.description for j in jobs)

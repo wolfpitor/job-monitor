@@ -296,7 +296,8 @@ sources:
     fetch_details: true      # open each matching job for its description (needed for the summary)
     max_details: 200                 # when LinkedIn runs inside the main job
     max_details_per_city: 60         # when it runs as parallel per-city jobs (GitHub)
-    budget_seconds_per_city: 1500
+    budget_seconds_per_city: 1800
+    backoff_seconds_per_city: [45, 90, 120, 150, 180, 240]   # one city per machine: more patience is affordable
     # Searches run in every city, most valuable first (cities take turns, so a refusal late in the run only
     # costs the least important searches) ...
     searches: ["marketing", "brand", "trade marketing", "key account", "communications", "event",

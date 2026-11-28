@@ -103,6 +103,37 @@ def parse_rss(payload: str) -> dict[str, dict]:
     return out
 
 
+def rss_jobs(payload: str) -> list[Job]:
+    """Whole offers from the RSS feed (latest offers nationwide): the fallback when the search page is not served
+    (GitHub's servers get the candidate-login page). The city gate keeps the Lisbon ones."""
+    jobs = []
+    for item in re.findall(r"<item>(.*?)</item>", payload, re.S):
+        def tag(name: str) -> str:
+            m = re.search(rf"<{name}>\s*(?:<!\[CDATA\[)?(.*?)(?:\]\]>)?\s*</{name}>", item, re.S)
+            return html.unescape(m.group(1)).strip() if m else ""
+        link, title = tag("link"), tag("title")
+        m = re.search(r"/(\d+)/", link)
+        if not m or not title:
+            continue
+        d = html.unescape(tag("description"))
+        zona = re.search(r"Zona:\s*</b>\s*([^<]+)", d)
+        data = re.search(r"Data:\s*</b>\s*(\d{1,2}-\d{1,2}-\d{4})", d)
+        text = d.split("Descrição:", 1)[-1] if "Descrição:" in d else d
+        text = re.split(r"Ver Oferta de Emprego", text)[0]
+        posted = None
+        if data:
+            dd, mm, yy = (int(x) for x in data.group(1).split("-"))
+            try:
+                posted = day_start(datetime(yy, mm, dd).date())
+            except ValueError:
+                posted = None
+        jobs.append(Job(source=NAME, source_id=m.group(1), title=title, company=tag("dc:creator"),
+                        location=(zona.group(1).strip() if zona else "") + ", Portugal", url=link,
+                        posted_at=posted, posted_precision="day" if posted else "none",
+                        description=clean_text(text)))
+    return jobs
+
+
 def parse_detail(page: str) -> str:
     soup = BeautifulSoup(page, "lxml")
     el = soup.select_one("div.job-description")
@@ -145,9 +176,16 @@ def fetch(ctx: Context, http: Http) -> list[Job]:
             if len(batch) < 18 or not dates or min(dates) < since_day:
                 break
     if not found:
-        import re
         title = re.search(r"<title>([^<]*)", page_text or "", re.I)
-        raise SourceError(f"no offers on the search page (page title: {title.group(1).strip()[:60] if title else 'none'})")
+        why = title.group(1).strip()[:60] if title else "none"
+        try:
+            rss = rss_jobs(_decode(http.get(RSS)))
+        except SourceError as exc:
+            raise SourceError(f"search page not served ({why}) and RSS failed: {exc}")
+        if not rss:
+            raise SourceError(f"no offers on the search page ({why}) nor in the RSS feed")
+        ctx.log(f"{NAME}: search page not served ({why}); using the RSS feed ({len(rss)} offers)")
+        return rss
     # excerpts from the RSS feed (latest offers nationwide)
     try:
         excerpts = parse_rss(_decode(http.get(RSS)))

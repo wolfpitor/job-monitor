@@ -29,7 +29,8 @@ def main(argv=None) -> int:
     cfg["cities"] = [city]
     li = cfg["sources"]["linkedin"]
     li["max_details"] = int(li.get("max_details_per_city", 60))
-    li["budget_seconds"] = int(li.get("budget_seconds_per_city", 1500))
+    li["budget_seconds"] = int(li.get("budget_seconds_per_city", 1800))
+    li["backoff_seconds"] = list(li.get("backoff_seconds_per_city") or li.get("backoff_seconds") or [60, 120])
     now = datetime.now(UTC)
     since = run.compute_since(cfg, st.load(run.STATE), now, args.backfill)
     ctx = Context(config=cfg, companies=companies, now=now, since=since, log=run.log)

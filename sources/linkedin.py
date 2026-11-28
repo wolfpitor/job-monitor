@@ -18,6 +18,11 @@ from sources.base import Context, Http, Job, SourceError, BudgetExceeded, parse_
 NAME = "LinkedIn"
 SEARCH = "https://www.linkedin.com/jobs/search?keywords={kw}&location={loc}&f_TPR={tpr}&sortBy=DD"
 DETAIL = "https://www.linkedin.com/jobs/view/{id}"
+# LinkedIn's second public address for the same data (used by its own "see more jobs" button), limited separately:
+# tried when the normal page is refused, before pausing.
+GUEST_SEARCH = ("https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords={kw}&location={loc}"
+                "&f_TPR={tpr}&sortBy=DD&start=0")
+GUEST_DETAIL = "https://www.linkedin.com/jobs-guest/jobs/api/jobPosting/{id}"
 HEADERS = {"Accept-Language": "en-US,en;q=0.9"}
 
 
@@ -112,6 +117,14 @@ def fetch(ctx: Context, http: Http, keep=lambda job: True) -> list[Job]:
                 warnings[NAME] = f"time budget reached after {done} of {len(plan)} searches"
                 break
             except SourceError as exc:
+                try:
+                    resp = http.get(GUEST_SEARCH.format(kw=quote_plus(kw), loc=quote_plus(city["linkedin_location"]),
+                                                        tpr=tpr), headers=HEADERS, retries=0)
+                    break
+                except BudgetExceeded:
+                    break
+                except SourceError:
+                    pass
                 if not backoffs or http.remaining() < 120:
                     break
                 wait = backoffs.pop(0)
@@ -138,7 +151,12 @@ def fetch(ctx: Context, http: Http, keep=lambda job: True) -> list[Job]:
         opened = 0
         for job in todo:
             try:
-                resp = http.get(DETAIL.format(id=job.source_id), headers=HEADERS, retries=0)
+                try:
+                    resp = http.get(DETAIL.format(id=job.source_id), headers=HEADERS, retries=0)
+                except BudgetExceeded:
+                    raise
+                except SourceError:
+                    resp = http.get(GUEST_DETAIL.format(id=job.source_id), headers=HEADERS, retries=0)
                 refusals = 0
                 opened += 1
             except BudgetExceeded:
