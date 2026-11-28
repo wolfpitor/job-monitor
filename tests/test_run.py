@@ -156,3 +156,20 @@ def test_linkedin_results_from_parallel_jobs(tmp_path):
     assert [x.title for x in jobs] == ["Brand Specialist"]
     w = c.state["warnings"]["LinkedIn"]
     assert "Munich: SourceError: refused" in w and "no result from" in w
+
+
+def test_filtered_out_jobs_have_reasons():
+    c = ctx()
+    jobs = [mk("Senior Brand Manager", sid="a"), mk("Software Engineer", sid="b"),
+            mk("Key Account Manager", sid="c", desc="We sell cloud software to banks."),
+            mk("Brand Specialist", sid="d", desc="minimum 6 years of experience"),
+            mk("Brand Specialist", sid="old", hours_ago=60)]
+    run.select(c, results(*jobs), st.load(Path("/nonexistent")), {"sources": [], "notes": []})
+    reasons = {d["title"] + "|" + d["reason"] for d in c.state["dropped"]}
+    assert "Senior Brand Manager|title contains 'Senior'" in reasons
+    assert "Software Engineer|title contains 'Software'" in reasons
+    assert "Key Account Manager|broad title, no sign of your industries" in reasons
+    assert "Brand Specialist|asks 6 years" in reasons
+    assert len(c.state["dropped"]) == 4                     # the old job is not new, so not listed
+    out = email_report.build_dropped_csv(c.state["dropped"], {"budapest": "Budapest"})
+    assert out.count("\n") == 5 and "Budapest" in out

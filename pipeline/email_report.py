@@ -224,6 +224,18 @@ def build_csv(by_city: dict[str, list[dict]]) -> str:
     return "﻿" + buf.getvalue()
 
 
+def build_dropped_csv(rows: list[dict], city_names: dict[str, str]) -> str:
+    """New jobs in your cities that were left out, and why: to check that nothing good is filtered away."""
+    buf = io.StringIO()
+    cols = ["city", "reason", "title", "company", "source", "link"]
+    w = csv.DictWriter(buf, fieldnames=cols, extrasaction="ignore")
+    w.writeheader()
+    order = list(city_names)
+    for r in sorted(rows, key=lambda r: (order.index(r["city"]) if r["city"] in order else 99, r["reason"], r["title"])):
+        w.writerow({**r, "city": city_names.get(r["city"], r["city"])})
+    return "\ufeff" + buf.getvalue()
+
+
 def plain_text(cities: list[dict], by_city: dict[str, list[dict]]) -> str:
     out = []
     for c in cities:
@@ -244,7 +256,7 @@ def recipient_list(configured: list[str] | None, sender: str) -> list[str]:
 
 
 def send(subject: str, html_body: str, text_body: str, csv_text: str | None, csv_name: str,
-         recipients: list[str] | None = None) -> None:
+         recipients: list[str] | None = None, extra_files: list[tuple[str, str]] | None = None) -> None:
     sender = os.environ.get("GMAIL_ADDRESS", "").strip()
     password = re.sub(r"\s+", "", os.environ.get("GMAIL_APP_PASSWORD", ""))
     if not sender or not password:
@@ -258,6 +270,8 @@ def send(subject: str, html_body: str, text_body: str, csv_text: str | None, csv
     msg.add_alternative(html_body, subtype="html")
     if csv_text:
         msg.add_attachment(csv_text.encode("utf-8"), maintype="text", subtype="csv", filename=csv_name)
+    for name, text in extra_files or []:
+        msg.add_attachment(text.encode("utf-8"), maintype="text", subtype="csv", filename=name)
     with smtplib.SMTP_SSL("smtp.gmail.com", 465, timeout=60) as smtp:
         smtp.login(sender, password)
         smtp.send_message(msg)

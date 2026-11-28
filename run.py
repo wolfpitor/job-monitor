@@ -230,6 +230,21 @@ def posted_label(job: Job, now: datetime) -> str:
     return f"Posted {local:%a %d %b}"
 
 
+def readable(pattern: str) -> str:
+    """'\\bsenior\\b' -> 'senior', '(?<!media )buyer' -> 'buyer'."""
+    text = re.sub(r"\(\?<?[!=][^)]*\)", "", pattern)
+    text = re.sub(r"\\b|\\s|[\\^$?*+()|]", "", text)
+    text = re.sub(r"\[[^\]]*\]", " ", text)
+    return re.sub(r"\s+", " ", text).strip()[:30]
+
+
+def drop(ctx: Context, job: Job, reason: str) -> None:
+    """Remember a new job in your cities that was left out, and why (second CSV attachment)."""
+    ctx.state.setdefault("dropped", []).append({
+        "city": job.city, "reason": reason, "title": job.title, "company": job.company,
+        "source": job.extra.get("source_name", job.source), "link": job.apply_url or job.url})
+
+
 def select(ctx: Context, results: dict, state: dict, stats: dict) -> list[Job]:
     cfg = ctx.config
     index = filters.build_company_index(ctx.companies)
@@ -261,21 +276,7 @@ def select(ctx: Context, results: dict, state: dict, stats: dict) -> list[Job]:
                 job.company_key = company["id"]
                 job.extra.update(priority=company.get("priority", ""), on_list=True,
                                  category=company.get("category", ""))
-            if job.extra.get("page_changed"):
-                pass
-            else:
-                if filters.excluded_by_title(job.title, cfg["exclude_titles"]):
-                    continue
-                groups = filters.role_groups(job.title, cfg["roles"])
-                if not groups:
-                    weak = filters.role_groups(job.title, cfg.get("weak_roles", {}))
-                    if weak and filters.in_your_industries(job, company):
-                        groups = weak
-                if not groups and company:
-                    groups = filters.role_groups(job.description[:3000], cfg["roles"])
-                if not groups and not job.extra.get("watch"):
-                    continue
-                job.extra["roles"] = groups
+            job.extra["source_name"] = name
             if job.extra.get("page_broken"):
                 continue
             fresh = filters.is_fresh(job, ctx.since)
@@ -287,10 +288,30 @@ def select(ctx: Context, results: dict, state: dict, stats: dict) -> list[Job]:
                     fresh = True
             if not fresh or st.already_emailed(state, job):
                 continue
+            # From here on the job is new and in your cities: if it is dropped, say why (filtered-out list).
+            if not job.extra.get("page_changed"):
+                hit = filters.excluded_by_title(job.title, cfg["exclude_titles"])
+                if hit:
+                    m = re.search(hit, job.title, re.I)
+                    drop(ctx, job, f"title contains '{(m.group(0) if m else readable(hit)).strip()}'")
+                    continue
+                groups = filters.role_groups(job.title, cfg["roles"])
+                weak = []
+                if not groups:
+                    weak = filters.role_groups(job.title, cfg.get("weak_roles", {}))
+                    if weak and filters.in_your_industries(job, company):
+                        groups = weak
+                if not groups and company:
+                    groups = filters.role_groups(job.description[:3000], cfg["roles"])
+                if not groups and not job.extra.get("watch"):
+                    drop(ctx, job, "broad title, no sign of your industries" if weak else "no target role in the title")
+                    continue
+                job.extra["roles"] = groups
             tier, years = filters.seniority(job, cfg["seniority"])
             if tier == "excluded":
+                drop(ctx, job, f"asks {years} years" if years is not None else "internship or director level")
                 continue
-            job.extra.update(tier=tier, years=years, source_name=name)
+            job.extra.update(tier=tier, years=years)
             candidates.append(job)
         if undated and not res["error"]:
             st.update_snapshot(state, name, [j for j in undated if not j.extra.get("watch")], ok=True)
@@ -317,11 +338,14 @@ def apply_ai(ctx: Context, jobs: list[Job], stats: dict, use_llm: bool) -> list[
         e = j.extra
         if a:
             if int(a.get("relevance", 2)) <= 0:
+                drop(ctx, j, "AI: not a marketing, sales or communications role")
                 continue
             if a.get("seniority") in ("internship", "senior"):
+                drop(ctx, j, f"AI: {a['seniority']} level")
                 continue
             ym = a.get("years_min")
             if isinstance(ym, (int, float)) and ym > sen.get("max_years", 4):
+                drop(ctx, j, f"asks {int(ym)} years")
                 continue
             if isinstance(ym, (int, float)) and e.get("years") is None:
                 e["years"] = int(ym)
@@ -343,6 +367,7 @@ def apply_ai(ctx: Context, jobs: list[Job], stats: dict, use_llm: bool) -> list[
                 # make it a clear fit - a target role in the title and a company or industry of yours.
                 strong = set(e.get("roles", [])) & set(cfg["roles"])
                 if not strong or not filters.in_your_industries(j, {"id": j.company_key} if e.get("on_list") else None):
+                    drop(ctx, j, "not checked by AI and not a clear fit by the rules")
                     continue
                 e["unchecked"] = True
         if not e.get("role") and not e.get("page_changed"):
@@ -353,13 +378,15 @@ def apply_ai(ctx: Context, jobs: list[Job], stats: dict, use_llm: bool) -> list[
         e["languages"] = langs
         e["other_languages"] = filters.needs_other_language(langs, allowed)
         if e.get("relevance", 2) <= 1 and not e.get("on_list"):
-            continue                                  # marketing-flavoured but not your field
+            drop(ctx, j, "AI: marketing-flavoured but a different field")
+            continue
         if e.get("page_changed"):
             e["block"] = "core"
         elif e["other_languages"]:
             e["block"] = "language"
         elif e.get("tier") == "manager":
             if not sen.get("show_manager_level", True):
+                drop(ctx, j, "manager level (switched off)")
                 continue
             e["block"] = "stretch"
         else:
@@ -507,6 +534,10 @@ def main(argv=None) -> int:
     failed = ctx.state.get("_ats_failed") or []
     if failed:
         stats["notes"].append(f"{len(failed)} company feeds failed, e.g. {failed[0][:120]}")
+    n_dropped = len(ctx.state.get("dropped") or [])
+    if n_dropped:
+        stats["notes"].append(f"{n_dropped} other new jobs in your cities were left out; the attached "
+                              "filtered-out CSV lists each one with the reason.")
     stats["notes"].append(f"Window: posted since {since.astimezone(TZ):%a %d %b %H:%M}. "
                           f"Edit config.yaml / companies.yaml on GitHub to change what is searched.")
 
@@ -531,8 +562,13 @@ def main(argv=None) -> int:
     subject = f"{'[TEST] ' if test else ''}{cfg['email']['subject_prefix']} {now.astimezone(TZ):%d %b}: " \
               f"{total} new" + (f" ({counts})" if counts else "")
     csv_text = email_report.build_csv(by_city) if cfg["email"].get("attach_csv") and total else None
+    dropped = ctx.state.get("dropped") or []
+    extra = []
+    if cfg["email"].get("attach_filtered_out", True) and dropped:
+        extra.append((f"filtered-out-{now.astimezone(TZ):%Y-%m-%d}.csv",
+                      email_report.build_dropped_csv(dropped, {c["key"]: c["name"] for c in cfg["cities"]})))
     email_report.send(subject, html_body, email_report.plain_text(cfg["cities"], by_city), csv_text,
-                      f"jobs-{now.astimezone(TZ):%Y-%m-%d}.csv", cfg["email"]["recipients"])
+                      f"jobs-{now.astimezone(TZ):%Y-%m-%d}.csv", cfg["email"]["recipients"], extra_files=extra)
     if test:
         return 0
     day = now.astimezone(TZ).date()
