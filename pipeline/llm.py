@@ -21,9 +21,9 @@ import requests
 GEMINI = "https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
 GITHUB = "https://models.github.ai/inference/chat/completions"
 
-PROMPT = """You screen job postings for one candidate. Profile: 1-3 years of experience in FMCG / beauty trade
-marketing, brand and key-account work, sports marketing and events; master's degree; speaks Hungarian, English and
-German. Target roles: brand marketing (assistant / junior brand manager, brand specialist), marketing specialist /
+DEFAULT_PROFILE = ("an early-career marketing professional (1-3 years of experience) in brand, trade and "
+                   "key-account marketing, events and sponsorship")
+PROMPT = """You screen job postings for one candidate. Profile: {profile}. Target roles: brand marketing (assistant / junior brand manager, brand specialist), marketing specialist /
 coordinator / executive, trade, shopper, customer and retail marketing, consumer marketing & CRM, junior key account /
 sales executive / business development / commercial associate in consumer goods, category assistant / specialist,
 PR & communications, influencer marketing, event and experiential marketing, junior project manager (events,
@@ -95,11 +95,17 @@ def _parse_jobs(text: str) -> list[dict]:
     return [d for d in data if isinstance(d, dict)] if isinstance(data, list) else []
 
 
+def prompt() -> str:
+    """The candidate profile can be set privately with a CANDIDATE_PROFILE secret (the repository is public)."""
+    profile = os.environ.get("CANDIDATE_PROFILE", "").strip() or DEFAULT_PROFILE
+    return PROMPT.replace("{profile}", profile)
+
+
 def _gemini(model: str, items: list[dict]) -> list[dict]:
     key = os.environ.get("GEMINI_API_KEY", "").strip()
     if not key:
         raise ModelGone("no GEMINI_API_KEY")
-    body = {"contents": [{"parts": [{"text": PROMPT + json.dumps(items, ensure_ascii=False)}]}],
+    body = {"contents": [{"parts": [{"text": prompt() + json.dumps(items, ensure_ascii=False)}]}],
             "generationConfig": {"temperature": 0}}
     if not model.startswith("gemma"):                 # Gemma has no JSON mode: the text answer is parsed
         body["generationConfig"].update(responseMimeType="application/json", responseSchema=SCHEMA)
@@ -118,7 +124,7 @@ def _github(model: str, items: list[dict]) -> list[dict]:
     if not token:
         raise ModelGone("no GitHub token for GitHub Models")
     body = {"model": model, "temperature": 0, "response_format": {"type": "json_object"},
-            "messages": [{"role": "user", "content": PROMPT + json.dumps(items, ensure_ascii=False)}]}
+            "messages": [{"role": "user", "content": prompt() + json.dumps(items, ensure_ascii=False)}]}
     resp = requests.post(GITHUB, headers={"Authorization": f"Bearer {token}", "Accept": "application/json"},
                          json=body, timeout=180)
     if resp.status_code in (429, 500, 502, 503, 504):

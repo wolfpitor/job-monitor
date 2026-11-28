@@ -362,7 +362,8 @@ email:
   subject_prefix: "Jobs"
   # Recipients come from the EMAIL_TO secret (comma separated). Without it, the email goes to GMAIL_ADDRESS.
   recipients: []
-  attach_csv: true
+  attach_csv: true          # the day's jobs as a CSV attachment: your own record of what was sent
+  keep_history_in_repo: false   # the repository is public: no list of your jobs is saved in it
   max_per_city: 40          # jobs per city in the email (the CSV attachment has them all)
   full_cards_per_city: 10   # the best ones get a full card, the rest a compact line (keeps the email under Gmail's size limit)
 

@@ -59,7 +59,7 @@ jobs:
         with:
           name: linkedin-${{ matrix.city }}
           path: out/linkedin/
-          retention-days: 2
+          retention-days: 1
 
   run:
     needs: linkedin
@@ -73,6 +73,7 @@ jobs:
       GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
       ADZUNA_APP_ID: ${{ secrets.ADZUNA_APP_ID }}
       ADZUNA_APP_KEY: ${{ secrets.ADZUNA_APP_KEY }}
+      CANDIDATE_PROFILE: ${{ secrets.CANDIDATE_PROFILE }}
       GITHUB_MODELS_TOKEN: ${{ github.token }}
       LINKEDIN_RESULTS: out/linkedin
       TZ: Europe/Budapest
@@ -118,9 +119,17 @@ jobs:
           git commit -m "data: run $(date +%F)"
           for i in 1 2 3; do git pull --rebase && git push && exit 0; sleep 5; done
           exit 1
+      # The repository is public, so run files are visible to anyone: daily runs keep only the source-health
+      # summary (no job details); test runs keep their full output for one day, for checking.
       - uses: actions/upload-artifact@v4
-        if: always()
+        if: always() && contains(fromJSON('["dry-run","preview","probe","test-email"]'), inputs.mode)
         with:
           name: run-output
           path: out/
+          retention-days: 1
+      - uses: actions/upload-artifact@v4
+        if: always() && !contains(fromJSON('["dry-run","preview","probe","test-email"]'), inputs.mode)
+        with:
+          name: health
+          path: out/health.json
           retention-days: 7

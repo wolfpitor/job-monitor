@@ -510,6 +510,10 @@ def main(argv=None) -> int:
     stats["notes"].append(f"Window: posted since {since.astimezone(TZ):%a %d %b %H:%M}. "
                           f"Edit config.yaml / companies.yaml on GitHub to change what is searched.")
 
+    (OUT / "health.json").write_text(json.dumps(
+        {"sources": [{k: s.get(k) for k in ("name", "read", "in_cities", "shown", "error")} for s in stats["sources"]],
+         "notes": [n for n in stats["notes"] if not n.startswith("Window")],
+         "per_city": {k: len(v) for k, v in by_city.items()}}, indent=1), encoding="utf-8")
     total = sum(len(v) for v in by_city.values())
     test = args.preview
     html_body = email_report.build_html(cfg["cities"], by_city, stats, today, test=test,
@@ -538,7 +542,8 @@ def main(argv=None) -> int:
     state["last_run"] = now.isoformat()
     state["page_watch"] = ctx.state.get("page_watch", {})
     st.save(state, STATE, day, cfg["dedupe"]["remember_days"])
-    append_history(by_city, day.isoformat())
+    if cfg["email"].get("keep_history_in_repo", False):
+        append_history(by_city, day.isoformat())
     log("state saved")
     return 0
 
