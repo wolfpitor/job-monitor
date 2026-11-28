@@ -303,7 +303,7 @@ def select(ctx: Context, results: dict, state: dict, stats: dict) -> list[Job]:
                         groups = weak
                 if not groups and company:
                     groups = filters.role_groups(job.description[:3000], cfg["roles"])
-                if not groups and not job.extra.get("watch"):
+                if not groups:
                     drop(ctx, job, "broad title, no sign of your industries" if weak else "no target role in the title")
                     continue
                 job.extra["roles"] = groups

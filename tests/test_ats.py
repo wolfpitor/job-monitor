@@ -89,7 +89,7 @@ def test_seen_store_baseline_then_new():
 
 def test_registry_complete():
     assert set(ADAPTERS) == {"workday", "smartrecruiters", "greenhouse", "lever", "ashby", "personio", "recruitee",
-                             "workable", "join", "teamtailor", "successfactors", "avature", "radancy", "phenom"}
+                             "workable", "join", "teamtailor", "successfactors", "avature", "radancy", "phenom", "oracle"}
     for t, m in ADAPTERS.items():
         assert m.TYPE == t and callable(m.parse) and callable(m.fetch)
 
@@ -297,3 +297,21 @@ def test_fetch_company_injects_and_handles_feeds(monkeypatch):
     assert all(C.country_of(j.location) == "HU" for j in jobs)        # countries come from ctx.config
     with pytest.raises(Exception):
         fetch_company(None, {"id": "x", "name": "X", "feed": {"type": "greenhouse", "token": "broken"}}, ctx)
+
+
+def test_oracle_parse():
+    import json
+    from datetime import datetime, timezone
+    from pathlib import Path
+    from sources.ats import oracle
+    data = json.loads((Path(__file__).parent / "fixtures" / "ats" / "oracle.json").read_text(encoding="utf-8"))
+    feed = {"type": "oracle", "url": "https://fa-exox-saasfaprod1.fa.ocs.oraclecloud.com", "site": "CX_1001",
+            "_company_name": "Mahou San Miguel", "_company_id": "madrid-mahou-san-miguel",
+            "_countries": ["HU", "DE", "ES", "PT", "NL", "AT"]}
+    jobs = oracle.parse(data, feed, datetime(2026, 11, 28, tzinfo=timezone.utc))
+    assert len(jobs) == 4
+    j = jobs[0]
+    assert j.title and j.posted_at and "Spain" in j.location
+    assert j.url.startswith("https://fa-exox-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/")
+    full = dict(feed, url="https://fa-exox-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/es/sites/CX_1001/")
+    assert oracle._site(full) == ("https://fa-exox-saasfaprod1.fa.ocs.oraclecloud.com", "CX_1001")

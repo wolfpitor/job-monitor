@@ -14,11 +14,11 @@ from __future__ import annotations
 
 from sources.base import Context, Http, Job
 
-from . import (_common, ashby, avature, greenhouse, join, lever, personio, phenom, radancy, recruitee,
+from . import (_common, ashby, avature, greenhouse, join, lever, oracle, personio, phenom, radancy, recruitee,
                smartrecruiters, successfactors, teamtailor, workable, workday)
 
 ADAPTERS = {m.TYPE: m for m in (workday, smartrecruiters, greenhouse, lever, ashby, personio, recruitee, workable,
-                                join, teamtailor, successfactors, avature, radancy, phenom)}
+                                join, teamtailor, successfactors, avature, radancy, phenom, oracle)}
 
 
 def company_feeds(company: dict) -> list[dict]:

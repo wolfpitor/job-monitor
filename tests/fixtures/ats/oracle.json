@@ -1,0 +1,477 @@
+{
+ "items": [
+  {
+   "SearchId": 1,
+   "Keyword": null,
+   "CorrectedKeyword": null,
+   "UseExactKeywordFlag": false,
+   "SuggestedKeyword": null,
+   "ExecuteSpellCheckFlag": true,
+   "Location": null,
+   "LocationId": null,
+   "Radius": 0,
+   "RadiusUnit": "MI",
+   "SelectedTitlesFacet": null,
+   "SelectedCategoriesFacet": null,
+   "SelectedPostingDatesFacet": null,
+   "SelectedLocationsFacet": null,
+   "LastSelectedFacet": null,
+   "Facets": "TITLES;LOCATIONS;LOCATION_LEVEL1;LOCATION_LEVEL2;LOCATION_LEVEL3;CATEGORIES;POSTING_DATES;WORK_LOCATIONS;FLEX_FIELDS;ORGANIZATIONS;WORKPLACE_TYPES",
+   "Offset": 0,
+   "Limit": 4,
+   "SortBy": "POSTING_DATES_DESC",
+   "TotalJobsCount": 35,
+   "Latitude": null,
+   "Longitude": null,
+   "SiteNumber": "CX_1001",
+   "JobFamilyId": null,
+   "PostingStartDate": null,
+   "PostingEndDate": null,
+   "SelectedWorkLocationsFacet": null,
+   "RequisitionId": null,
+   "CandidateNumber": null,
+   "WorkLocationZipCode": null,
+   "WorkLocationCountryCode": null,
+   "SelectedFlexFieldsFacets": null,
+   "OrganizationId": null,
+   "SelectedOrganizationsFacet": null,
+   "UserTargetFacetName": null,
+   "UserTargetFacetInputTerm": null,
+   "HotJobFlag": null,
+   "WorkplaceType": null,
+   "SelectedWorkplaceTypesFacet": null,
+   "BotQRShortCode": null,
+   "requisitionList": [
+    {
+     "Id": "1468",
+     "Title": "Supervisor/a de laboratorio",
+     "PostedDate": "2026-11-23",
+     "PostingEndDate": null,
+     "Language": "US",
+     "PrimaryLocationCountry": "ES",
+     "GeographyId": 100000004442417,
+     "HotJobFlag": false,
+     "WorkplaceTypeCode": null,
+     "JobFamily": null,
+     "JobFunction": null,
+     "WorkerType": null,
+     "ContractType": null,
+     "ManagerLevel": null,
+     "JobSchedule": null,
+     "JobShift": null,
+     "JobType": null,
+     "StudyLevel": null,
+     "DomesticTravelRequired": null,
+     "InternationalTravelRequired": null,
+     "WorkDurationYears": null,
+     "WorkDurationMonths": null,
+     "WorkHours": null,
+     "WorkDays": null,
+     "LegalEmployer": null,
+     "BusinessUnit": null,
+     "Department": null,
+     "Organization": null,
+     "BusinessUnitId": 300000004127018,
+     "LegalEmployerId": 300000003992573,
+     "OrganizationId": 300000004083226,
+     "MediaThumbURL": null,
+     "ShortDescriptionStr": "¡ÚNETE A NUESTRO EQUIPO! ¿Te gustaría formar parte de la compañía española líder de bebidas de nuestro país y crear momentos de unión y conexión para mejorar la vida de las personas y del planeta? ¿Tienes Sed de Avanzar? ¡Ahora es tu oportunidad de demostrarlo! Sobre nosotros Somos una compañía fami",
+     "PrimaryLocation": "Cuenca, Spain",
+     "Distance": 1795392000000.0,
+     "TrendingFlag": true,
+     "BeFirstToApplyFlag": false,
+     "Relevancy": 7,
+     "WorkplaceType": "",
+     "ExternalQualificationsStr": null,
+     "ExternalResponsibilitiesStr": null,
+     "secondaryLocations": []
+    },
+    {
+     "Id": "1957",
+     "Title": "Mozo/a de almacén Voldis Lanzarote - temporal",
+     "PostedDate": "2026-11-23",
+     "PostingEndDate": null,
+     "Language": "US",
+     "PrimaryLocationCountry": "ES",
+     "GeographyId": 100000004452241,
+     "HotJobFlag": false,
+     "WorkplaceTypeCode": null,
+     "JobFamily": null,
+     "JobFunction": null,
+     "WorkerType": null,
+     "ContractType": null,
+     "ManagerLevel": null,
+     "JobSchedule": null,
+     "JobShift": null,
+     "JobType": null,
+     "StudyLevel": null,
+     "DomesticTravelRequired": null,
+     "InternationalTravelRequired": null,
+     "WorkDurationYears": null,
+     "WorkDurationMonths": null,
+     "WorkHours": null,
+     "WorkDays": null,
+     "LegalEmployer": null,
+     "BusinessUnit": null,
+     "Department": null,
+     "Organization": null,
+     "BusinessUnitId": 300000004127152,
+     "LegalEmployerId": 300000086592207,
+     "OrganizationId": 300000086592207,
+     "MediaThumbURL": null,
+     "ShortDescriptionStr": "¡ÚNETE A NUESTRO EQUIPO!¿Te gustaría formar parte de la compañía española líder de bebidas de nuestro país y crear momentos de unión y conexión para mejorar la vida de las personas y del planeta? ¿Tienes Sed de Avanzar? ¡Ahora es tu oportunidad de demostrarlo\n!Sobre nosotros Somos una compañía famil",
+     "PrimaryLocation": "Arrecife, Las Palmas, Spain",
+     "Distance": 1795392000000.0,
+     "TrendingFlag": true,
+     "BeFirstToApplyFlag": false,
+     "Relevancy": 7,
+     "WorkplaceType": "",
+     "ExternalQualificationsStr": null,
+     "ExternalResponsibilitiesStr": null,
+     "secondaryLocations": []
+    },
+    {
+     "Id": "1966",
+     "Title": "Promotor/a de ventas Voldis Canarias - Lanzarote",
+     "PostedDate": "2026-11-23",
+     "PostingEndDate": null,
+     "Language": "US",
+     "PrimaryLocationCountry": "ES",
+     "GeographyId": 100000004452241,
+     "HotJobFlag": false,
+     "WorkplaceTypeCode": null,
+     "JobFamily": null,
+     "JobFunction": null,
+     "WorkerType": null,
+     "ContractType": null,
+     "ManagerLevel": null,
+     "JobSchedule": null,
+     "JobShift": null,
+     "JobType": null,
+     "StudyLevel": null,
+     "DomesticTravelRequired": null,
+     "InternationalTravelRequired": null,
+     "WorkDurationYears": null,
+     "WorkDurationMonths": null,
+     "WorkHours": null,
+     "WorkDays": null,
+     "LegalEmployer": null,
+     "BusinessUnit": null,
+     "Department": null,
+     "Organization": null,
+     "BusinessUnitId": 300000004127152,
+     "LegalEmployerId": 300000086592207,
+     "OrganizationId": 300000086592207,
+     "MediaThumbURL": null,
+     "ShortDescriptionStr": "¡ÚNETE A NUESTRO EQUIPO!¿Te gustaría formar parte de la compañía española líder de bebidas de nuestro país y crear momentos de unión y conexión para mejorar la vida de las personas y del planeta? ¿Tienes Sed de Avanzar? ¡Ahora es tu oportunidad de demostrarlo!\nSobre nosotros\nSomos una compañía famil",
+     "PrimaryLocation": "Arrecife, Las Palmas, Spain",
+     "Distance": 1795392000000.0,
+     "TrendingFlag": false,
+     "BeFirstToApplyFlag": false,
+     "Relevancy": 7,
+     "WorkplaceType": "",
+     "ExternalQualificationsStr": null,
+     "ExternalResponsibilitiesStr": null,
+     "secondaryLocations": []
+    },
+    {
+     "Id": "1936",
+     "Title": "Oficial servicio técnico Voldis Mallorca - temporal",
+     "PostedDate": "2026-11-20",
+     "PostingEndDate": null,
+     "Language": "US",
+     "PrimaryLocationCountry": "ES",
+     "GeographyId": 100000004442397,
+     "HotJobFlag": false,
+     "WorkplaceTypeCode": null,
+     "JobFamily": null,
+     "JobFunction": null,
+     "WorkerType": null,
+     "ContractType": null,
+     "ManagerLevel": null,
+     "JobSchedule": null,
+     "JobShift": null,
+     "JobType": null,
+     "StudyLevel": null,
+     "DomesticTravelRequired": null,
+     "InternationalTravelRequired": null,
+     "WorkDurationYears": null,
+     "WorkDurationMonths": null,
+     "WorkHours": null,
+     "WorkDays": null,
+     "LegalEmployer": null,
+     "BusinessUnit": null,
+     "Department": null,
+     "Organization": null,
+     "BusinessUnitId": 300000004127152,
+     "LegalEmployerId": 300000003972172,
+     "OrganizationId": 300000003992734,
+     "MediaThumbURL": null,
+     "ShortDescriptionStr": "¡ÚNETE A NUESTRO EQUIPO! ¿Te gustaría formar parte de la compañía española líder de bebidas de nuestro país y crear momentos de unión y conexión para mejorar la vida de las personas y del planeta? ¿Tienes Sed de Avanzar? ¡Ahora es tu oportunidad de demostrarlo! Sobre nosotros Somos una compañía fami",
+     "PrimaryLocation": "Illes Balears, Spain",
+     "Distance": 1795132800000.0,
+     "TrendingFlag": false,
+     "BeFirstToApplyFlag": true,
+     "Relevancy": 4,
+     "WorkplaceType": "",
+     "ExternalQualificationsStr": null,
+     "ExternalResponsibilitiesStr": null,
+     "secondaryLocations": []
+    }
+   ],
+   "categoriesFacet": [
+    {
+     "Id": 300000004291827,
+     "Name": "Operator",
+     "TotalCount": 10
+    },
+    {
+     "Id": 300000004291830,
+     "Name": "Commercial",
+     "TotalCount": 9
+    },
+    {
+     "Id": 300000071986161,
+     "Name": "INDUSTRIAL/LOGISTICA",
+     "TotalCount": 4
+    },
+    {
+     "Id": 300000071986170,
+     "Name": "MARKETING/COMERCIAL",
+     "TotalCount": 3
+    },
+    {
+     "Id": 300000004291812,
+     "Name": "Middle Management",
+     "TotalCount": 2
+    },
+    {
+     "Id": 300000004291824,
+     "Name": "Operational Management",
+     "TotalCount": 2
+    },
+    {
+     "Id": 300000004291833,
+     "Name": "Technical",
+     "TotalCount": 2
+    },
+    {
+     "Id": 300000004291818,
+     "Name": "Administrative",
+     "TotalCount": 1
+    },
+    {
+     "Id": 300000071986147,
+     "Name": "CALIDAD Y MEDIO AMBIENTE",
+     "TotalCount": 1
+    }
+   ],
+   "locationsFacet": [
+    {
+     "Id": 300000000465238,
+     "Name": "Spain",
+     "TotalCount": 35
+    },
+    {
+     "Id": 100000004442393,
+     "Name": "Madrid, Spain",
+     "TotalCount": 6
+    },
+    {
+     "Id": 100000004442417,
+     "Name": "Cuenca, Spain",
+     "TotalCount": 6
+    },
+    {
+     "Id": 100000004442401,
+     "Name": "Santa Cruz de Tenerife, Spain",
+     "TotalCount": 5
+    },
+    {
+     "Id": 100000004442402,
+     "Name": "Las Palmas, Spain",
+     "TotalCount": 5
+    },
+    {
+     "Id": 100000004442397,
+     "Name": "Illes Balears, Spain",
+     "TotalCount": 4
+    },
+    {
+     "Id": 100000004442394,
+     "Name": "Navarra, Spain",
+     "TotalCount": 2
+    },
+    {
+     "Id": 100000004442418,
+     "Name": "Barcelona, Spain",
+     "TotalCount": 2
+    },
+    {
+     "Id": 100000004452241,
+     "Name": "Arrecife, Las Palmas, Spain",
+     "TotalCount": 2
+    },
+    {
+     "Id": 100000004442398,
+     "Name": "Bizkaia, Spain",
+     "TotalCount": 1
+    }
+   ],
+   "postingDatesFacet": [
+    {
+     "Id": 7,
+     "Name": "Less than 7 days",
+     "TotalCount": 3
+    },
+    {
+     "Id": 30,
+     "Name": "Less than 30 days",
+     "TotalCount": 22
+    },
+    {
+     "Id": 31,
+     "Name": "Greater than 30 days",
+     "TotalCount": 13
+    }
+   ],
+   "titlesFacet": [],
+   "workLocationsFacet": [
+    {
+     "Id": 300000004336381,
+     "Name": "MADRID",
+     "TotalCount": 3
+    },
+    {
+     "Id": 300000163030427,
+     "Name": "CUENCA",
+     "TotalCount": 3
+    },
+    {
+     "Id": 300000004336309,
+     "Name": "SOLAN-BETETA",
+     "TotalCount": 2
+    },
+    {
+     "Id": 300000004336291,
+     "Name": "ALOVERA",
+     "TotalCount": 1
+    },
+    {
+     "Id": 300000004336345,
+     "Name": "BARCELONA",
+     "TotalCount": 1
+    },
+    {
+     "Id": 300000004336351,
+     "Name": "JAEN",
+     "TotalCount": 1
+    },
+    {
+     "Id": 300000119363871,
+     "Name": "VOLDIS TENERIFE",
+     "TotalCount": 1
+    },
+    {
+     "Id": 300000163421912,
+     "Name": "CIUDAD REAL",
+     "TotalCount": 1
+    },
+    {
+     "Id": 300000163788122,
+     "Name": "VIZCAYA",
+     "TotalCount": 1
+    },
+    {
+     "Id": 300000166400503,
+     "Name": "NAVARRA",
+     "TotalCount": 1
+    }
+   ],
+   "flexFieldsFacet": [],
+   "organizationsFacet": [
+    {
+     "Id": 300000004068002,
+     "Name": "MAHOU S.A.",
+     "TotalCount": 15
+    },
+    {
+     "Id": 300000086592207,
+     "Name": "VOLDISTRIBUCION CANARIAS, S.L.",
+     "TotalCount": 5
+    },
+    {
+     "Id": 300000003992734,
+     "Name": "VOLDISTRIBUCIÓN BALEARES S.A",
+     "TotalCount": 4
+    },
+    {
+     "Id": 300000004083226,
+     "Name": "AGUAS DE SOLAN DE CABRAS, S.A.",
+     "TotalCount": 4
+    },
+    {
+     "Id": 300000004126016,
+     "Name": "AGUAS DEL VALLE DE OROTAVA",
+     "TotalCount": 2
+    },
+    {
+     "Id": 300000088371920,
+     "Name": "VOLDISTRIBUCION PAMPLONA, SL",
+     "TotalCount": 2
+    },
+    {
+     "Id": 300000004068322,
+     "Name": "CERVEZAS MAHOU S.L.U.",
+     "TotalCount": 1
+    },
+    {
+     "Id": 300000004083171,
+     "Name": "CERVEZAS REINA 2000 S.A.U.",
+     "TotalCount": 1
+    },
+    {
+     "Id": 300000004083607,
+     "Name": "VOLDISTRIBUCION CORUÑA S.L.",
+     "TotalCount": 1
+    }
+   ],
+   "workplaceTypesFacet": [
+    {
+     "Id": "ORA_ON_SITE",
+     "Name": "On-site",
+     "TotalCount": 34
+    },
+    {
+     "Id": "ORA_HYBRID",
+     "Name": "Hybrid",
+     "TotalCount": 1
+    }
+   ]
+  }
+ ],
+ "count": 1,
+ "hasMore": false,
+ "limit": 200,
+ "offset": 0,
+ "links": [
+  {
+   "rel": "self",
+   "href": "https://fa-exox-saasfaprod1.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEJobRequisitions",
+   "name": "recruitingCEJobRequisitions",
+   "kind": "collection"
+  },
+  {
+   "rel": "action",
+   "href": "https://fa-exox-saasfaprod1.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEJobRequisitions/action/getRequisitionsLocationCoordinates",
+   "name": "getRequisitionsLocationCoordinates",
+   "kind": "other"
+  },
+  {
+   "rel": "action",
+   "href": "https://fa-exox-saasfaprod1.fa.ocs.oraclecloud.com:443/hcmRestApi/resources/11.13.18.05/recruitingCEJobRequisitions/action/getRequisitionDetailsForMap",
+   "name": "getRequisitionDetailsForMap",
+   "kind": "other"
+  }
+ ]
+}

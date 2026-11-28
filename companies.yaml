@@ -1334,6 +1334,7 @@ companies:
   aliases:
   - mahou san miguel
   careers: https://mahou-sanmiguel.com
+  feed: {type: oracle, url: "https://fa-exox-saasfaprod1.fa.ocs.oraclecloud.com", site: "CX_1001"}
   linkedin_name: ''
   roles: Trade Marketing, Brand, KAM
   language: Spanish required
