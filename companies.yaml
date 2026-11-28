@@ -3535,3 +3535,1854 @@ companies:
   roles: "Marketing, Category"
   language: DE/EN
   added: research (Nov 2026)
+- id: budapest-hello-pr
+  name: "Hello PR"
+  city: budapest
+  category: agency_pr
+  priority: A
+  aliases:
+  - "hello pr"
+  - "hello-pr"
+  careers: "https://hello-pr.hu/"
+  linkedin_name: ''
+  note: "Boutique creative PR agency (Liszt Ferenc tér) for premium beauty, fashion and lifestyle brands: press, influencers, campaigns, events. Check overlap with existing 'Hello Agency' entry."
+  added: research (Nov 2026)
+- id: budapest-bigbag-pr
+  name: "BigBag PR"
+  city: budapest
+  category: agency_pr
+  priority: A
+  aliases:
+  - "bigbag pr"
+  - "bigbag pr agency"
+  - "big bag pr"
+  careers: "https://www.bigbagpr.com/"
+  linkedin_name: ''
+  note: "Boutique fashion and beauty PR agency: media relations, editorial content, influencer work, brand events (e.g. Toni&Guy haircare launch in Hungary)."
+  added: research (Nov 2026)
+- id: budapest-ps-provocative
+  name: "PS:PRovocative"
+  city: budapest
+  category: agency_pr
+  priority: A
+  aliases:
+  - "ps:provocative"
+  - "ps provocative"
+  - "provocative pr"
+  careers: "https://psprovocative.com/karrier/"
+  watch: "https://psprovocative.com/karrier/"
+  linkedin_name: ''
+  note: "Award-winning young PR agency focused on lifestyle, fashion, cosmetics and FMCG clients."
+  added: research (Nov 2026)
+- id: budapest-florence-lifestyle-agency
+  name: "Florence Lifestyle Agency"
+  city: budapest
+  category: agency_pr
+  priority: A
+  aliases:
+  - "florence lifestyle agency"
+  - "florence agency"
+  - "florence"
+  careers: "https://florence.hu/"
+  linkedin_name: ''
+  note: "Full-service marketing/PR agency for luxury and lifestyle brands (MAC, Bobbi Brown, Porsche, Moët & Chandon, The Macallan, Levi's, Mercedes-Benz Fashion Week CE); runs Florence Press Day."
+  added: research (Nov 2026)
+- id: budapest-bo-agency
+  name: "BO agency"
+  city: budapest
+  category: agency_events
+  priority: A
+  aliases:
+  - "bo agency"
+  - "bo dmc"
+  careers: "https://www.boagency.hu/"
+  linkedin_name: ''
+  note: "Premium event and brand-experience agency, Hungarian member of the 27Names live-communication network; launches and fan zones (BMW, MINI, MOL Fan Zone, E.ON)."
+  added: research (Nov 2026)
+- id: budapest-nest
+  name: "NEST Group"
+  city: budapest
+  category: agency_events
+  priority: B
+  aliases:
+  - "nest group"
+  - "nest event"
+  - "nest"
+  careers: "https://nestgroup.hu/en/"
+  linkedin_name: ''
+  note: "Event and communication group: brand activations, festival activations, pop-ups, roadshows, gala and corporate events plus PR."
+  added: research (Nov 2026)
+- id: budapest-akcio-rendezvenyugynokseg
+  name: "Akció Rendezvényügynökség"
+  city: budapest
+  category: agency_events
+  priority: B
+  aliases:
+  - "akció rendezvényügynökség"
+  - "akcio rendezvenyugynokseg"
+  - "akció event agency"
+  careers: "https://akciorendezveny.hu/en/"
+  linkedin_name: ''
+  note: "Event agency with hostess and field-marketing division for brand activations, sampling and promotions."
+  added: research (Nov 2026)
+- id: budapest-domino
+  name: "Domino"
+  city: budapest
+  category: agency
+  priority: B
+  aliases:
+  - "domino"
+  - "domino creative agency"
+  - "domino reklámügynökség"
+  careers: "https://domino.hu/karrier"
+  watch: "https://domino.hu/karrier"
+  linkedin_name: ''
+  note: "Independent strategy- and design-driven creative agency; BTL, HoReCa and brand-experience work (Heineken, Heineken Silver)."
+  added: research (Nov 2026)
+- id: budapest-white-rabbit
+  name: "White Rabbit"
+  city: budapest
+  category: agency
+  priority: B
+  aliases:
+  - "white rabbit"
+  - "whiterabbit"
+  careers: "https://whiterabbit.hu/en"
+  linkedin_name: ''
+  note: "Independent creative agency in central Budapest: brand building, content, contests, events and experiences."
+  added: research (Nov 2026)
+- id: budapest-spice-communication
+  name: "Spice Communication"
+  city: budapest
+  category: agency
+  priority: B
+  aliases:
+  - "spice communication"
+  - "spice"
+  careers: "https://www.spicecommunication.hu/career"
+  watch: "https://www.spicecommunication.hu/career"
+  linkedin_name: ''
+  note: "Full-service creative agency; in-store, festival and event activations."
+  added: research (Nov 2026)
+- id: budapest-feat
+  name: "feat."
+  city: budapest
+  category: agency
+  priority: B
+  aliases:
+  - "feat."
+  - "feat agency"
+  - "feat communication agency"
+  careers: "https://feat.agency/career"
+  watch: "https://feat.agency/career"
+  linkedin_name: ''
+  note: "Independent communication agency working with global and local brands on creative and tech-driven campaigns."
+  added: research (Nov 2026)
+- id: budapest-positive-adamsky
+  name: "Positive Adamsky"
+  city: budapest
+  category: agency
+  priority: B
+  aliases:
+  - "positive adamsky"
+  - "adamsky"
+  careers: "https://positiveadamsky.hu/en/join-us"
+  watch: "https://positiveadamsky.hu/en/join-us"
+  linkedin_name: ''
+  note: "Creative and digital agency with a brand strategy & activation line; consumer and corporate clients."
+  added: research (Nov 2026)
+- id: budapest-brightly
+  name: "Brightly"
+  city: budapest
+  category: agency
+  priority: C
+  aliases:
+  - "brightly"
+  - "brightly kommunikációs ügynökség"
+  careers: "https://brightly.hu/en"
+  linkedin_name: ''
+  note: "Hungarian-owned independent advertising agency (25+ years); integrated campaigns and events."
+  added: research (Nov 2026)
+- id: budapest-morpho
+  name: "Morpho"
+  city: budapest
+  category: agency_pr
+  priority: B
+  aliases:
+  - "morpho"
+  - "morpho communications"
+  careers: "https://morpho.hu/karrier/"
+  watch: "https://morpho.hu/karrier/"
+  linkedin_name: ''
+  note: "PR and content agency since 2004: brand content, influencer strategy, employer branding (Tesco, Fitbit, HyperX, Suzuki)."
+  added: research (Nov 2026)
+- id: budapest-jacsomedia
+  name: "Jacsomedia"
+  city: budapest
+  category: agency
+  priority: B
+  aliases:
+  - "jacsomedia"
+  - "jacso media"
+  careers: "https://www.jacsomedia.hu/karrier-a-jacsomedia-marketing-ugynoksegnel/"
+  watch: "https://www.jacsomedia.hu/karrier-a-jacsomedia-marketing-ugynoksegnel/"
+  linkedin_name: ''
+  note: "Full-stack marketing agency with a sports-marketing focus (sport brand building, sponsorship communication, sports event activation)."
+  added: research (Nov 2026)
+- id: budapest-wanderroads
+  name: "WanderRoads"
+  city: budapest
+  category: sport
+  priority: C
+  aliases:
+  - "wanderroads"
+  - "wander roads"
+  careers: "https://www.wanderroads.hu/"
+  linkedin_name: ''
+  note: "Sport-focused marketing services provider: sports events, digital and sport PR."
+  added: research (Nov 2026)
+- id: budapest-nanushka
+  name: "Nanushka"
+  city: budapest
+  category: luxury
+  priority: A
+  aliases:
+  - "nanushka"
+  careers: "https://www.nanushka.com/"
+  linkedin_name: ''
+  note: "Budapest-headquartered contemporary premium fashion brand with international wholesale and flagship stores; jobs mostly posted on LinkedIn."
+  added: research (Nov 2026)
+- id: budapest-biotechusa
+  name: "BioTechUSA"
+  city: budapest
+  category: fmcg
+  priority: A
+  aliases:
+  - "biotechusa"
+  - "biotech usa"
+  - "biotechusa group"
+  careers: "https://karrier.biotechusa.hu/"
+  watch: "https://karrier.biotechusa.hu/"
+  linkedin_name: ''
+  note: "Budapest-headquartered sports nutrition and supplements manufacturer with own retail network and export markets."
+  added: research (Nov 2026)
+- id: budapest-scitec-nutrition
+  name: "Scitec Nutrition"
+  city: budapest
+  category: fmcg
+  priority: B
+  aliases:
+  - "scitec nutrition"
+  - "scitec"
+  careers: "https://scitecnutrition.com/join-the-scitec-family-a22911"
+  watch: "https://scitecnutrition.com/join-the-scitec-family-a22911"
+  linkedin_name: ''
+  note: "Hungarian-founded sports nutrition brand (Budapest office) sold in 90+ countries."
+  added: research (Nov 2026)
+- id: budapest-allyoucanmove
+  name: "AllYouCanMove (AYCM)"
+  city: budapest
+  category: startup
+  priority: B
+  aliases:
+  - "allyoucanmove"
+  - "aycm"
+  - "all you can move"
+  careers: "https://www.allyoucanmove.hu/karrier"
+  watch: "https://www.allyoucanmove.hu/karrier"
+  linkedin_name: ''
+  note: "Sport and fitness pass scale-up (employee benefit across gyms and sports facilities)."
+  added: research (Nov 2026)
+- id: budapest-pierre-fabre
+  name: "Pierre Fabre Hungary"
+  city: budapest
+  category: beauty
+  priority: B
+  aliases:
+  - "pierre fabre"
+  - "pierre fabre dermo-cosmetique"
+  - "avène"
+  careers: "https://pierrefabre.wd3.myworkdayjobs.com/en-US/External_Career_Site"
+  feed: {type: workday, url: "https://pierrefabre.wd3.myworkdayjobs.com/External_Career_Site"}
+  linkedin_name: ''
+  note: "Dermo-cosmetics group (Avène, Ducray, Klorane, A-Derma) with Hungarian affiliate in Budapest."
+  added: research (Nov 2026)
+- id: budapest-oriflame
+  name: "Oriflame Hungary"
+  city: budapest
+  category: beauty
+  priority: C
+  aliases:
+  - "oriflame"
+  careers: "https://oriflame.com/careers"
+  watch: "https://oriflame.com/careers"
+  linkedin_name: ''
+  note: "Swedish beauty direct-selling company with Budapest country office (brand, social selling marketing)."
+  added: research (Nov 2026)
+- id: budapest-haleon
+  name: "Haleon Hungary"
+  city: budapest
+  category: fmcg
+  priority: B
+  aliases:
+  - "haleon"
+  careers: "https://www.haleon.com/careers"
+  watch: "https://www.haleon.com/careers"
+  linkedin_name: ''
+  note: "Consumer health company (Sensodyne, Voltaren, Centrum, Parodontax) with Budapest office."
+  added: research (Nov 2026)
+- id: budapest-honved-fc
+  name: "Budapest Honvéd FC"
+  city: budapest
+  category: sport
+  priority: C
+  aliases:
+  - "budapest honvéd"
+  - "honvéd fc"
+  - "budapest honved fc"
+  careers: "https://www.honvedfc.hu/en"
+  linkedin_name: ''
+  note: "Historic Budapest football club (Bozsik Aréna) with academy; marketing, partnership and matchday roles."
+  added: research (Nov 2026)
+- id: budapest-mtk
+  name: "MTK Budapest"
+  city: budapest
+  category: sport
+  priority: C
+  aliases:
+  - "mtk budapest"
+  - "mtk"
+  careers: "https://www.mtkbudapest.hu/hu"
+  linkedin_name: ''
+  note: "Multi-sport club and football club (Hidegkuti Nándor Stadion); sponsorship and communications roles."
+  added: research (Nov 2026)
+- id: munich-alpr
+  name: "ALPR"
+  city: munich
+  category: agency_pr
+  priority: A
+  aliases:
+  - "alpr"
+  - "al-pr"
+  - "al pr"
+  careers: "https://www.al-pr.de/"
+  linkedin_name: ''
+  note: "Boutique PR and communications agency (Munich and Berlin) specialised in beauty and lifestyle, with luxury beauty clients and editor/influencer network in DACH."
+  added: research (Nov 2026)
+- id: munich-boutique-blonde
+  name: "Boutique Blonde"
+  city: munich
+  category: agency_pr
+  priority: A
+  aliases:
+  - "boutique blonde"
+  careers: "https://www.boutiqueblonde.com/en"
+  linkedin_name: ''
+  note: "Founder-led PR agency (Munich and Graz) for premium fashion, beauty and lifestyle brands: PR strategy, social media, events, editorial content."
+  added: research (Nov 2026)
+- id: munich-we-love-pr
+  name: "we love pr"
+  city: munich
+  category: agency_pr
+  priority: A
+  aliases:
+  - "we love pr"
+  - "welovepr"
+  careers: "https://welovepr.de/jobs/"
+  watch: "https://welovepr.de/jobs/"
+  linkedin_name: ''
+  note: "Fashion, beauty and lifestyle PR agency (Munich and Hamburg) with influencer and celebrity relations."
+  added: research (Nov 2026)
+- id: munich-agentur-stadtgesprach
+  name: "Agentur Stadtgespräch"
+  city: munich
+  category: agency_pr
+  priority: A
+  aliases:
+  - "stadtgespräch"
+  - "agentur stadtgespräch"
+  - "stadtgespraech"
+  - "sprlc"
+  careers: "https://www.agenturstadtgespraech.de/pr-jobs/"
+  watch: "https://www.agenturstadtgespraech.de/pr-jobs/"
+  linkedin_name: ''
+  note: "Beauty PR agency (Munich and Hamburg): cosmetics PR, influencer PR and lifestyle brand communications."
+  added: research (Nov 2026)
+- id: munich-xoxo-communication
+  name: "XOXO Communication"
+  city: munich
+  category: agency_pr
+  priority: B
+  aliases:
+  - "xoxo communication"
+  - "xoxo"
+  careers: "https://www.xoxo-communication.com/"
+  linkedin_name: ''
+  note: "Small full-service PR, social media and influencer agency for fashion, beauty and lifestyle brands."
+  added: research (Nov 2026)
+- id: munich-kiecom
+  name: "kiecom"
+  city: munich
+  category: agency_pr
+  priority: B
+  aliases:
+  - "kiecom"
+  - "kiecom communication"
+  careers: "https://www.kiecom.de/jobs/"
+  watch: "https://www.kiecom.de/jobs/"
+  linkedin_name: ''
+  note: "Communications agency for sports, outdoor and lifestyle brands: PR, athlete and micro-influencer marketing."
+  added: research (Nov 2026)
+- id: munich-east-end
+  name: "EAST END"
+  city: munich
+  category: agency_events
+  priority: A
+  aliases:
+  - "east end"
+  - "east end communications"
+  - "east end eventagentur"
+  careers: "https://www.east-end.de/karriere/"
+  watch: "https://www.east-end.de/karriere/"
+  linkedin_name: ''
+  note: "Live-communication and event agency (Munich and Hamburg); brand events, roadshows, consumer activations."
+  added: research (Nov 2026)
+- id: munich-kesch-event-and-kommunikation
+  name: "KESCH Event & Kommunikation"
+  city: munich
+  category: agency_events
+  priority: B
+  aliases:
+  - "kesch"
+  - "kesch event"
+  careers: "https://kesch.com/"
+  linkedin_name: ''
+  note: "Event and live-marketing agency (Munich, Vienna, Zurich) with 3,500+ events; clients incl. Coca-Cola and Henkel."
+  added: research (Nov 2026)
+- id: munich-olympiapark
+  name: "Olympiapark München"
+  city: munich
+  category: sport
+  priority: B
+  aliases:
+  - "olympiapark münchen"
+  - "olympiapark"
+  - "olympiapark münchen gmbh"
+  careers: "https://www.olympiapark.de/de/der-olympiapark/karriere-im-olympiapark/stellenangebote"
+  watch: "https://www.olympiapark.de/de/der-olympiapark/karriere-im-olympiapark/stellenangebote"
+  linkedin_name: ''
+  note: "Operator of Munich's Olympic Park venues (Olympiastadion, Olympiahalle); sports and music events, marketing and partner management."
+  added: research (Nov 2026)
+- id: munich-tsv-1860
+  name: "TSV 1860 München"
+  city: munich
+  category: sport
+  priority: B
+  aliases:
+  - "tsv 1860 münchen"
+  - "tsv 1860"
+  - "1860 münchen"
+  - "löwen"
+  careers: "https://1860muenchen.com/"
+  linkedin_name: ''
+  note: "Munich football club (3. Liga); sponsorship, marketing, matchday and merchandising."
+  added: research (Nov 2026)
+- id: munich-ehc-red-bull
+  name: "EHC Red Bull München"
+  city: munich
+  category: sport
+  priority: B
+  aliases:
+  - "ehc red bull münchen"
+  - "red bull münchen"
+  - "ehc münchen"
+  careers: "https://www.redbullmuenchen.de/de/"
+  linkedin_name: ''
+  note: "DEL ice hockey club owned by Red Bull, playing at SAP Garden; partnership, marketing and event roles."
+  added: research (Nov 2026)
+- id: munich-desativ
+  name: "DESATIV"
+  city: munich
+  category: agency
+  priority: B
+  aliases:
+  - "desativ"
+  - "desativ sportmarketing"
+  careers: "https://desativ.de/karriere"
+  watch: "https://desativ.de/karriere"
+  linkedin_name: ''
+  note: "Sports-marketing agency (since 2013): sponsorship selection, activation and measurement for clubs, associations and brands."
+  added: research (Nov 2026)
+- id: munich-b2sports
+  name: "B2Sports"
+  city: munich
+  category: agency
+  priority: B
+  aliases:
+  - "b2sports"
+  - "b2 sports"
+  careers: "https://b2sports.jobs.personio.de/"
+  linkedin_name: ''
+  note: "Full-service sports-marketing agency focused on amateur sport: sponsoring, communication, eSports, events."
+  added: research (Nov 2026)
+- id: munich-apollo18
+  name: "Apollo18"
+  city: munich
+  category: agency
+  priority: B
+  aliases:
+  - "apollo18"
+  - "apollo 18"
+  careers: "https://apollo18.com/jobs/"
+  watch: "https://apollo18.com/jobs/"
+  linkedin_name: ''
+  note: "Sports-marketing agency for digital sponsorship activation (Red Bull ice hockey, DFB-Pokal, TSV 1860 sponsor work)."
+  added: research (Nov 2026)
+- id: munich-sports-and-media
+  name: "Sports and Media"
+  city: munich
+  category: agency
+  priority: C
+  aliases:
+  - "sports and media"
+  - "sports and media gmbh"
+  careers: "https://sports-and-media.de/"
+  linkedin_name: ''
+  note: "Sponsoring and sports-marketing agency (Munich, Friedberg, Kitzbühel): sponsorships, events, roadshows, media relations."
+  added: research (Nov 2026)
+- id: munich-skh-sports
+  name: "SKH Sports"
+  city: munich
+  category: agency
+  priority: C
+  aliases:
+  - "skh sports"
+  - "skh-sports"
+  careers: "https://skh-sports.com/de/"
+  linkedin_name: ''
+  note: "Owner-run sponsorship sales and consulting agency for rights holders in motorsport, football and eSports."
+  added: research (Nov 2026)
+- id: munich-escada
+  name: "Escada"
+  city: munich
+  category: luxury
+  priority: A
+  aliases:
+  - "escada"
+  careers: "https://www.escada.com/pages/careers"
+  watch: "https://www.escada.com/pages/careers"
+  linkedin_name: ''
+  note: "Munich-founded luxury womenswear brand (HQ Munich area); jobs also via LinkedIn."
+  added: research (Nov 2026)
+- id: munich-talbot-runhof
+  name: "Talbot Runhof"
+  city: munich
+  category: luxury
+  priority: B
+  aliases:
+  - "talbot runhof"
+  careers: "https://www.talbotrunhof.com/jobs/"
+  watch: "https://www.talbotrunhof.com/jobs/"
+  linkedin_name: ''
+  note: "Munich-based luxury eveningwear and ready-to-wear label with own boutiques and e-commerce."
+  added: research (Nov 2026)
+- id: munich-sisley
+  name: "Sisley Deutschland"
+  city: munich
+  category: beauty
+  priority: B
+  aliases:
+  - "sisley deutschland"
+  - "sisley deutschland vertriebs"
+  - "sisley"
+  careers: "https://www.sisley-paris.com/de-DE/"
+  linkedin_name: ''
+  note: "German subsidiary (Munich) of French luxury skincare/fragrance house Sisley Paris; marketing/PR internships posted in Munich."
+  added: research (Nov 2026)
+- id: munich-lvmh-parfums-and-kosmetik
+  name: "LVMH Parfums & Kosmetik Deutschland"
+  city: munich
+  category: beauty
+  priority: B
+  aliases:
+  - "lvmh parfums und kosmetik deutschland"
+  - "lvmh parfums & kosmetik"
+  - "lvmh p&c"
+  careers: "https://www.lvmh.com/join-us"
+  watch: "https://www.lvmh.com/join-us"
+  linkedin_name: ''
+  note: "LVMH beauty distribution entity in Germany (Bulgari, Benefit, Acqua di Parma, Loewe perfumes); marketing roles advertised in Munich."
+  added: research (Nov 2026)
+- id: munich-mary-kay-cosmetics
+  name: "Mary Kay Cosmetics Germany"
+  city: munich
+  category: beauty
+  priority: C
+  aliases:
+  - "mary kay"
+  - "mary kay cosmetics"
+  careers: "https://www.marykay.de/de/careers.html"
+  watch: "https://www.marykay.de/de/careers.html"
+  linkedin_name: ''
+  note: "German branch of US cosmetics direct-selling company; marketing roles listed in Munich."
+  added: research (Nov 2026)
+- id: munich-spaten-lowenbrau
+  name: "Spaten-Löwenbräu (AB InBev Germany)"
+  city: munich
+  category: fmcg
+  priority: B
+  aliases:
+  - "spaten-löwenbräu"
+  - "löwenbräu"
+  - "spaten"
+  - "ab inbev"
+  - "anheuser-busch inbev deutschland"
+  careers: "https://europecareers.ab-inbev.com/"
+  watch: "https://europecareers.ab-inbev.com/"
+  linkedin_name: ''
+  note: "Munich breweries (Spaten, Löwenbräu, Franziskaner) of AB InBev; trade and brand marketing, Oktoberfest activations."
+  added: research (Nov 2026)
+- id: munich-rodenstock
+  name: "Rodenstock"
+  city: munich
+  category: luxury
+  priority: C
+  aliases:
+  - "rodenstock"
+  careers: "https://www.rodenstock.com/career/job-offers"
+  watch: "https://www.rodenstock.com/career/job-offers"
+  linkedin_name: ''
+  note: "Munich-headquartered premium eyewear and lens manufacturer; brand and trade marketing."
+  added: research (Nov 2026)
+- id: munich-marc-o-polo
+  name: "Marc O'Polo"
+  city: munich
+  category: luxury
+  priority: C
+  aliases:
+  - "marc o'polo"
+  - "marc o polo"
+  careers: "https://company.marc-o-polo.com/de/karriere/start-creating-with-us/unsere-jobs"
+  watch: "https://company.marc-o-polo.com/de/karriere/start-creating-with-us/unsere-jobs"
+  linkedin_name: ''
+  note: "Premium casual fashion brand headquartered in Stephanskirchen (Rosenheim, ~60 km from Munich)."
+  added: research (Nov 2026)
+- id: munich-kinexon
+  name: "KINEXON"
+  city: munich
+  category: startup
+  priority: C
+  aliases:
+  - "kinexon"
+  - "kinexon sports"
+  careers: "https://kinexon.com/company/careers"
+  watch: "https://kinexon.com/company/careers"
+  linkedin_name: ''
+  note: "Munich sports-tech scale-up (player tracking for NBA, NFL, Bundesliga handball); sports marketing and partnerships."
+  added: research (Nov 2026)
+- id: munich-territory
+  name: "Territory (formerly webguerillas)"
+  city: munich
+  category: agency
+  priority: C
+  aliases:
+  - "territory"
+  - "webguerillas"
+  - "territory influence"
+  careers: "https://jobsearch.createyourowncareer.com/TERRITORY/go/Territory/9795001/"
+  linkedin_name: ''
+  note: "Bertelsmann content and influencer marketing agency with Munich office (webguerillas merged in)."
+  added: research (Nov 2026)
+- id: madrid-ebra-studio
+  name: "Ebra Studio"
+  city: madrid
+  category: agency_pr
+  priority: A
+  aliases:
+  - "ebra studio"
+  - "ebra"
+  careers: "https://ebrastudio.com/"
+  linkedin_name: ''
+  note: "Fashion and lifestyle PR agency: press relations, beauty and lifestyle events (Stradivarius, Estée Lauder, Calzedonia)."
+  added: research (Nov 2026)
+- id: madrid-piazza-comunicacion
+  name: "Piazza Comunicación"
+  city: madrid
+  category: agency_pr
+  priority: A
+  aliases:
+  - "piazza comunicación"
+  - "piazza comunicacion"
+  - "piazza"
+  careers: "https://piazzacomunicacion.com/"
+  linkedin_name: ''
+  note: "Fashion and lifestyle PR agency since 2005: press, PR, events, influencer campaigns for fashion, beauty and jewellery brands."
+  added: research (Nov 2026)
+- id: madrid-courel-comunicacion
+  name: "Courel Comunicación"
+  city: madrid
+  category: agency_pr
+  priority: A
+  aliases:
+  - "courel comunicación"
+  - "courel comunicacion"
+  - "clara courel"
+  careers: "https://www.claracourel.com/"
+  linkedin_name: ''
+  note: "Boutique fashion communications agency and showroom: PR, fashion shows, press days, influencer relations, digital marketing."
+  added: research (Nov 2026)
+- id: madrid-gallery-room
+  name: "Gallery Room"
+  city: madrid
+  category: agency_pr
+  priority: A
+  aliases:
+  - "gallery room"
+  - "galleryroom"
+  careers: "https://galleryroom.es/"
+  linkedin_name: ''
+  note: "Fashion, beauty and lifestyle agency with communication, showroom/PR and digital marketing departments."
+  added: research (Nov 2026)
+- id: madrid-savvy-pr
+  name: "The Savvy PR"
+  city: madrid
+  category: agency_pr
+  priority: B
+  aliases:
+  - "the savvy pr"
+  - "savvy pr"
+  careers: "https://thesavvypr.com/en"
+  linkedin_name: ''
+  note: "PR, influencer marketing and events agency (Madrid and London) for fashion, beauty, luxury and hospitality brands."
+  added: research (Nov 2026)
+- id: madrid-canela-pr
+  name: "Canela PR"
+  city: madrid
+  category: agency_pr
+  priority: B
+  aliases:
+  - "canela pr"
+  - "canela"
+  careers: "https://canelapr.com/en/"
+  linkedin_name: ''
+  note: "PR and influencer-marketing agency (Barcelona and Madrid) for consumer and lifestyle brands, with a sustainability focus."
+  added: research (Nov 2026)
+- id: madrid-atrevia
+  name: "Atrevia"
+  city: madrid
+  category: agency_pr
+  priority: B
+  aliases:
+  - "atrevia"
+  careers: "https://www.atrevia.com/trabaja-con-nosotros/"
+  watch: "https://www.atrevia.com/trabaja-con-nosotros/"
+  linkedin_name: ''
+  note: "Large independent Spanish communications agency headquartered in Madrid; consumer PR, brand content and corporate communications."
+  added: research (Nov 2026)
+- id: madrid-torres-y-carrera
+  name: "Torres y Carrera"
+  city: madrid
+  category: agency_pr
+  priority: B
+  aliases:
+  - "torres y carrera"
+  - "tyc"
+  careers: "https://torresycarrera.com/"
+  linkedin_name: ''
+  note: "Independent Madrid communications/PR consultancy with consumer brand, digital and influence practice."
+  added: research (Nov 2026)
+- id: madrid-marco
+  name: "MARCO"
+  city: madrid
+  category: agency_pr
+  priority: B
+  aliases:
+  - "marco"
+  - "marco agency"
+  - "marco de comunicación"
+  careers: "https://marco.agency/careers/"
+  watch: "https://marco.agency/careers/"
+  linkedin_name: ''
+  note: "International PR and influencer agency (Barcelona HQ, Madrid office) with consumer, lifestyle and tech clients."
+  added: research (Nov 2026)
+- id: madrid-samy-alliance
+  name: "Samy Alliance (SamyRoad)"
+  city: madrid
+  category: agency
+  priority: B
+  aliases:
+  - "samy alliance"
+  - "samyroad"
+  - "samy road"
+  - "samy"
+  careers: "https://samy.com/careers/"
+  watch: "https://samy.com/careers/"
+  linkedin_name: ''
+  note: "Madrid-founded social and influencer marketing group (SamyRoad influencer division) with consumer and beauty brand clients."
+  added: research (Nov 2026)
+- id: madrid-somos-experiences
+  name: "SOMOS Experiences"
+  city: madrid
+  category: agency_events
+  priority: B
+  aliases:
+  - "somos experiences"
+  - "somos"
+  careers: "https://somosexperiences.com/es-ES"
+  linkedin_name: ''
+  note: "B Corp events and experiences agency (multi-site) for corporate and brand events."
+  added: research (Nov 2026)
+- id: madrid-macguffin
+  name: "MacGuffin"
+  city: madrid
+  category: agency_events
+  priority: C
+  aliases:
+  - "macguffin"
+  - "macguffin eventos"
+  careers: "https://macguffin.es/"
+  linkedin_name: ''
+  note: "Events and communication agency: product launches, brand experiences, storytelling-led events."
+  added: research (Nov 2026)
+- id: madrid-henko-sports
+  name: "Henko Sports"
+  city: madrid
+  category: agency
+  priority: B
+  aliases:
+  - "henko sports"
+  - "henko"
+  careers: "https://henkosports.com/en/"
+  linkedin_name: ''
+  note: "Sports-marketing and sponsorship agency: sponsorship management, activations, VIP experiences and events for federations, clubs, festivals and brands."
+  added: research (Nov 2026)
+- id: madrid-strock-sponsorship
+  name: "Strock Sponsorship"
+  city: madrid
+  category: agency
+  priority: C
+  aliases:
+  - "strock"
+  - "strock sponsorship"
+  careers: "https://strock.es/"
+  linkedin_name: ''
+  note: "Sports sponsorship and marketing agency with Madrid office (15+ years)."
+  added: research (Nov 2026)
+- id: madrid-chanel
+  name: "Chanel Spain"
+  city: madrid
+  category: beauty
+  priority: A
+  aliases:
+  - "chanel"
+  - "chanel españa"
+  - "chanel sa"
+  careers: "https://careers.chanel.com/"
+  watch: "https://careers.chanel.com/"
+  linkedin_name: ''
+  note: "Spanish subsidiary of Chanel in Madrid (fragrance & beauty, fashion); trade/e-trade activation and key-account activation roles."
+  added: research (Nov 2026)
+- id: madrid-revlon-elizabeth-arden
+  name: "Revlon / Elizabeth Arden Spain"
+  city: madrid
+  category: beauty
+  priority: B
+  aliases:
+  - "revlon"
+  - "elizabeth arden"
+  - "revlon spain"
+  careers: "https://job-boards.greenhouse.io/revloncorporate"
+  feed: {token: "revloncorporate", type: greenhouse}
+  linkedin_name: ''
+  note: "Beauty group (Revlon, Elizabeth Arden, prestige fragrances) with Madrid office; junior trade marketing roles posted."
+  added: research (Nov 2026)
+- id: madrid-coca-cola
+  name: "The Coca-Cola Company Iberia"
+  city: madrid
+  category: fmcg
+  priority: A
+  aliases:
+  - "the coca-cola company"
+  - "coca-cola iberia"
+  - "coca cola iberia"
+  careers: "https://www.coca-colacompany.com/careers"
+  feed: {type: workday, url: "https://coke.wd1.myworkdayjobs.com/coca-cola-careers"}
+  linkedin_name: ''
+  note: "Brand-owner marketing hub for Spain and Portugal in Madrid (distinct from bottler CCEP, already listed)."
+  added: research (Nov 2026)
+- id: madrid-campofrio
+  name: "Campofrío"
+  city: madrid
+  category: fmcg
+  priority: C
+  aliases:
+  - "campofrío"
+  - "campofrio"
+  - "campofrio food group"
+  careers: "https://www.campofrio.es/conocenos/empleo"
+  watch: "https://www.campofrio.es/conocenos/empleo"
+  linkedin_name: ''
+  note: "Spanish processed-meat FMCG brand (Sigma group) headquartered in Madrid area; brand and trade marketing."
+  added: research (Nov 2026)
+- id: madrid-el-ganso
+  name: "El Ganso"
+  city: madrid
+  category: luxury
+  priority: A
+  aliases:
+  - "el ganso"
+  careers: "https://www.elganso.com/es/"
+  linkedin_name: ''
+  note: "Madrid-founded premium fashion brand with international stores; brand, retail marketing and e-commerce."
+  added: research (Nov 2026)
+- id: madrid-pompeii
+  name: "Pompeii"
+  city: madrid
+  category: startup
+  priority: B
+  aliases:
+  - "pompeii"
+  - "pompeii brand"
+  careers: "https://pompeiibrand.com/en"
+  linkedin_name: ''
+  note: "Madrid D2C sneaker and apparel brand with own stores; brand, community and influencer marketing."
+  added: research (Nov 2026)
+- id: madrid-agatha-ruiz-de-la-prada
+  name: "Agatha Ruiz de la Prada"
+  city: madrid
+  category: luxury
+  priority: C
+  aliases:
+  - "agatha ruiz de la prada"
+  - "agatha ruiz"
+  careers: "https://www.agatharuizdelaprada.com/en"
+  linkedin_name: ''
+  note: "Madrid designer fashion and licensing brand (fashion, fragrance, home)."
+  added: research (Nov 2026)
+- id: madrid-vivagym
+  name: "VivaGym"
+  city: madrid
+  category: sport
+  priority: B
+  aliases:
+  - "vivagym"
+  - "viva gym"
+  careers: "https://empleo.vivagym.es/"
+  watch: "https://empleo.vivagym.es/"
+  linkedin_name: ''
+  note: "Madrid-headquartered low-cost gym chain in Spain and Portugal (also owns Fitness Hut); brand and local marketing."
+  added: research (Nov 2026)
+- id: madrid-real-federacion-espanola-de-futbol
+  name: "Real Federación Española de Fútbol (RFEF)"
+  city: madrid
+  category: sport
+  priority: B
+  aliases:
+  - "rfef"
+  - "real federación española de fútbol"
+  - "spanish football federation"
+  careers: "https://rfef.es/es"
+  linkedin_name: ''
+  note: "Spanish football federation based in Las Rozas (Madrid); marketing, sponsorship, events and communications."
+  added: research (Nov 2026)
+- id: madrid-liga-f
+  name: "Liga F"
+  city: madrid
+  category: sport
+  priority: B
+  aliases:
+  - "liga f"
+  - "liga f moeve"
+  - "liga profesional de fútbol femenino"
+  careers: "https://ligaf.es/"
+  linkedin_name: ''
+  note: "Professional women's football league of Spain (Madrid office); sponsorship, brand and content."
+  added: research (Nov 2026)
+- id: madrid-live-nation
+  name: "Live Nation Spain"
+  city: madrid
+  category: agency_events
+  priority: B
+  aliases:
+  - "live nation spain"
+  - "live nation españa"
+  - "mad cool"
+  careers: "https://careers.livenationentertainment.com/"
+  watch: "https://careers.livenationentertainment.com/"
+  linkedin_name: ''
+  note: "Concert and festival promoter (Mad Cool and arena tours); sponsorship and brand partnership roles in Madrid."
+  added: research (Nov 2026)
+- id: madrid-ifema
+  name: "IFEMA Madrid"
+  city: madrid
+  category: agency_events
+  priority: B
+  aliases:
+  - "ifema"
+  - "ifema madrid"
+  careers: "https://www.ifema.es/contacto/trabaja-con-nosotros"
+  watch: "https://www.ifema.es/contacto/trabaja-con-nosotros"
+  linkedin_name: ''
+  note: "Madrid trade-fair and events organiser (Mercedes-Benz Fashion Week Madrid, FITUR, Salón Look beauty fair); internships and marketing roles."
+  added: research (Nov 2026)
+- id: madrid-rayo-vallecano
+  name: "Rayo Vallecano"
+  city: madrid
+  category: sport
+  priority: C
+  aliases:
+  - "rayo vallecano"
+  - "rayo"
+  careers: "https://www.rayovallecano.es/"
+  linkedin_name: ''
+  note: "LaLiga football club in Vallecas, Madrid; marketing, sponsorship and fan engagement."
+  added: research (Nov 2026)
+- id: madrid-getafe-cf
+  name: "Getafe CF"
+  city: madrid
+  category: sport
+  priority: C
+  aliases:
+  - "getafe cf"
+  - "getafe"
+  careers: "https://www.getafecf.com/"
+  linkedin_name: ''
+  note: "LaLiga football club in the Madrid metro area; commercial and marketing roles."
+  added: research (Nov 2026)
+- id: lisbon-pondera
+  name: "Pondera"
+  city: lisbon
+  category: agency_pr
+  priority: A
+  aliases:
+  - "pondera"
+  - "pondera comunicação"
+  careers: "https://www.pondera.pt/"
+  linkedin_name: ''
+  note: "PR and press-relations agency specialised in luxury, beauty and lifestyle brands."
+  added: research (Nov 2026)
+- id: lisbon-press-club
+  name: "Press Club"
+  city: lisbon
+  category: agency_pr
+  priority: A
+  aliases:
+  - "press club"
+  - "pressclub"
+  careers: "https://www.pressclub.pt/"
+  linkedin_name: ''
+  note: "Communications and PR agency since 1997 (Av. 5 de Outubro): PR, events, press office, influence marketing and showroom for fashion/lifestyle brands."
+  added: research (Nov 2026)
+- id: lisbon-feeling
+  name: "Feeling"
+  city: lisbon
+  category: agency_pr
+  priority: B
+  aliases:
+  - "feeling"
+  - "feeling agência"
+  careers: "https://www.feeling.pt/"
+  linkedin_name: ''
+  note: "Marketing and communication agency for fashion, beauty and lifestyle: campaigns, social media, PR, influencer partnerships."
+  added: research (Nov 2026)
+- id: lisbon-dita-agencia
+  name: "DITA Agência"
+  city: lisbon
+  category: agency
+  priority: B
+  aliases:
+  - "dita agência"
+  - "dita agencia"
+  - "dita"
+  careers: "https://www.ditaagencia.pt/"
+  linkedin_name: ''
+  note: "Influencer and creator-marketing agency (KOL, influencer and content-creator campaigns for brands)."
+  added: research (Nov 2026)
+- id: lisbon-youngnetwork
+  name: "YoungNetwork Group"
+  city: lisbon
+  category: agency_pr
+  priority: A
+  aliases:
+  - "youngnetwork group"
+  - "youngnetwork"
+  - "yng"
+  careers: "https://www.youngnetworkgroup.com/"
+  linkedin_name: ''
+  note: "Independent marketing group with PR, brand activation & events, digital (Alice) and creative (Carmen) units; consumer brand clients."
+  added: research (Nov 2026)
+- id: lisbon-lift-consulting
+  name: "Lift Consulting"
+  city: lisbon
+  category: agency_pr
+  priority: B
+  aliases:
+  - "lift"
+  - "lift consulting"
+  - "lift world"
+  careers: "https://lift.com.pt/"
+  linkedin_name: ''
+  note: "Communications/PR consultancy ranked first in the Scopen Portugal barometer; consumer and corporate clients."
+  added: research (Nov 2026)
+- id: lisbon-deep-attitude
+  name: "Deep Attitude"
+  city: lisbon
+  category: agency_events
+  priority: B
+  aliases:
+  - "deep attitude"
+  - "deepatt"
+  careers: "https://www.deepatt.pt/"
+  linkedin_name: ''
+  note: "Communications, events and PR agency: corporate events, brand activations and digital marketing."
+  added: research (Nov 2026)
+- id: lisbon-duzentos
+  name: "Duzentos"
+  city: lisbon
+  category: agency_events
+  priority: B
+  aliases:
+  - "duzentos"
+  careers: "https://duzentos.pt/recrutamento/"
+  watch: "https://duzentos.pt/recrutamento/"
+  linkedin_name: ''
+  note: "Event and activation agency: product launches, urban activations, roadshows, pop-ups, sampling and street marketing."
+  added: research (Nov 2026)
+- id: lisbon-prestigio
+  name: "Prestigio"
+  city: lisbon
+  category: agency_events
+  priority: C
+  aliases:
+  - "prestigio"
+  - "prestígio eventos"
+  careers: "https://prestigio.pt/"
+  linkedin_name: ''
+  note: "Creative events agency: corporate events, brand activations and live experiences across Portugal."
+  added: research (Nov 2026)
+- id: lisbon-marketshow
+  name: "MARKETSHOW"
+  city: lisbon
+  category: agency_events
+  priority: C
+  aliases:
+  - "marketshow"
+  careers: "https://marketshow.pt/"
+  linkedin_name: ''
+  note: "Brand-activation agency: experiential, street and guerrilla marketing, live events production."
+  added: research (Nov 2026)
+- id: lisbon-everything-is-new
+  name: "Everything is New"
+  city: lisbon
+  category: agency_events
+  priority: A
+  aliases:
+  - "everything is new"
+  - "nos alive"
+  careers: "https://everythingisnew.pt/"
+  linkedin_name: ''
+  note: "Lisbon concert and festival promoter (NOS Alive); sponsorship, partnerships and festival marketing."
+  added: research (Nov 2026)
+- id: lisbon-musica-no-coracao
+  name: "Música no Coração"
+  city: lisbon
+  category: agency_events
+  priority: B
+  aliases:
+  - "música no coração"
+  - "musica no coracao"
+  - "super bock super rock"
+  - "meo sudoeste"
+  careers: "https://musicanocoracao.com/"
+  linkedin_name: ''
+  note: "Festival and concert promoter (Super Bock Super Rock, MEO Sudoeste, Sumol Summer Fest); brand partnerships."
+  added: research (Nov 2026)
+- id: lisbon-benamor
+  name: "Benamôr"
+  city: lisbon
+  category: beauty
+  priority: A
+  aliases:
+  - "benamôr"
+  - "benamor"
+  - "benamor 1925"
+  careers: "https://benamor1925.com/pages/join-our-team"
+  watch: "https://benamor1925.com/pages/join-our-team"
+  linkedin_name: ''
+  note: "Lisbon heritage cosmetics brand (since 1925) with own stores and international retail distribution."
+  added: research (Nov 2026)
+- id: lisbon-loja-das-meias
+  name: "Loja das Meias"
+  city: lisbon
+  category: luxury
+  priority: B
+  aliases:
+  - "loja das meias"
+  careers: "https://www.lojadasmeias.pt/pages/recrutamento"
+  watch: "https://www.lojadasmeias.pt/pages/recrutamento"
+  linkedin_name: ''
+  note: "Historic Lisbon luxury multi-brand fashion and beauty retailer (Amoreiras, Cascais) with e-commerce."
+  added: research (Nov 2026)
+- id: lisbon-stivali
+  name: "Stivali"
+  city: lisbon
+  category: luxury
+  priority: B
+  aliases:
+  - "stivali"
+  careers: "https://stivali.pt/"
+  linkedin_name: ''
+  note: "Lisbon designer-fashion multi-brand store (Avenida da Liberdade) and e-commerce."
+  added: research (Nov 2026)
+- id: lisbon-sacoor-brothers
+  name: "Sacoor Brothers"
+  city: lisbon
+  category: luxury
+  priority: B
+  aliases:
+  - "sacoor brothers"
+  - "sacoor"
+  careers: "https://pt.sacoorbrothers.com/en/pages/careers"
+  watch: "https://pt.sacoorbrothers.com/en/pages/careers"
+  linkedin_name: ''
+  note: "Lisbon-headquartered premium fashion brand with international store network."
+  added: research (Nov 2026)
+- id: lisbon-boutique-dos-relogios
+  name: "Boutique dos Relógios"
+  city: lisbon
+  category: luxury
+  priority: C
+  aliases:
+  - "boutique dos relógios"
+  - "boutique dos relogios"
+  - "bdr"
+  careers: "https://boutiquedosrelogios.pt/pt/recrutamento"
+  watch: "https://boutiquedosrelogios.pt/pt/recrutamento"
+  linkedin_name: ''
+  note: "Luxury watch and jewellery retailer (Torres group) with Lisbon boutiques; brand events and CRM."
+  added: research (Nov 2026)
+- id: lisbon-sport-tv
+  name: "Sport TV"
+  city: lisbon
+  category: sport
+  priority: B
+  aliases:
+  - "sport tv"
+  - "sporttv"
+  careers: "https://www.sporttv.pt/recrutamento/"
+  watch: "https://www.sporttv.pt/recrutamento/"
+  linkedin_name: ''
+  note: "Portuguese premium sports TV network (Lisbon); marketing, partnerships and content roles."
+  added: research (Nov 2026)
+- id: lisbon-primetag
+  name: "Primetag"
+  city: lisbon
+  category: startup
+  priority: C
+  aliases:
+  - "primetag"
+  careers: "https://primetag.com/"
+  linkedin_name: ''
+  note: "Lisbon-founded influencer-marketing intelligence platform used by beauty and fashion brands; customer success/marketing roles."
+  added: research (Nov 2026)
+- id: amsterdam-simplypr
+  name: "SimplyPR"
+  city: amsterdam
+  category: agency_pr
+  priority: A
+  aliases:
+  - "simplypr"
+  - "simply pr"
+  careers: "https://simplypr.nl/contact/jobs"
+  watch: "https://simplypr.nl/contact/jobs"
+  linkedin_name: ''
+  note: "Lifestyle PR agency in central Amsterdam: PR, influencer marketing and events (de Bijenkorf, Hermès, Paula's Choice, Marie-Stella-Maris, POM Amsterdam)."
+  added: research (Nov 2026)
+- id: amsterdam-mooi-agency
+  name: "MOOI the agency"
+  city: amsterdam
+  category: agency_pr
+  priority: A
+  aliases:
+  - "mooi the agency"
+  - "mooi agency"
+  - "mooi"
+  careers: "https://www.mooitheagency.com/onze-vacatures/"
+  watch: "https://www.mooitheagency.com/onze-vacatures/"
+  linkedin_name: ''
+  note: "PR and influencer-marketing agency (since 2007) working with micro and mega influencers for lifestyle and beauty brands."
+  added: research (Nov 2026)
+- id: amsterdam-new-kith
+  name: "New Kith"
+  city: amsterdam
+  category: agency
+  priority: B
+  aliases:
+  - "new kith"
+  - "newkith"
+  careers: "https://newkith.com/jobs"
+  watch: "https://newkith.com/jobs"
+  linkedin_name: ''
+  note: "Creative influencer-marketing agency for the Netherlands and Belgium, HQ Amsterdam."
+  added: research (Nov 2026)
+- id: amsterdam-influencer-agency
+  name: "Influencer Agency"
+  city: amsterdam
+  category: agency
+  priority: B
+  aliases:
+  - "influencer agency"
+  - "influenceragency"
+  careers: "https://influenceragency.com/"
+  linkedin_name: ''
+  note: "Influencer marketing and talent-partnership agency (Amsterdam, Brussels, Frankfurt) for Benelux and DACH campaigns."
+  added: research (Nov 2026)
+- id: amsterdam-dutch-standard-events
+  name: "Dutch Standard Events"
+  city: amsterdam
+  category: agency_events
+  priority: C
+  aliases:
+  - "dutch standard"
+  - "dutch standard events"
+  careers: "https://www.dutchstandardevents.com/"
+  linkedin_name: ''
+  note: "Event agency: brand events and activations (festival booths, pop-up stores), corporate events."
+  added: research (Nov 2026)
+- id: amsterdam-groundbreakers
+  name: "The Groundbreakers"
+  city: amsterdam
+  category: agency_events
+  priority: C
+  aliases:
+  - "the groundbreakers"
+  - "groundbreakers"
+  careers: "https://thegroundbreakers.nl/"
+  linkedin_name: ''
+  note: "Full-service brand-experience agency in Amsterdam."
+  added: research (Nov 2026)
+- id: amsterdam-indie
+  name: "Indie Amsterdam"
+  city: amsterdam
+  category: agency
+  priority: B
+  aliases:
+  - "indie amsterdam"
+  - "indie"
+  careers: "https://www.indie-amsterdam.com/jobs"
+  watch: "https://www.indie-amsterdam.com/jobs"
+  linkedin_name: ''
+  note: "Independent creative agency with consumer-brand clients (FMCG, retail, lifestyle)."
+  added: research (Nov 2026)
+- id: amsterdam-anomaly
+  name: "Anomaly Amsterdam"
+  city: amsterdam
+  category: agency
+  priority: B
+  aliases:
+  - "anomaly"
+  - "anomaly amsterdam"
+  careers: "https://anomaly.com/"
+  linkedin_name: ''
+  note: "Amsterdam office of independent creative agency Anomaly; global consumer brands."
+  added: research (Nov 2026)
+- id: amsterdam-selmore
+  name: "Selmore"
+  city: amsterdam
+  category: agency
+  priority: C
+  aliases:
+  - "selmore"
+  careers: "https://selmore.com/"
+  linkedin_name: ''
+  note: "Independent Amsterdam creative agency with Dutch consumer brands."
+  added: research (Nov 2026)
+- id: amsterdam-suitsupply
+  name: "Suitsupply"
+  city: amsterdam
+  category: luxury
+  priority: A
+  aliases:
+  - "suitsupply"
+  - "suistudio"
+  careers: "https://careersatsuitsupply.com/en-us"
+  watch: "https://careersatsuitsupply.com/en-us"
+  linkedin_name: ''
+  note: "Amsterdam-headquartered premium menswear brand with global store network; marketing, PR, events and retail roles."
+  added: research (Nov 2026)
+- id: amsterdam-filling-pieces
+  name: "Filling Pieces"
+  city: amsterdam
+  category: luxury
+  priority: A
+  aliases:
+  - "filling pieces"
+  careers: "https://www.fillingpieces.com/"
+  linkedin_name: ''
+  note: "Amsterdam premium sneaker and apparel brand; brand, wholesale, community and collaborations marketing."
+  added: research (Nov 2026)
+- id: amsterdam-patta
+  name: "Patta"
+  city: amsterdam
+  category: luxury
+  priority: B
+  aliases:
+  - "patta"
+  careers: "https://patta.nl/pages/careers"
+  linkedin_name: ''
+  note: "Amsterdam streetwear brand and store with global collaborations (Nike, etc.)."
+  added: research (Nov 2026)
+- id: amsterdam-denham
+  name: "Denham"
+  city: amsterdam
+  category: luxury
+  priority: B
+  aliases:
+  - "denham"
+  - "denham the jeanmaker"
+  careers: "https://jobs.denhamthejeanmaker.com/"
+  linkedin_name: ''
+  note: "Amsterdam premium denim brand with stores and wholesale in Europe and Asia."
+  added: research (Nov 2026)
+- id: amsterdam-fabienne-chapot
+  name: "Fabienne Chapot"
+  city: amsterdam
+  category: luxury
+  priority: B
+  aliases:
+  - "fabienne chapot"
+  careers: "https://www.fabiennechapot.com/pages/careers"
+  watch: "https://www.fabiennechapot.com/pages/careers"
+  linkedin_name: ''
+  note: "Dutch premium womenswear brand (Amsterdam area) with own stores and wholesale."
+  added: research (Nov 2026)
+- id: amsterdam-mr-marvis
+  name: "Mr Marvis"
+  city: amsterdam
+  category: startup
+  priority: B
+  aliases:
+  - "mr marvis"
+  - "mrmarvis"
+  careers: "https://careers.mrmarvis.com/"
+  feed: {type: teamtailor, url: "https://careers.mrmarvis.com"}
+  linkedin_name: ''
+  note: "Amsterdam D2C premium menswear (shorts, chinos) scale-up with performance and brand marketing."
+  added: research (Nov 2026)
+- id: amsterdam-paula-s-choice
+  name: "Paula's Choice EMEA"
+  city: amsterdam
+  category: beauty
+  priority: A
+  aliases:
+  - "paula's choice"
+  - "paulas choice"
+  careers: "https://www.paulaschoice.com/careers"
+  watch: "https://www.paulaschoice.com/careers"
+  linkedin_name: ''
+  note: "Skincare brand (Unilever Prestige) with European HQ in Amsterdam; brand, CRM, influencer and e-commerce marketing."
+  added: research (Nov 2026)
+- id: amsterdam-jde-peet-s
+  name: "JDE Peet's"
+  city: amsterdam
+  category: fmcg
+  priority: A
+  aliases:
+  - "jde peet's"
+  - "jde peets"
+  - "jacobs douwe egberts"
+  - "douwe egberts"
+  careers: "https://www.jdepeets.com/careers/exploreopportunities/"
+  watch: "https://www.jdepeets.com/careers/exploreopportunities/"
+  linkedin_name: ''
+  note: "Amsterdam-headquartered coffee and tea FMCG company (Douwe Egberts, L'OR, Jacobs, Pickwick); brand, trade and category marketing."
+  added: research (Nov 2026)
+- id: amsterdam-magnum-ice-cream
+  name: "The Magnum Ice Cream Company"
+  city: amsterdam
+  category: fmcg
+  priority: A
+  aliases:
+  - "magnum ice cream company"
+  - "tmicc"
+  - "magnum"
+  - "ben & jerry's"
+  careers: "https://www.magnumicecream.com/"
+  linkedin_name: ''
+  note: "Ice-cream company demerged from Unilever (Magnum, Ben & Jerry's, Cornetto) with global HQ in Amsterdam."
+  added: research (Nov 2026)
+- id: amsterdam-deckers-brands
+  name: "Deckers Brands EMEA"
+  city: amsterdam
+  category: sport
+  priority: B
+  aliases:
+  - "deckers"
+  - "deckers brands"
+  - "hoka"
+  - "ugg"
+  careers: "https://deckers.wd5.myworkdayjobs.com/en-US/Deckers"
+  feed: {type: workday, url: "https://deckers.wd5.myworkdayjobs.com/Deckers"}
+  linkedin_name: ''
+  note: "EMEA hub (Amsterdam) of Deckers (HOKA running, UGG, Teva); brand, sports and athlete marketing."
+  added: research (Nov 2026)
+- id: amsterdam-hema
+  name: "HEMA"
+  city: amsterdam
+  category: retail
+  priority: B
+  aliases:
+  - "hema"
+  careers: "https://jobs.hema.com/nl"
+  watch: "https://jobs.hema.com/nl"
+  linkedin_name: ''
+  note: "Amsterdam-headquartered Dutch variety retailer with own-label beauty and personal care; brand and category marketing."
+  added: research (Nov 2026)
+- id: amsterdam-onefit
+  name: "OneFit"
+  city: amsterdam
+  category: startup
+  priority: C
+  aliases:
+  - "onefit"
+  careers: "https://onefit.com/"
+  linkedin_name: ''
+  note: "Amsterdam fitness-subscription startup giving access to gyms and studios (NL, BE, DE)."
+  added: research (Nov 2026)
+- id: amsterdam-mojo-concerts
+  name: "Mojo Concerts"
+  city: amsterdam
+  category: agency_events
+  priority: B
+  aliases:
+  - "mojo"
+  - "mojo concerts"
+  - "live nation netherlands"
+  careers: "https://www.mojo.nl/over-mojo/vacatures"
+  watch: "https://www.mojo.nl/over-mojo/vacatures"
+  linkedin_name: ''
+  note: "Leading Dutch concert and festival promoter (Live Nation; North Sea Jazz, Down The Rabbit Hole); partnerships and marketing."
+  added: research (Nov 2026)
+- id: amsterdam-id-and-t
+  name: "ID&T"
+  city: amsterdam
+  category: agency_events
+  priority: B
+  aliases:
+  - "id&t"
+  - "idt"
+  careers: "https://idt.nl/jobs/"
+  watch: "https://idt.nl/jobs/"
+  linkedin_name: ''
+  note: "Amsterdam dance-festival and events organiser (Mysteryland, Sensation); brand partnerships and festival marketing."
+  added: research (Nov 2026)
+- id: amsterdam-johan-cruijff-arena
+  name: "Johan Cruijff ArenA"
+  city: amsterdam
+  category: sport
+  priority: B
+  aliases:
+  - "johan cruijff arena"
+  - "johan cruyff arena"
+  - "amsterdam arena"
+  careers: "https://www.johancruijffarena.nl/ontdek-de-arena/werken-bij/"
+  watch: "https://www.johancruijffarena.nl/ontdek-de-arena/werken-bij/"
+  linkedin_name: ''
+  note: "Stadium company (home of Ajax, concerts, events); partnerships, hospitality and event marketing."
+  added: research (Nov 2026)
+- id: vienna-sister-act-public-relations
+  name: "SISTER ACT Public Relations"
+  city: vienna
+  category: agency_pr
+  priority: A
+  aliases:
+  - "sister act"
+  - "sister act public relations"
+  - "sister act pr"
+  careers: "https://sisteract.at/en"
+  linkedin_name: ''
+  note: "PR agency (1010 Wien, since 2016) for lifestyle, fashion, beauty and art: press, influencer and blogger relations for brands and start-ups."
+  added: research (Nov 2026)
+- id: vienna-vibe
+  name: "VIBE Vienna"
+  city: vienna
+  category: agency_pr
+  priority: A
+  aliases:
+  - "vibe vienna"
+  - "vibe vienna pr"
+  careers: "https://www.vibevienna.at/en"
+  linkedin_name: ''
+  note: "PR & communications agency for lifestyle, beauty, fashion, design and culture: press relations, influencer relations, events and store openings."
+  added: research (Nov 2026)
+- id: vienna-glam-communications
+  name: "Glam Communications"
+  city: vienna
+  category: agency_pr
+  priority: A
+  aliases:
+  - "glam communications"
+  - "glam pr"
+  careers: "https://www.glam-communications.eu/home-en"
+  linkedin_name: ''
+  note: "PR agency specialised in beauty, fashion and lifestyle with influencer-relations service."
+  added: research (Nov 2026)
+- id: vienna-loebell-nordberg
+  name: "LOEBELL NORDBERG"
+  city: vienna
+  category: agency_pr
+  priority: B
+  aliases:
+  - "loebell nordberg"
+  - "loebellnordberg"
+  careers: "https://www.loebellnordberg.com/"
+  linkedin_name: ''
+  note: "PR agency for corporate and lifestyle brands; press relations, events and influencer work."
+  added: research (Nov 2026)
+- id: vienna-himmelhoch
+  name: "Himmelhoch"
+  city: vienna
+  category: agency_pr
+  priority: B
+  aliases:
+  - "himmelhoch"
+  - "himmelhoch pr"
+  careers: "https://www.himmelhoch.at/karriere/"
+  watch: "https://www.himmelhoch.at/karriere/"
+  linkedin_name: ''
+  note: "Vienna PR and communications agency with consumer, lifestyle and tourism clients."
+  added: research (Nov 2026)
+- id: vienna-ikp
+  name: "ikp Wien"
+  city: vienna
+  category: agency_pr
+  priority: C
+  aliases:
+  - "ikp"
+  - "ikp wien"
+  - "ikp austria"
+  careers: "https://ikp.at/de/karriere/"
+  watch: "https://ikp.at/de/karriere/"
+  linkedin_name: ''
+  note: "Austrian PR agency (Vienna, Salzburg, Vorarlberg) with consumer and corporate clients."
+  added: research (Nov 2026)
+- id: vienna-broox-media
+  name: "Broox Media"
+  city: vienna
+  category: agency
+  priority: B
+  aliases:
+  - "broox media"
+  - "broox"
+  careers: "https://brooxmedia.com/karriere/"
+  watch: "https://brooxmedia.com/karriere/"
+  linkedin_name: ''
+  note: "Influencer management and marketing agency for lifestyle, beauty and fashion creators in DACH."
+  added: research (Nov 2026)
+- id: vienna-elijah-entertainment
+  name: "Elijah Entertainment"
+  city: vienna
+  category: agency
+  priority: B
+  aliases:
+  - "elijah entertainment"
+  - "ee influencer management"
+  careers: "https://elijah-entertainment.com/jobs"
+  watch: "https://elijah-entertainment.com/jobs"
+  linkedin_name: ''
+  note: "Influencer management and campaign agency representing creators and running brand campaigns in DACH."
+  added: research (Nov 2026)
+- id: vienna-stargate
+  name: "Stargate Group"
+  city: vienna
+  category: agency_events
+  priority: A
+  aliases:
+  - "stargate group"
+  - "stargate"
+  careers: "https://www.stargategroup.com/"
+  linkedin_name: ''
+  note: "Creative and live-marketing agency (35 people; Eventex top-10 worldwide 2024): brand campaigns, events, roadshows and promotions; separate promotion jobs portal."
+  added: research (Nov 2026)
+- id: vienna-headevent
+  name: "Headevent"
+  city: vienna
+  category: agency_events
+  priority: C
+  aliases:
+  - "headevent"
+  - "head event"
+  careers: "https://www.headevent.at/"
+  linkedin_name: ''
+  note: "Event agency for corporate events, summer parties and moderated events."
+  added: research (Nov 2026)
+- id: vienna-wwp
+  name: "WWP Group"
+  city: vienna
+  category: agency
+  priority: B
+  aliases:
+  - "wwp group"
+  - "wwp"
+  careers: "https://wwp-group.com/karriere"
+  watch: "https://wwp-group.com/karriere"
+  linkedin_name: ''
+  note: "Brand, communication and sports-sponsorship agency (Cologne, Munich, Vienna, Dornbirn, Ruggell); e.g. waterdrop tennis sponsorship."
+  added: research (Nov 2026)
+- id: vienna-european-handball-federation
+  name: "European Handball Federation (EHF / EHF Marketing)"
+  city: vienna
+  category: sport
+  priority: B
+  aliases:
+  - "ehf"
+  - "european handball federation"
+  - "ehf marketing"
+  - "ehf champions league"
+  careers: "https://www.eurohandball.com/"
+  linkedin_name: ''
+  note: "Vienna-based European handball governing body and its marketing company (EHF Champions League, EHF EURO events); marketing, sponsorship, events."
+  added: research (Nov 2026)
+- id: vienna-erste-bank-open
+  name: "Erste Bank Open"
+  city: vienna
+  category: sport
+  priority: B
+  aliases:
+  - "erste bank open"
+  - "e|motion management"
+  careers: "https://www.erstebank-open.com/de-at/event/join-our-team"
+  watch: "https://www.erstebank-open.com/de-at/event/join-our-team"
+  linkedin_name: ''
+  note: "ATP 500 tennis tournament at Wiener Stadthalle; sponsorship, hospitality and event marketing team."
+  added: research (Nov 2026)
+- id: vienna-osterreichische-fu-ball-bundesliga
+  name: "Österreichische Fußball-Bundesliga"
+  city: vienna
+  category: sport
+  priority: B
+  aliases:
+  - "österreichische fußball-bundesliga"
+  - "bundesliga österreich"
+  - "admiral bundesliga"
+  careers: "https://www.bundesliga.at/de"
+  linkedin_name: ''
+  note: "Austrian professional football league operator (Vienna); marketing, partnerships, media and events."
+  added: research (Nov 2026)
+- id: vienna-laola1
+  name: "LAOLA1"
+  city: vienna
+  category: sport
+  priority: B
+  aliases:
+  - "laola1"
+  - "laola 1"
+  careers: "https://www.laola1.at/de/"
+  linkedin_name: ''
+  note: "Austria's leading online sports media platform (Vienna); content, partnerships and marketing."
+  added: research (Nov 2026)
+- id: vienna-capitals
+  name: "Vienna Capitals"
+  city: vienna
+  category: sport
+  priority: C
+  aliases:
+  - "vienna capitals"
+  - "spusu vienna capitals"
+  careers: "https://www.vienna-capitals.at/"
+  linkedin_name: ''
+  note: "Vienna ice-hockey club (ICE Hockey League); sponsorship, matchday and marketing."
+  added: research (Nov 2026)
+- id: vienna-do-and
+  name: "DO & CO"
+  city: vienna
+  category: luxury
+  priority: B
+  aliases:
+  - "do & co"
+  - "do&co"
+  - "demel"
+  careers: "https://careers.doco.com/en/"
+  watch: "https://careers.doco.com/en/"
+  linkedin_name: ''
+  note: "Vienna-headquartered premium catering and hospitality group (F1, UEFA, Demel); events and premium hospitality marketing."
+  added: research (Nov 2026)
+- id: vienna-hotel-sacher
+  name: "Hotel Sacher Wien"
+  city: vienna
+  category: luxury
+  priority: C
+  aliases:
+  - "hotel sacher"
+  - "sacher"
+  - "original sacher-torte"
+  careers: "https://www.sacher.com/en/jobs-and-careers/"
+  watch: "https://www.sacher.com/en/jobs-and-careers/"
+  linkedin_name: ''
+  note: "Luxury hotel and Sacher-Torte brand (cafés, shop, e-commerce); marketing, PR and events."
+  added: research (Nov 2026)
+- id: vienna-j-and-l-lobmeyr
+  name: "J. & L. Lobmeyr"
+  city: vienna
+  category: luxury
+  priority: C
+  aliases:
+  - "lobmeyr"
+  - "j. & l. lobmeyr"
+  careers: "https://www.lobmeyr.at/"
+  linkedin_name: ''
+  note: "Historic Viennese luxury glass and crystal manufacturer with flagship store on Kärntner Straße."
+  added: research (Nov 2026)
+- id: vienna-kotanyi
+  name: "Kotányi"
+  city: vienna
+  category: fmcg
+  priority: B
+  aliases:
+  - "kotányi"
+  - "kotanyi"
+  careers: "https://www.kotanyi.com/en/about-us/career/"
+  watch: "https://www.kotanyi.com/en/about-us/career/"
+  linkedin_name: ''
+  note: "Spice and herbs FMCG brand headquartered in Wolkersdorf near Vienna, selling in 20+ CEE countries; brand and trade marketing."
+  added: research (Nov 2026)
+- id: vienna-nom
+  name: "NÖM"
+  city: vienna
+  category: fmcg
+  priority: C
+  aliases:
+  - "nöm"
+  - "noem"
+  - "nöm ag"
+  careers: "https://www.noem.at/karriere#offene-stellen"
+  watch: "https://www.noem.at/karriere#offene-stellen"
+  linkedin_name: ''
+  note: "Austrian dairy brand (Baden, ~30 km from Vienna; fru fru, NÖM Mix); brand and trade marketing."
+  added: research (Nov 2026)
+- id: vienna-tchibo
+  name: "Tchibo Austria"
+  city: vienna
+  category: fmcg
+  priority: C
+  aliases:
+  - "tchibo"
+  - "tchibo eduscho"
+  - "eduscho"
+  careers: "https://www.tchibo.at/"
+  linkedin_name: ''
+  note: "Austrian subsidiary (Vienna) of coffee and consumer-goods retailer Tchibo/Eduscho; trade and brand marketing."
+  added: research (Nov 2026)
+- id: vienna-john-harris-fitness
+  name: "John Harris Fitness"
+  city: vienna
+  category: sport
+  priority: C
+  aliases:
+  - "john harris fitness"
+  - "john harris"
+  careers: "https://www.johnharris.at/en/career/open-jobs.html"
+  watch: "https://www.johnharris.at/en/career/open-jobs.html"
+  linkedin_name: ''
+  note: "Premium fitness club chain in Vienna and Austria; marketing and member experience."
+  added: research (Nov 2026)

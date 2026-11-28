@@ -32,32 +32,41 @@ Not used, and why:
 - kreativ.hu állás (Budapest): the site currently lists no jobs
 - Glassdoor, Google Jobs: no free access that works from a server
 
-## Companies (298, 56 with their own job feed)
+## Companies (443, 62 with their own job feed)
 
 Priority A companies are starred in the email. Every company is also matched by name on LinkedIn,
 Indeed and the job boards; "own feed" means its career site is read directly as well.
 
-### Budapest (89)
+### Budapest (114)
 
 | Company | Type | Priority | Own feed |
 |---|---|---|---|
 | Beiersdorf (NIVEA) Hungary | Beauty | A |  |
+| BigBag PR | Agency (PR) | A |  |
+| BioTechUSA | FMCG | A |  |
+| BO agency | Agency (events / sport) | A |  |
 | Budapest Sportiroda (BSI) | Sport | A |  |
 | Café Communications | Agency (creative / media) | A |  |
 | Coca-Cola HBC Hungary | FMCG | A |  |
 | Coty Hungary | Beauty | A |  |
 | Deep Creative Collective (THE DEEP CC) | Agency (creative / media) | A |  |
 | Diageo Budapest (marketing hub) | FMCG | A | Workday |
+| Florence Lifestyle Agency | Agency (PR) | A |  |
 | Hello Agency | Agency (events / sport) | A |  |
+| Hello PR | Agency (PR) | A |  |
 | Henkel Hungary (Consumer Brands) | Beauty | A |  |
 | L'Oréal Hungary | Beauty | A | Radancy |
 | McCann Budapest | Agency (creative / media) | A | Avature |
 | Mito | Agency (creative / media) | A |  |
+| Nanushka | Luxury & fashion | A |  |
 | Notino Hungary | Beauty | A |  |
 | PFR Influencer & Talent | Agency (creative / media) | A |  |
 | Procter & Gamble Budapest | FMCG | A | Phenom |
+| PS:PRovocative | Agency (PR) | A |  |
 | Red Bull Hungary | FMCG | A | SmartRecruiters |
 | The Coca-Cola Company (CEE hub) | FMCG | A | Workday |
+| Akció Rendezvényügynökség | Agency (events / sport) | B |  |
+| AllYouCanMove (AYCM) | Startup | B |  |
 | Avon Hungary | Beauty | B |  |
 | Bacardi Hungary | FMCG | B |  |
 | Borsodi Sörgyár (Molson Coors) | FMCG | B |  |
@@ -66,10 +75,13 @@ Indeed and the job boards; "own feed" means its career site is read directly as 
 | Dentsu Hungary | Agency (creative / media) | B | Workday |
 | dm Hungary | Retail | B |  |
 | Dog and Pony marketing agency | Agency (creative / media) | B |  |
+| Domino | Agency (creative / media) | B |  |
 | Douglas Hungary | Retail | B |  |
 | Dreher Breweries (Asahi) | FMCG | B |  |
+| feat. | Agency (creative / media) | B |  |
 | Ferencvárosi TC | Sport | B |  |
 | Ferrero Hungary | FMCG | B |  |
+| Haleon Hungary | FMCG | B |  |
 | Heineken Hungary | FMCG | B | SuccessFactors |
 | Helia-D (Pharmaforte) | Beauty | B |  |
 | Hell Energy | FMCG | B |  |
@@ -78,28 +90,38 @@ Indeed and the job boards; "own feed" means its career site is read directly as 
 | Hungarian Football Federation (MLSZ) | Sport | B |  |
 | Hungaroring Sport | Sport | B |  |
 | Hype&Hyper | Agency (creative / media) | B |  |
+| Jacsomedia | Agency (creative / media) | B |  |
 | Kirowski | Agency (creative / media) | B |  |
 | Live Nation Hungary | Agency (events / sport) | B |  |
 | Lounge Group | Agency (events / sport) | B |  |
 | Mars Hungary | FMCG | B | Workday |
 | Mondelez Hungary | FMCG | B | Workday |
+| Morpho | Agency (PR) | B |  |
 | Müller drogéria Hungary | Retail | B |  |
+| NEST Group | Agency (events / sport) | B |  |
 | Nestlé Hungary | FMCG | B | SuccessFactors |
 | Omnicom Media Group Hungary | Agency (creative / media) | B |  |
 | Opella (Sanofi Consumer Health) | FMCG | B | Workday |
 | PepsiCo Hungary | FMCG | B |  |
 | Pernod Ricard Hungary | FMCG | B | Workday |
+| Pierre Fabre Hungary | Beauty | B | Workday |
+| Positive Adamsky | Agency (creative / media) | B |  |
 | PR-Agent Communications | Agency (PR) | B |  |
 | Publicis Groupe Hungary | Agency (creative / media) | B |  |
 | SC Johnson Hungary | FMCG | B | Workday |
+| Scitec Nutrition | FMCG | B |  |
+| Spice Communication | Agency (creative / media) | B |  |
 | Szentkirályi Magyarország | FMCG | B |  |
 | Sziget Kft. | Agency (events / sport) | B |  |
 | Unilever Hungary | FMCG | B | Radancy |
 | Visual Europe Group | Agency (events / sport) | B |  |
 | VML Hungary | Agency (creative / media) | B | Greenhouse |
+| White Rabbit | Agency (creative / media) | B |  |
 | WPP Hungary (Ogilvy, Wavemaker, EssenceMediacom) | Agency (creative / media) | B | Greenhouse |
 | Zwack Unicum | FMCG | B |  |
 | BAT Hungary | FMCG | C |  |
+| Brightly | Agency (creative / media) | C |  |
+| Budapest Honvéd FC | Sport | C |  |
 | Danone Hungary | FMCG | C |  |
 | GoodTimes | Agency (events / sport) | C |  |
 | Grey Budapest | Agency (creative / media) | C |  |
@@ -114,6 +136,8 @@ Indeed and the job boards; "own feed" means its career site is read directly as 
 | Lidl Hungary | Retail | C |  |
 | Madison Communications | Agency (PR) | C |  |
 | MONDOM Communications | Agency (PR) | C |  |
+| MTK Budapest | Sport | C |  |
+| Oriflame Hungary | Beauty | C |  |
 | Philip Morris Hungary | FMCG | C |  |
 | Pick Szeged / Bonafarm | FMCG | C |  |
 | Polar | Agency (creative / media) | C |  |
@@ -126,19 +150,25 @@ Indeed and the job boards; "own feed" means its career site is read directly as 
 | TBWA Budapest | Agency (creative / media) | C |  |
 | TRAFIK | Agency (creative / media) | C |  |
 | Törley (Henkell Freixenet) | FMCG | C |  |
+| WanderRoads | Sport | C |  |
 | Wolt Hungary | Startup | C |  |
 | Yamuna | Beauty | C |  |
 | Zempléni Communications | Agency (PR) | C |  |
 | ZLATÁR PR | Agency (PR) | C |  |
 
-### Munich (49)
+### Munich (75)
 
 | Company | Type | Priority | Own feed |
 |---|---|---|---|
+| Agentur Stadtgespräch | Agency (PR) | A |  |
 | air up | Startup | A | Greenhouse |
+| ALPR | Agency (PR) | A |  |
 | Avantgarde | Agency (events / sport) | A |  |
 | Bears with Benefits | Startup | A |  |
 | Bogner | Luxury & fashion | A |  |
+| Boutique Blonde | Agency (PR) | A |  |
+| EAST END | Agency (events / sport) | A |  |
+| Escada | Luxury & fashion | A |  |
 | FC Bayern München | Sport | A |  |
 | Freeletics | Startup | A |  |
 | haebmau | Agency (PR) | A |  |
@@ -149,141 +179,216 @@ Indeed and the job boards; "own feed" means its career site is read directly as 
 | Serviceplan Group (Plan.Net, Mediaplus) | Agency (creative / media) | A |  |
 | The Garage | Agency (creative / media) | A |  |
 | Valentina Stahl Communications | Agency (PR) | A |  |
+| we love pr | Agency (PR) | A |  |
 | Westwing | Startup | A |  |
 | yfood | Startup | A | JOIN |
+| Apollo18 | Agency (creative / media) | B |  |
+| B2Sports | Agency (creative / media) | B |  |
 | Bergzeit | Startup | B |  |
 | BMW Group | Luxury & fashion | B |  |
 | CAA Sports / Brand Consulting Munich | Agency (events / sport) | B |  |
 | DAZN Germany | Sport | B |  |
+| DESATIV | Agency (creative / media) | B |  |
 | Develey | FMCG | B |  |
 | eGym | Startup | B | Ashby |
+| EHC Red Bull München | Sport | B |  |
 | Fashion Communications | Agency (creative / media) | B |  |
 | fischerAppelt (Munich) | Agency (PR) | B |  |
 | Heye (DDB) | Agency (creative / media) | B |  |
+| KESCH Event & Kommunikation | Agency (events / sport) | B |  |
+| kiecom | Agency (PR) | B |  |
 | Ludwig Beck | Retail | B |  |
+| LVMH Parfums & Kosmetik Deutschland | Beauty | B |  |
 | Oberpollinger (KaDeWe Group) | Retail | B |  |
+| Olympiapark München | Sport | B |  |
 | Ortovox | Sport | B |  |
 | Paulaner Brewery | FMCG | B |  |
 | Saint Elmo's | Agency (creative / media) | B |  |
 | Sechehaye PR | Agency (PR) | B |  |
+| Sisley Deutschland | Beauty | B |  |
+| Spaten-Löwenbräu (AB InBev Germany) | FMCG | B |  |
 | SportScheck | Sport | B |  |
+| Talbot Runhof | Luxury & fashion | B |  |
+| TSV 1860 München | Sport | B |  |
 | Wilde & Partner | Agency (PR) | B |  |
+| XOXO Communication | Agency (PR) | B |  |
 | Beauty PR Raacke | Agency (PR) | C |  |
 | Brands and Emotions | Agency (events / sport) | C |  |
 | HiPP (Pfaffenhofen) | FMCG | C |  |
 | Hirmer | Retail | C |  |
 | Interone (BBDO) | Agency (creative / media) | C |  |
+| KINEXON | Startup | C |  |
 | LIVE·TEAM Germany | Agency (events / sport) | C |  |
 | Lodenfrey | Retail | C |  |
+| Marc O'Polo | Luxury & fashion | C |  |
+| Mary Kay Cosmetics Germany | Beauty | C |  |
 | McDonald's Germany | FMCG | C |  |
 | Oberalp / Salewa Germany | Sport | C |  |
 | Off The Beaten Track Communications | Agency (PR) | C |  |
 | Personio | Startup | C |  |
+| Rodenstock | Luxury & fashion | C |  |
 | Rummenigge Sport Marketing | Agency (events / sport) | C |  |
+| SKH Sports | Agency (creative / media) | C |  |
 | Sport Schuster | Sport | C |  |
 | Sport1 | Sport | C |  |
+| Sports and Media | Agency (creative / media) | C |  |
 | Studio Whitelabel | Agency (creative / media) | C |  |
+| Territory (formerly webguerillas) | Agency (creative / media) | C |  |
 | Zeichen & Wunder | Agency (creative / media) | C |  |
 
-### Madrid (47)
+### Madrid (75)
 
 | Company | Type | Priority | Own feed |
 |---|---|---|---|
+| Chanel Spain | Beauty | A |  |
+| Courel Comunicación | Agency (PR) | A |  |
 | DAVID Madrid | Agency (creative / media) | A | Greenhouse |
+| Ebra Studio | Agency (PR) | A |  |
+| El Ganso | Luxury & fashion | A |  |
 | Estée Lauder Companies Spain | Beauty | A |  |
 | Fever | Startup | A | Greenhouse |
+| Gallery Room | Agency (PR) | A |  |
 | Idónea Comunicación | Agency (PR) | A |  |
 | L'Oréal Spain | Beauty | A | Radancy |
 | LaLiga | Sport | A |  |
 | LVMH Iberia / Loewe | Luxury & fashion | A |  |
 | Mahou San Miguel | FMCG | A |  |
 | NotaBene | Agency (PR) | A |  |
+| Piazza Comunicación | Agency (PR) | A |  |
 | Procter & Gamble Spain | FMCG | A | Phenom |
 | Red Bull Spain | FMCG | A | SmartRecruiters |
+| The Coca-Cola Company Iberia | FMCG | A | Workday |
 | &Rosas | Agency (creative / media) | B |  |
 | Atlético de Madrid | Sport | B |  |
+| Atrevia | Agency (PR) | B |  |
 | Beiersdorf Spain | Beauty | B |  |
 | Brand Dreamers Agency | Agency (creative / media) | B |  |
+| Canela PR | Agency (PR) | B |  |
 | Coca-Cola Europacific Partners Iberia | FMCG | B |  |
 | Diageo Spain | FMCG | B | Workday |
 | Dorna Sports (MotoGP) | Sport | B |  |
 | Douglas Spain | Retail | B |  |
 | Ecoalf | Startup | B |  |
 | El Corte Inglés | Retail | B |  |
+| Henko Sports | Agency (creative / media) | B |  |
+| IFEMA Madrid | Agency (events / sport) | B |  |
+| Liga F | Sport | B |  |
+| Live Nation Spain | Agency (events / sport) | B |  |
 | LLYC | Agency (PR) | B |  |
 | LOLA MullenLowe | Agency (creative / media) | B |  |
 | Lovely Agency | Agency (creative / media) | B |  |
+| MARCO | Agency (PR) | B |  |
 | Masstige Comunicación | Agency (PR) | B |  |
 | Mutua Madrid Open | Sport | B |  |
 | Myownpress Comunicación | Agency (PR) | B |  |
 | PepsiCo Iberia | FMCG | B |  |
 | Pernod Ricard Spain | FMCG | B | Workday |
+| Pompeii | Startup | B |  |
 | PS21 | Agency (creative / media) | B |  |
+| Real Federación Española de Fútbol (RFEF) | Sport | B |  |
 | Real Madrid CF | Sport | B |  |
+| Revlon / Elizabeth Arden Spain | Beauty | B | Greenhouse |
+| Samy Alliance (SamyRoad) | Agency (creative / media) | B |  |
 | Sephora Spain | Retail | B |  |
+| SOMOS Experiences | Agency (events / sport) | B |  |
 | Sra. Rushmore | Agency (creative / media) | B |  |
+| The Savvy PR | Agency (PR) | B |  |
+| Torres y Carrera | Agency (PR) | B |  |
+| VivaGym | Sport | B |  |
+| Agatha Ruiz de la Prada | Luxury & fashion | C |  |
 | Cabify | Startup | C | Greenhouse |
 | Calidad Pascual | FMCG | C |  |
+| Campofrío | FMCG | C |  |
 | COMM Media Group | Agency (PR) | C |  |
 | Decathlon Spain | Sport | C |  |
 | El Ruso de Rocky | Agency (creative / media) | C |  |
 | Fuego Camina Conmigo | Agency (creative / media) | C |  |
+| Getafe CF | Sport | C |  |
 | Joma | Sport | C |  |
 | Kreab Spain | Agency (PR) | C |  |
 | La Despensa | Agency (creative / media) | C |  |
+| MacGuffin | Agency (events / sport) | C |  |
 | Mondelez Iberia | FMCG | C | Workday |
 | Pingüino Torreblanca | Agency (creative / media) | C |  |
+| Rayo Vallecano | Sport | C |  |
 | Shackleton | Agency (creative / media) | C |  |
 | Socialmood | Agency (creative / media) | C |  |
+| Strock Sponsorship | Agency (creative / media) | C |  |
 | Tendam | Luxury & fashion | C |  |
 
-### Lisbon (29)
+### Lisbon (48)
 
 | Company | Type | Priority | Own feed |
 |---|---|---|---|
+| Benamôr | Beauty | A |  |
 | Ellephant | Agency (PR) | A |  |
+| Everything is New | Agency (events / sport) | A |  |
 | Farfetch | Luxury & fashion | A | Lever |
 | L'Oréal Portugal | Beauty | A | Radancy |
+| Pondera | Agency (PR) | A |  |
+| Press Club | Agency (PR) | A |  |
 | Red Bull Portugal | FMCG | A | SmartRecruiters |
 | SL Benfica | Sport | A |  |
 | Sporting CP | Sport | A |  |
 | Web Summit | Startup | A | Lever |
+| YoungNetwork Group | Agency (PR) | A |  |
 | Beiersdorf Portugal | Beauty | B |  |
 | Companhia das Soluções | Agency (PR) | B |  |
+| Deep Attitude | Agency (events / sport) | B |  |
+| DITA Agência | Agency (creative / media) | B |  |
+| Duzentos | Agency (events / sport) | B |  |
 | Fashion Clinic | Luxury & fashion | B |  |
+| Feeling | Agency (PR) | B |  |
+| Lift Consulting | Agency (PR) | B |  |
+| Loja das Meias | Luxury & fashion | B |  |
 | LPM Comunicação | Agency (PR) | B |  |
+| Música no Coração | Agency (events / sport) | B |  |
 | Nestlé Portugal | FMCG | B | SuccessFactors |
 | Portuguese Football Federation (FPF) | Sport | B |  |
+| Sacoor Brothers | Luxury & fashion | B |  |
 | Sociedade Central de Cervejas (Heineken PT) | FMCG | B | SuccessFactors |
 | SoraiaPedroso Boutique de Comunicação | Agency (PR) | B |  |
+| Sport TV | Sport | B |  |
+| Stivali | Luxury & fashion | B |  |
 | Stream and Tough Guy | Agency (creative / media) | B |  |
 | Unilever FIMA | FMCG | B | Radancy |
 | Barkyn | Startup | C |  |
+| Boutique dos Relógios | Luxury & fashion | C |  |
 | ComOn Group | Agency (creative / media) | C |  |
 | Decathlon Portugal | Sport | C |  |
 | El Corte Inglés Lisboa | Retail | C |  |
 | Fuel | Agency (creative / media) | C |  |
 | Innovagency | Agency (creative / media) | C |  |
 | Jerónimo Martins | Retail | C |  |
+| MARKETSHOW | Agency (events / sport) | C |  |
 | New Creativity | Agency (events / sport) | C |  |
 | NOSSA | Agency (creative / media) | C |  |
+| Prestigio | Agency (events / sport) | C |  |
+| Primetag | Startup | C |  |
 | Sumol+Compal | FMCG | C |  |
 | TEAM LEWIS Portugal | Agency (PR) | C |  |
 | Uzina | Agency (creative / media) | C |  |
 
-### Amsterdam (37)
+### Amsterdam (61)
 
 | Company | Type | Priority | Own feed |
 |---|---|---|---|
 | ASICS EMEA (Hoofddorp) | Sport | A |  |
 | De Bijenkorf | Retail | A |  |
 | DEPT (HQ) | Agency (creative / media) | A | Greenhouse |
+| Filling Pieces | Luxury & fashion | A |  |
 | Heineken (global HQ) | FMCG | A | SuccessFactors |
+| JDE Peet's | FMCG | A |  |
+| MOOI the agency | Agency (PR) | A |  |
 | Nike EMEA (Hilversum) | Sport | A | Workday |
+| Paula's Choice EMEA | Beauty | A |  |
 | PVH Europe (Tommy Hilfiger, Calvin Klein) | Luxury & fashion | A | SmartRecruiters |
 | Red Bull Netherlands | FMCG | A | SmartRecruiters |
 | Rituals Cosmetics | Beauty | A |  |
+| SimplyPR | Agency (PR) | A |  |
 | So PR Amsterdam | Agency (PR) | A |  |
+| Suitsupply | Luxury & fashion | A |  |
+| The Magnum Ice Cream Company | FMCG | A |  |
 | Tony's Chocolonely | Startup | A |  |
 | Under Armour EMEA | Sport | A |  |
 | Wieden+Kennedy Amsterdam | Agency (creative / media) | A | Greenhouse |
@@ -291,50 +396,80 @@ Indeed and the job boards; "own feed" means its career site is read directly as 
 | Ace & Tate | Startup | B |  |
 | Achtung! | Agency (creative / media) | B |  |
 | AFC Ajax | Sport | B |  |
+| Anomaly Amsterdam | Agency (creative / media) | B |  |
 | Ask Phill | Agency (creative / media) | B |  |
 | Basic-Fit (Hoofddorp) | Sport | B |  |
 | Cloudfactory | Agency (creative / media) | B |  |
 | Daily Paper | Startup | B |  |
+| Deckers Brands EMEA | Sport | B | Workday |
+| Denham | Luxury & fashion | B |  |
+| Fabienne Chapot | Luxury & fashion | B |  |
+| HEMA | Retail | B |  |
+| ID&T | Agency (events / sport) | B |  |
 | IMAGE PR Amsterdam | Agency (PR) | B |  |
+| Indie Amsterdam | Agency (creative / media) | B |  |
+| Influencer Agency | Agency (creative / media) | B |  |
+| Johan Cruijff ArenA | Sport | B |  |
+| Mojo Concerts | Agency (events / sport) | B |  |
+| Mr Marvis | Startup | B | Teamtailor |
+| New Kith | Agency (creative / media) | B |  |
 | Patagonia EMEA | Sport | B |  |
+| Patta | Luxury & fashion | B |  |
 | Skins Cosmetics | Retail | B |  |
 | Spice PR | Agency (PR) | B |  |
 | Unilever (Rotterdam) | FMCG | B | Radancy |
 | Dawn | Agency (creative / media) | C |  |
+| Dutch Standard Events | Agency (events / sport) | C |  |
 | Edelman Amsterdam | Agency (PR) | C | Workday |
 | G-Star RAW | Luxury & fashion | C |  |
 | Gummo | Agency (creative / media) | C |  |
 | KNVB (Zeist) | Sport | C |  |
 | Lucas Bols | FMCG | C |  |
 | Monks | Agency (creative / media) | C | Greenhouse |
+| OneFit | Startup | C |  |
 | Otrium | Startup | C |  |
 | Scotch & Soda | Luxury & fashion | C |  |
+| Selmore | Agency (creative / media) | C |  |
 | Superhero Cheesecake | Agency (creative / media) | C |  |
+| The Groundbreakers | Agency (events / sport) | C |  |
 | Weber Shandwick Amsterdam | Agency (PR) | C | Greenhouse |
 | Your Majesty | Agency (creative / media) | C |  |
 
-### Vienna (47)
+### Vienna (70)
 
 | Company | Type | Priority | Own feed |
 |---|---|---|---|
 | Beiersdorf Austria | Beauty | A |  |
 | BIPA | Retail | A |  |
+| Glam Communications | Agency (PR) | A |  |
 | Henkel CEE (Vienna) | Beauty | A |  |
 | L'Oréal Österreich | Beauty | A | Radancy |
 | Red Bull Austria | FMCG | A | SmartRecruiters |
+| SISTER ACT Public Relations | Agency (PR) | A |  |
+| Stargate Group | Agency (events / sport) | A |  |
+| VIBE Vienna | Agency (PR) | A |  |
 | Vienna City Marathon | Sport | A |  |
 | Almdudler | FMCG | B |  |
 | Barracuda Music | Agency (events / sport) | B |  |
 | Brau Union Österreich (Heineken) | FMCG | B | SuccessFactors |
+| Broox Media | Agency (creative / media) | B |  |
 | Coca-Cola HBC Austria | FMCG | B |  |
 | currycom | Agency (PR) | B |  |
 | Demner, Merlicek & Bergmann | Agency (creative / media) | B |  |
 | dm drogerie markt Österreich | Retail | B |  |
+| DO & CO | Luxury & fashion | B |  |
 | Douglas Austria | Retail | B |  |
 | Ecker & Partner | Agency (PR) | B |  |
+| Elijah Entertainment | Agency (creative / media) | B |  |
+| Erste Bank Open | Sport | B |  |
+| European Handball Federation (EHF / EHF Marketing) | Sport | B |  |
 | FK Austria Wien | Sport | B |  |
+| Himmelhoch | Agency (PR) | B |  |
 | Julius Meinl | FMCG | B |  |
 | Jung von Matt/DONAU | Agency (creative / media) | B |  |
+| Kotányi | FMCG | B |  |
+| LAOLA1 | Sport | B |  |
+| LOEBELL NORDBERG | Agency (PR) | B |  |
 | Manner | FMCG | B |  |
 | Marionnaud Austria | Retail | B |  |
 | Mondelez Austria | FMCG | B | Workday |
@@ -346,13 +481,21 @@ Indeed and the job boards; "own feed" means its career site is read directly as 
 | Unilever Austria | FMCG | B | Radancy |
 | Wien Nord | Agency (creative / media) | B |  |
 | Wilde & Partner Wien | Agency (PR) | B |  |
+| WWP Group | Agency (creative / media) | B |  |
 | ÖFB (Austrian Football Association) | Sport | B |  |
+| Österreichische Fußball-Bundesliga | Sport | B |  |
 | CAT Communications | Agency (PR) | C |  |
 | DDB Wien | Agency (creative / media) | C |  |
 | Grayling Austria | Agency (PR) | C |  |
 | Gurkerl (Rohlik) | Startup | C |  |
+| Headevent | Agency (events / sport) | C |  |
 | Heimat Wien | Agency (creative / media) | C |  |
+| Hotel Sacher Wien | Luxury & fashion | C |  |
+| ikp Wien | Agency (PR) | C |  |
+| J. & L. Lobmeyr | Luxury & fashion | C |  |
+| John Harris Fitness | Sport | C |  |
 | Kastner & Öhler / Steffl | Retail | C |  |
+| NÖM | FMCG | C |  |
 | Ogilvy Wien | Agency (creative / media) | C |  |
 | Palmers | Luxury & fashion | C |  |
 | Peek & Cloppenburg Austria | Luxury & fashion | C |  |
@@ -362,5 +505,7 @@ Indeed and the job boards; "own feed" means its career site is read directly as 
 | REWE International | Retail | C |  |
 | Schlumberger | FMCG | C |  |
 | SPAR Österreich | Retail | C |  |
+| Tchibo Austria | FMCG | C |  |
+| Vienna Capitals | Sport | C |  |
 | VML Austria | Agency (creative / media) | C | Greenhouse |
 | Wiener Stadthalle | Agency (events / sport) | C |  |
