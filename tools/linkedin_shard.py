@@ -28,7 +28,7 @@ def main(argv=None) -> int:
     city = next(c for c in cfg["cities"] if c["key"] == args.city)
     cfg["cities"] = [city]
     li = cfg["sources"]["linkedin"]
-    li["max_details"] = int(li.get("max_details_per_city", 60))
+    li["max_details"] = int((li.get("max_details_by_city") or {}).get(city["key"], li.get("max_details_per_city", 60)))
     li["budget_seconds"] = int(li.get("budget_seconds_per_city", 1800))
     li["backoff_seconds"] = list(li.get("backoff_seconds_per_city") or li.get("backoff_seconds") or [60, 120])
     now = datetime.now(UTC)

@@ -25,6 +25,7 @@ companies:
   - beiersdorf
   - nivea
   careers: https://beiersdorf.com/career
+  feed: {type: beiersdorf}
   linkedin_name: ''
   roles: Trade Marketing, Brand, Junior KAM
   language: HU/EN
@@ -94,6 +95,7 @@ companies:
   aliases:
   - pepsico
   careers: https://pepsicojobs.com
+  feed: {type: jibe, url: "https://www.pepsicojobs.com"}
   linkedin_name: ''
   roles: Category, Trade Marketing, KAM
   language: HU/EN
@@ -678,6 +680,7 @@ companies:
   aliases:
   - westwing
   careers: https://westwing.de
+  feed: {type: personio, url: "https://westwing.jobs.personio.de"}
   linkedin_name: ''
   roles: Category Manager Assistant, Trade/Marketing, Sales
   language: DE/EN
@@ -711,6 +714,7 @@ companies:
   aliases:
   - ludwig beck
   careers: https://ludwigbeck.de
+  watch: "https://kaufhaus.ludwigbeck.de/unternehmen/karriere"
   linkedin_name: ''
   roles: Marketing, Event, Beauty Brand Management
   language: DE
@@ -723,6 +727,7 @@ companies:
   - kadewe
   - oberpollinger
   careers: ''
+  watch: "https://www.kadewe-group.com/karriere"
   linkedin_name: The KaDeWe Group
   roles: Marketing, Event, Brand Partnership
   language: DE/EN
@@ -734,6 +739,7 @@ companies:
   aliases:
   - lodenfrey
   careers: https://lodenfrey.com
+  watch: "https://www.lodenfrey.com/Karriere-l-aktuelle-Jobboerse/"
   linkedin_name: ''
   roles: Marketing, Event
   language: DE
@@ -745,6 +751,7 @@ companies:
   aliases:
   - hirmer
   careers: https://hirmer.de
+  watch: "https://karriere.hirmer-gruppe.de/HPv3.Jobs/hirmer/stellenangebote"
   linkedin_name: ''
   roles: Marketing
   language: DE
@@ -756,6 +763,7 @@ companies:
   aliases:
   - junglück
   careers: ''
+  feed: {type: personio, url: "https://junglueck.jobs.personio.de"}
   linkedin_name: Junglück
   roles: Marketing, Social, Brand, Retail Sales
   language: DE
@@ -778,6 +786,7 @@ companies:
   aliases:
   - bears with benefits
   careers: ''
+  feed: {type: personio, url: "https://bears-with-benefits.jobs.personio.de"}
   linkedin_name: Bears with Benefits
   roles: Trade Marketing, Junior KAM Drugstore, Brand
   language: DE
@@ -813,6 +822,7 @@ companies:
   aliases:
   - freeletics
   careers: https://freeletics.com
+  feed: {type: personio, url: "https://freeletics.jobs.personio.de"}
   linkedin_name: ''
   roles: Marketing, Partnerships, CRM
   language: EN
@@ -869,6 +879,7 @@ companies:
   aliases:
   - develey
   careers: https://develey.de
+  watch: "https://www.develey.com/de/karriere/Stellenangebote"
   linkedin_name: ''
   roles: Trade Marketing, KAM, Brand
   language: DE
@@ -903,6 +914,7 @@ companies:
   aliases:
   - fc bayern
   careers: https://fcbayern.com
+  watch: "https://fcbayern.com/de/jobs"
   linkedin_name: ''
   roles: Marketing, Partnerships, Event, CRM
   language: DE/EN
@@ -915,6 +927,7 @@ companies:
   - ispo
   - messe
   careers: https://messe-muenchen.de
+  feed: {type: workday, url: "https://messemuenchen.wd103.myworkdayjobs.com/messe"}
   linkedin_name: ''
   roles: Event Project Management, Marketing, Communications
   language: DE/EN
@@ -937,6 +950,7 @@ companies:
   aliases:
   - ortovox
   careers: https://ortovox.com
+  feed: {type: personio, url: "https://ortovox.jobs.personio.de"}
   linkedin_name: ''
   roles: Marketing, Brand, Sales
   language: DE/EN
@@ -959,6 +973,7 @@ companies:
   aliases:
   - sport schuster
   careers: https://sport-schuster.de
+  watch: "https://www.sport-schuster.de/ueber-uns/karriere/jobs/"
   linkedin_name: ''
   roles: Marketing
   language: DE
@@ -972,6 +987,7 @@ companies:
   - oberalp salewa
   - salewa
   careers: ''
+  feed: {type: successfactors, url: "https://jobs.oberalp.com"}
   linkedin_name: Oberalp Group
   roles: Marketing, Sales
   language: DE/EN
@@ -983,6 +999,7 @@ companies:
   aliases:
   - sport1
   careers: https://sport1.de
+  watch: "https://www.sport1.de/unternehmen/karriere/festanstellungen"
   linkedin_name: ''
   roles: Marketing
   language: DE
@@ -1051,6 +1068,7 @@ companies:
   aliases:
   - zeichen and wunder
   careers: ''
+  feed: {type: personio, url: "https://zeichen-wunder.jobs.personio.de"}
   linkedin_name: Zeichen & Wunder
   roles: Junior Project Manager
   language: DE
@@ -1075,6 +1093,7 @@ companies:
   - bbdo
   - interone
   careers: https://interone.de
+  watch: "https://www.interone.de/de/karriere"
   linkedin_name: ''
   roles: Junior Account Manager
   language: DE/EN
@@ -1086,6 +1105,7 @@ companies:
   aliases:
   - avantgarde
   careers: https://avantgarde.com
+  feed: {type: personio, url: "https://avantgarde.jobs.personio.de"}
   linkedin_name: ''
   roles: Junior Project Manager, Events
   language: DE/EN
@@ -1099,6 +1119,7 @@ companies:
   - caa sports
   - caa sports brand consulting
   careers: https://caa.com
+  feed: {type: workday, url: "https://caa.wd1.myworkdayjobs.com/Careers"}
   linkedin_name: ''
   roles: Coordinator, Junior Partnerships
   language: DE/EN
@@ -1154,6 +1175,7 @@ companies:
   aliases:
   - haebmau
   careers: https://haebmau.de
+  feed: {type: personio, url: "https://haebmau.jobs.personio.de"}
   linkedin_name: ''
   roles: PR Trainee / Junior Consultant Beauty
   language: DE
@@ -1187,6 +1209,7 @@ companies:
   aliases:
   - wilde and partner
   careers: https://wilde.de
+  watch: "https://www.wilde.de/karriere/"
   linkedin_name: ''
   roles: Junior Consultant
   language: DE
@@ -1198,6 +1221,7 @@ companies:
   aliases:
   - fischerappelt
   careers: https://fischerappelt.de
+  feed: {type: personio, url: "https://fischerappelt.jobs.personio.de"}
   linkedin_name: ''
   roles: Junior Consultant, Trainee
   language: DE
@@ -1243,6 +1267,8 @@ companies:
   aliases:
   - beiersdorf
   careers: https://beiersdorf.com/career
+  feed: {type: beiersdorf}
+  watch: "https://www.beiersdorf.com/career/your-application/job-search"
   linkedin_name: ''
   roles: Trade Marketing, KAM
   language: EN (Spanish a plus)
@@ -1265,6 +1291,7 @@ companies:
   aliases:
   - sephora
   careers: https://sephora.es
+  watch: "https://www.lvmh.com/en/join-us/our-job-offers"
   linkedin_name: ''
   roles: Marketing, Brand Partnership
   language: EN (Spanish a plus)
@@ -1276,6 +1303,7 @@ companies:
   aliases:
   - el corte inglés
   careers: https://elcorteingles.es
+  watch: "https://empleo.elcorteingles.es/ep/ofertas"
   linkedin_name: ''
   roles: Marketing, Brand Partnership
   language: Spanish required
@@ -1289,6 +1317,7 @@ companies:
   - lvmh
   - lvmh loewe
   careers: https://lvmh.com/careers
+  watch: "https://www.lvmh.com/en/join-us/our-job-offers"
   linkedin_name: ''
   roles: Retail Marketing, Brand, CRM, Event
   language: EN (Spanish a plus)
@@ -1300,6 +1329,7 @@ companies:
   aliases:
   - tendam
   careers: https://tendam.es
+  watch: "https://www.tendam.es/be-tendam/"
   linkedin_name: ''
   roles: Marketing, Category
   language: Spanish required
@@ -1358,6 +1388,7 @@ companies:
   aliases:
   - coca cola europacific partners
   careers: https://cocacolaep.com/careers
+  feed: {type: radancy, url: "https://www.ccep.jobs/en"}
   linkedin_name: ''
   roles: Customer Marketing, KAM
   language: EN (Spanish a plus)
@@ -1369,6 +1400,7 @@ companies:
   aliases:
   - pepsico
   careers: https://pepsicojobs.com
+  feed: {type: jibe, url: "https://www.pepsicojobs.com"}
   linkedin_name: ''
   roles: Trade, Category, KAM
   language: EN (Spanish a plus)
@@ -1416,6 +1448,7 @@ companies:
   aliases:
   - calidad pascual
   careers: https://calidadpascual.com
+  watch: "https://pascual.career.velorahr.com/calidad-pascual-248"
   linkedin_name: ''
   roles: Trade, Brand
   language: Spanish required
@@ -1451,6 +1484,7 @@ companies:
   aliases:
   - laliga
   careers: https://laliga.com
+  watch: "https://www.laliga.com/trabaja-con-nosotros"
   linkedin_name: ''
   roles: Marketing, Partnerships, Brand
   language: EN (Spanish a plus)
@@ -1473,6 +1507,7 @@ companies:
   aliases:
   - atlético de
   careers: https://atleticodemadrid.com
+  watch: "https://www.atleticodemadrid.com/ofertas-de-trabajo"
   linkedin_name: ''
   roles: Marketing, Partnerships
   language: EN/ES
@@ -1485,6 +1520,7 @@ companies:
   - dorna sports
   - motogp
   careers: https://dorna.com
+  watch: "https://www.motogpcorporate.com/join-the-team/"
   linkedin_name: ''
   roles: Marketing, Sponsorship, Event
   language: EN
@@ -1507,6 +1543,7 @@ companies:
   aliases:
   - decathlon
   careers: https://decathlon.es
+  watch: "https://trabajaconnosotros.decathlon.es/ofertas/"
   linkedin_name: ''
   roles: Marketing, Sport Leader
   language: Spanish required
@@ -1518,6 +1555,7 @@ companies:
   aliases:
   - joma
   careers: https://joma-sport.com
+  watch: "https://www.joma-sport.com/es_ES/trabaja-con-nosotros.html"
   linkedin_name: ''
   roles: Marketing, Export
   language: EN/ES
@@ -1541,6 +1579,7 @@ companies:
   aliases:
   - lola mullenlowe
   careers: ''
+  feed: {type: teamtailor, url: "https://lolamullenlowe.teamtailor.com"}
   linkedin_name: LOLA MullenLowe
   roles: Account Executive
   language: EN/ES
@@ -1563,6 +1602,7 @@ companies:
   aliases:
   - sra rushmore
   careers: https://srarushmore.com
+  watch: "https://srarushmore.com/es/trabaja-con-nosotros/"
   linkedin_name: ''
   roles: Account Executive
   language: Spanish required
@@ -1607,6 +1647,7 @@ companies:
   aliases:
   - fuego camina conmigo
   careers: ''
+  watch: "https://fuegocaminaconmigo.com/careers/"
   linkedin_name: Fuego Camina Conmigo
   roles: Account Executive
   language: Spanish required
@@ -1728,6 +1769,7 @@ companies:
   aliases:
   - llyc
   careers: https://llyc.global
+  watch: "https://llyc.global/talento/"
   linkedin_name: ''
   roles: Junior Consultant
   language: EN/ES
@@ -1739,6 +1781,7 @@ companies:
   aliases:
   - kreab
   careers: https://kreab.com
+  watch: "https://kreab.com/espana/en/careers/"
   linkedin_name: ''
   roles: Junior Associate
   language: EN/ES
@@ -1762,6 +1805,8 @@ companies:
   aliases:
   - beiersdorf
   careers: https://beiersdorf.com/career
+  feed: {type: beiersdorf}
+  watch: "https://www.beiersdorf.com/career/your-application/job-search"
   linkedin_name: ''
   roles: Trade Marketing, KAM
   language: EN (Portuguese a plus)
@@ -1856,6 +1901,7 @@ companies:
   aliases:
   - sumol compal
   careers: https://sumolcompal.pt
+  feed: {type: successfactors, url: "https://carreiras.sumolcompal.pt"}
   linkedin_name: ''
   roles: Trade, Brand
   language: Portuguese required
@@ -1867,6 +1913,7 @@ companies:
   aliases:
   - jerónimo martins
   careers: https://jeronimomartins.com
+  feed: {type: successfactors, url: "https://careers.jeronimomartins.com"}
   linkedin_name: ''
   roles: Marketing, Category
   language: EN/PT
@@ -1878,6 +1925,7 @@ companies:
   aliases:
   - benfica
   careers: https://slbenfica.pt
+  feed: {type: successfactors, url: "https://recrutamento.slbenfica.pt"}
   linkedin_name: ''
   roles: Marketing, Partnerships, CRM
   language: EN/PT
@@ -1935,6 +1983,7 @@ companies:
   aliases:
   - barkyn
   careers: https://barkyn.com
+  watch: "https://app.sesametime.com/jobs/Barkyn/all"
   linkedin_name: ''
   roles: Marketing, Growth
   language: EN
@@ -1990,6 +2039,7 @@ companies:
   aliases:
   - team lewis
   careers: https://teamlewis.com
+  feed: {type: teamtailor, url: "https://teamlewis.teamtailor.com"}
   linkedin_name: ''
   roles: Junior Consultant
   language: EN/PT
@@ -2078,6 +2128,7 @@ companies:
   aliases:
   - rituals cosmetics
   careers: https://rituals.com
+  feed: {type: workday, url: "https://rituals.wd3.myworkdayjobs.com/rituals"}
   linkedin_name: ''
   roles: Brand, Retail/Trade Marketing, Wholesale KAM
   language: EN
@@ -2089,6 +2140,7 @@ companies:
   aliases:
   - skins cosmetics
   careers: https://skins.nl
+  watch: "https://werkenbij.skins.nl/vacatures"
   linkedin_name: ''
   roles: Marketing, Brand Partnership
   language: EN/NL
@@ -2136,6 +2188,7 @@ companies:
   aliases:
   - ace and tate
   careers: https://aceandtate.com
+  feed: {type: smartrecruiters, id: "AceTate"}
   linkedin_name: ''
   roles: Marketing, Retail
   language: EN
@@ -2158,6 +2211,7 @@ companies:
   aliases:
   - g star raw
   careers: https://g-star.com
+  watch: "https://careers.g-star.com/jobs/"
   linkedin_name: ''
   roles: Marketing, Wholesale
   language: EN
@@ -2192,6 +2246,7 @@ companies:
   aliases:
   - tony's chocolonely
   careers: https://tonyschocolonely.com
+  feed: {type: recruitee, company: "tonyschocolonely"}
   linkedin_name: ''
   roles: Brand, Customer Marketing, KAM
   language: EN
@@ -2264,6 +2319,7 @@ companies:
   - asics
   - hoofddorp
   careers: https://asics.com
+  watch: "https://www.asics.com/nl/en-nl/mk/careers/search-jobs"
   linkedin_name: ''
   roles: Marketing, Sales, KAM
   language: EN
@@ -2287,6 +2343,7 @@ companies:
   - basic fit
   - hoofddorp
   careers: https://basic-fit.com
+  feed: {type: workday, url: "https://basicfit.wd103.myworkdayjobs.com/BasicFit_Career_Site_NL"}
   linkedin_name: ''
   roles: Marketing, Partnerships
   language: EN/NL
@@ -2298,6 +2355,7 @@ companies:
   aliases:
   - afc ajax
   careers: https://ajax.nl
+  watch: "https://werkenbij.ajax.nl/vacatures"
   linkedin_name: ''
   roles: Marketing, Partnerships
   language: EN/NL
@@ -2310,6 +2368,7 @@ companies:
   - knvb
   - zeist
   careers: https://knvb.nl
+  watch: "https://www.werkenbijdeknvb.nl/"
   linkedin_name: ''
   roles: Marketing, Event
   language: Dutch required
@@ -2390,6 +2449,7 @@ companies:
   aliases:
   - superhero cheesecake
   careers: ''
+  feed: {type: greenhouse, token: "monks"}
   linkedin_name: Superhero Cheesecake
   roles: Project Coordinator
   language: EN
@@ -2467,6 +2527,7 @@ companies:
   aliases:
   - spice pr
   careers: ''
+  watch: "https://spice.nl/spice-jobs/"
   linkedin_name: Spice PR
   roles: PR Assistant
   language: EN/NL
@@ -2952,6 +3013,7 @@ companies:
   - "beiersdorf"
   - "nivea"
   careers: "https://www.beiersdorf.com/career"
+  feed: {type: beiersdorf}
   linkedin_name: ''
   roles: "Trade Marketing, Brand"
   language: DE/EN

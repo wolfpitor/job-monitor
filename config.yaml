@@ -11,7 +11,8 @@ cities:
     linkedin_location: Budapest, Hungary
     indeed_country: Hungary
     indeed_location: Budapest
-    aliases: [budapest, budaörs, budaors, törökbálint, torokbalint, budakeszi, "pest megye", "pest county"]
+    aliases: [budapest, budaörs, budaors, törökbálint, torokbalint, budakeszi, biatorbágy, biatorbagy, vecsés, vecses,
+              dunakeszi, érd, szigetszentmiklós, szigetszentmiklos, gödöllő, godollo, fót, "pest megye", "pest county"]
   - key: munich
     name: Munich
     country: DE
@@ -79,7 +80,7 @@ roles:
   pr_comms: ['\bpr\b', 'public relations', 'communication', 'kommunikáció', 'kommunikation', 'comunicación',
              'comunicacion', 'comunicação', 'comunicacao', 'communicatie', '\\bpress\\b', 'sajtó', '\\bpresse', 'prensa',
              'imprensa', 'influencer', 'relaciones públicas', 'relações públicas', 'media relations', 'pr-']
-  events: ['\bevent', 'rendezvény', 'veranstaltung', '\bevento', 'evenement', 'experiential', 'live[- ]marketing',
+  events: ['\bevent', 'rendezvény', 'esemény', 'veranstaltung', '\bevento', 'evenement', 'experiential', 'live[- ]marketing',
            'live[- ]kommunikation', 'brand experience']
   projects: ['junior project', 'project coordinator', 'project assistant', 'projektkoordinat', 'projektassist',
              'junior projektmanager', 'projektmenedzser', 'projekt koordinátor']
@@ -95,7 +96,9 @@ weak_roles:
               'sales (?:executive|representative|specialist|coordinator|trainee|manager|support)', 'vertrieb',
               'außendienst', 'innendienst', 'értékesít', 'területi képviselő', 'kereskedelmi', 'cuentas clave',
               'gestor de cliente', 'comercial', 'delegad[oa] comercial', 'vendas', 'sales\b']
-  marketing_other: ['marketing', 'marketeer', '\bmkt\b', 'e-?commerce', 'social media', 'content', 'digital']
+  marketing_other: ['marketing', 'marketeer', '\bmkt\b', 'e-?commerce', 'social media', 'content', 'digital',
+                    'termékmenedzser', 'termék menedzser', 'product manager', 'produktmanager', 'kampány',
+                    'közösségi média', 'tartalom', 'marketinges']
   entry_programmes: ['graduate', 'management trainee', 'trainee', 'berufseinsteiger', 'pályakezdő', 'young professional']
 
 # Titles with these words are never shown: leadership roles (head, director, lead...), internships, apprenticeships
@@ -301,6 +304,7 @@ sources:
     fetch_details: true      # open each matching job for its description (needed for the summary)
     max_details: 200                 # when LinkedIn runs inside the main job
     max_details_per_city: 60         # when it runs as parallel per-city jobs (GitHub)
+    max_details_by_city: {budapest: 130}   # Budapest is the top priority: open more job pages there
     budget_seconds_per_city: 1800
     backoff_seconds_per_city: [45, 90, 120, 150, 180, 240]   # one city per machine: more patience is affordable
     # Searches run in every city, most valuable first (cities take turns, so a refusal late in the run only
@@ -309,7 +313,10 @@ sources:
                "account executive", "partnerships", "PR", "category", "business development", "sponsorship"]
     # ... plus these local-language ones.
     city_searches:
-      budapest: ["márka", "kommunikáció", "rendezvény", "értékesítés"]
+      budapest: ["márka", "kommunikáció", "rendezvény", "értékesítés", "termékmenedzser", "marketing asszisztens",
+                 "marketing koordinátor", "kulcsügyfél", "rendezvényszervező", "FMCG", "beauty", "influencer",
+                 "customer marketing", "brand activation", "junior marketing", "shopper", "promóció", "sport marketing",
+                 "agency"]
       munich: ["Vertrieb", "Kommunikation", "Kundenberater", "Trainee"]
       madrid: ["comunicación", "eventos", "ejecutivo de cuentas"]
       lisbon: ["comunicação", "eventos", "executivo de contas"]
@@ -321,7 +328,9 @@ sources:
     results_per_search: 60
     searches: ["marketing", "brand", "key account", "communications", "event", "sales", "account executive"]
     city_searches:
-      budapest: ["márka", "kommunikáció", "rendezvényszervező", "értékesítő"]
+      budapest: ["márka", "kommunikáció", "rendezvényszervező", "értékesítő", "termékmenedzser", "trade marketing",
+                 "kulcsügyfél", "PR", "marketing asszisztens", "brand manager", "FMCG", "key account manager",
+                 "account executive", "marketing koordinátor"]
       munich: ["Vertrieb", "Kommunikation", "Referent"]
       madrid: ["comunicación", "eventos", "comercial"]
       lisbon: ["comunicação", "eventos", "comercial"]
@@ -330,8 +339,11 @@ sources:
   profession_hu:
     enabled: true
     budget_seconds: 300
-    searches: ["marketing", "brand", "trade marketing", "key account", "kommunikáció", "PR", "rendezvény",
-               "márka", "értékesítés", "kategória", "partnership", "account"]
+    # The whole Marketing/Media/PR and Sales categories are read too (see sources/boards/profession_hu.py);
+    # these keyword searches add jobs filed under other categories.
+    searches: ["marketing", "brand", "márka", "trade marketing", "key account", "kulcsügyfél", "kommunikáció",
+               "PR", "rendezvény", "esemény", "szponzor", "kategória", "termékmenedzser", "partnership", "account",
+               "influencer", "promóció", "FMCG", "kozmetikum", "sport"]
   arbeitsagentur:
     enabled: true
     budget_seconds: 240

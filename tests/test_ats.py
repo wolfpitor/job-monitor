@@ -89,7 +89,7 @@ def test_seen_store_baseline_then_new():
 
 def test_registry_complete():
     assert set(ADAPTERS) == {"workday", "smartrecruiters", "greenhouse", "lever", "ashby", "personio", "recruitee",
-                             "workable", "join", "teamtailor", "successfactors", "avature", "radancy", "phenom", "oracle"}
+                             "workable", "join", "teamtailor", "successfactors", "avature", "radancy", "phenom", "oracle", "jibe", "beiersdorf"}
     for t, m in ADAPTERS.items():
         assert m.TYPE == t and callable(m.parse) and callable(m.fetch)
 
