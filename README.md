@@ -62,7 +62,9 @@ values as in the property monitor:
 ### 3. Daily start with cron-job.org
 
 GitHub's own schedule often starts hours late, so cron-job.org starts the run instead (the same approach as the
-property monitor).
+property monitor). As a backup, GitHub's schedule also fires at 07:45: if no daily run has happened yet that day
+(cron-job.org failed), it runs the daily job itself; otherwise it stops after a few seconds. The email is never
+sent twice.
 
 1. **Token**: GitHub → your picture → Settings → Developer settings → Personal access tokens → **Fine-grained
    tokens** → Generate new token. Name it "cron-job job-monitor", expiration up to 1 year, Repository access: *Only

@@ -1,9 +1,13 @@
-# Daily job report. Started every morning by cron-job.org (see README, "Daily start with cron-job.org"),
-# or by hand: Actions tab -> Daily job report -> Run workflow. There is no GitHub schedule on purpose:
-# GitHub's own schedule often starts hours late.
+# Daily job report. Started every morning at 07:15 by cron-job.org (see README, "Daily start with cron-job.org"),
+# or by hand: Actions tab -> Daily job report -> Run workflow.
+# Backup: GitHub's own schedule at 07:45 Budapest time runs the daily job only if no daily run happened yet today
+# (tools/should_run.py), so a cron-job.org problem never costs a morning and the email is never sent twice.
 name: Daily job report
 
 on:
+  schedule:
+    - cron: "45 5 * * *"    # 07:45 Budapest in summer (UTC+2)
+    - cron: "45 6 * * *"    # 07:45 Budapest in winter (UTC+1)
   workflow_dispatch:
     inputs:
       mode:
@@ -27,10 +31,30 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  # Started by hand or by cron-job.org: always go. Started by GitHub's backup schedule: go only if no daily run
+  # happened yet today.
+  gate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      go: ${{ steps.decide.outputs.go }}
+    steps:
+      - uses: actions/checkout@v4
+        if: github.event_name == 'schedule'
+      - name: Decide
+        id: decide
+        env:
+          EVENT: ${{ github.event_name }}
+          CRON: ${{ github.event.schedule }}
+        run: |
+          if [ "$EVENT" != "schedule" ]; then echo "go=true" >> "$GITHUB_OUTPUT"; exit 0; fi
+          python3 -m tools.should_run "$CRON" >> "$GITHUB_OUTPUT"
+
   # LinkedIn refuses bursts from one server, so its searches run as six parallel jobs, one city each: every job
   # gets its own machine and address. The main job below collects their results.
   linkedin:
-    if: contains(fromJSON('["daily","preview","dry-run","backfill"]'), inputs.mode || 'daily') && (inputs.only == '' || inputs.only == null || contains(inputs.only, 'linkedin'))
+    needs: gate
+    if: needs.gate.outputs.go == 'true' && contains(fromJSON('["daily","preview","dry-run","backfill"]'), inputs.mode || 'daily') && (inputs.only == '' || inputs.only == null || contains(inputs.only, 'linkedin'))
     runs-on: ubuntu-latest
     timeout-minutes: 40
     strategy:
@@ -62,8 +86,8 @@ jobs:
           retention-days: 1
 
   run:
-    needs: linkedin
-    if: always()
+    needs: [gate, linkedin]
+    if: always() && needs.gate.outputs.go == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 90
     env:
